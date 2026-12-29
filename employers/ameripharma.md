@@ -7,7 +7,9 @@ description: "5 remote nursing jobs open at AmeriPharma, with the pay each one s
 
 **5 remote jobs for nurses open at AmeriPharma. Updated Dec 29, 2026.** Each opens its posting, from AmeriPharma's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Home Infusion RN - Independent Contractor (Alexandria, PA)](https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-alexandria-pa?utm_source=github&utm_medium=remote-nursing-list) | Alexandria, PA |  | Dec 29 |
 | [Home Infusion RN - Independent Contractor (Lawrence, KS)](https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-lawrence-ks?utm_source=github&utm_medium=remote-nursing-list) | Lawrence, KS |  | Dec 29 |

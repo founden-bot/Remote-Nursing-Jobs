@@ -7,7 +7,9 @@ description: "8 remote nursing jobs open at CVS Health, with the pay each one st
 
 **8 remote jobs for nurses open at CVS Health. Updated Dec 29, 2026.** Each opens its posting, from CVS Health's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Case Manager Registered Nurse - Compact RN Licensure Required](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required?utm_source=github&utm_medium=remote-nursing-list) | Work at Home, TX |  | Dec 28 |
 | [Case Manager, Registered Nurse - Remote](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-remote?utm_source=github&utm_medium=remote-nursing-list) | Work at Home, NC |  | Dec 23 |

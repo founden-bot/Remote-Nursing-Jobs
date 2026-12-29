@@ -7,7 +7,9 @@ description: "11 remote nursing jobs open at UnitedHealth Group, with the pay ea
 
 **11 remote jobs for nurses open at UnitedHealth Group. Updated Dec 29, 2026.** Each opens its posting, from UnitedHealth Group's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=remote-nursing-list) | Atlanta, GA | $20 to $36 an hour | Dec 28 |
 | [Senior Director, Digital Product- Payer Strategy & App Leader - Remote](https://nursingjobs.now/jobs/unitedhealth-group/senior-director-digital-product-payer-strategy-app-leader-remote?utm_source=github&utm_medium=remote-nursing-list) | Eden Prairie, MN |  | Dec 22 |

@@ -7,7 +7,9 @@ description: "12 remote nursing jobs open at Ascend Healthcare, with the pay eac
 
 **12 remote jobs for nurses open at Ascend Healthcare. Updated Dec 29, 2026.** Each opens its posting, from Ascend Healthcare's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Psychiatric Advanced Practice Provider- California, Remote](https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advanced-practice-provider-california-remote?utm_source=github&utm_medium=remote-nursing-list) | California |  | Dec 17 |
 | [Bilingual Psychiatric Advanced Practice Provider- California, Remote](https://nursingjobs.now/jobs/ascend-healthcare/bilingual-psychiatric-advanced-practice-provider-california-remote?utm_source=github&utm_medium=remote-nursing-list) | California |  | Dec 17 |

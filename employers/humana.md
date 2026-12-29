@@ -7,7 +7,9 @@ description: "7 remote nursing jobs open at Humana, with the pay each one states
 
 **7 remote jobs for nurses open at Humana. Updated Dec 29, 2026.** Each opens its posting, from Humana's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Care Manager, Telephonic Nurse](https://nursingjobs.now/jobs/humana/care-manager-telephonic-nurse?utm_source=github&utm_medium=remote-nursing-list) | South Carolina, Illinois |  | Dec 28 |
 | [LTSS Utilization Management Nurse](https://nursingjobs.now/jobs/humana/ltss-utilization-management-nurse?utm_source=github&utm_medium=remote-nursing-list) | Remote, FL |  | Dec 24 |

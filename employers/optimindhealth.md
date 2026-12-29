@@ -7,7 +7,9 @@ description: "108 remote nursing jobs open at OptiMindHealth, with the pay each 
 
 **108 remote jobs for nurses open at OptiMindHealth. Updated Dec 29, 2026.** Each opens its posting, from OptiMindHealth's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Akron, OH (Remote)](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-akron-oh-remote?utm_source=github&utm_medium=remote-nursing-list) | Akron, OH |  | Jun 19 |
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Alabaster, AL (Remote)](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-alabaster-al-remote?utm_source=github&utm_medium=remote-nursing-list) | Alabaster, AL |  | Jun 19 |

@@ -7,9 +7,11 @@ description: "7 remote nursing jobs whose posting names Arizona, with the pay ea
 
 **7 remote jobs for nurses whose posting names Arizona. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [RN Medical Management Services](https://nursingjobs.now/jobs/banner-health/rn-medical-management-services?utm_source=github&utm_medium=remote-nursing-list) | Banner Health | Remote Arizona and 2 more | $38.67 to $64.45 an hour | Dec 28 |
 | [Psychiatric Advanced Practice Provider, Arizona, Remote](https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advanced-practice-provider-arizona-remote?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Arizona |  | Dec 17 |

@@ -7,9 +7,11 @@ description: "22 remote nursing jobs whose posting names Alabama, with the pay e
 
 **22 remote jobs for nurses whose posting names Alabama. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Care Manager (Clinical) (LPN)](https://nursingjobs.now/jobs/guideway-care/care-manager-clinical-lpn?utm_source=github&utm_medium=remote-nursing-list) | Guideway Care | Birmingham, AL | $20 to $26 an hour | Aug 11 |
 | [Oncology Triage Nurse (Telehealth)](https://nursingjobs.now/jobs/guideway-care/oncology-triage-nurse-telehealth?utm_source=github&utm_medium=remote-nursing-list) | Guideway Care | Birmingham, AL | $30 an hour | Jul 17 |

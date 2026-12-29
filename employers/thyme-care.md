@@ -7,7 +7,9 @@ description: "15 remote nursing jobs open at Thyme Care, with the pay each one s
 
 **15 remote jobs for nurses open at Thyme Care. Updated Dec 29, 2026.** Each opens its posting, from Thyme Care's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Nurse Practitioner, Oncology Navigation](https://nursingjobs.now/jobs/thyme-care/nurse-practitioner-oncology-navigation?utm_source=github&utm_medium=remote-nursing-list) | Remote |  | Dec 15 |
 | [Oncology Nurse Team Lead](https://nursingjobs.now/jobs/thyme-care/oncology-nurse-team-lead?utm_source=github&utm_medium=remote-nursing-list) | Remote |  | Dec 14 |

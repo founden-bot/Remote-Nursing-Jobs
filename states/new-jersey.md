@@ -7,9 +7,11 @@ description: "7 remote nursing jobs whose posting names New Jersey, with the pay
 
 **7 remote jobs for nurses whose posting names New Jersey. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [NP Psychiatric Consultant (Collaborative Care Model – CoCM)](https://nursingjobs.now/jobs/medelite-group/np-psychiatric-consultant-collaborative-care-model-cocm?utm_source=github&utm_medium=remote-nursing-list) | MedElite Group | Pennsylvania, Indiana, New Jersey |  | Dec 9 |
 | [Telephonic Nurse Practitioner (Part-Time) - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |

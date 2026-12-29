@@ -7,7 +7,9 @@ description: "4 remote nursing jobs open at Mass General Brigham, with the pay e
 
 **4 remote jobs for nurses open at Mass General Brigham. Updated Dec 29, 2026.** Each opens its posting, from Mass General Brigham's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Clinical Appeal and Grievance Nurse](https://nursingjobs.now/jobs/mass-general-brigham/clinical-appeal-and-grievance-nurse?utm_source=github&utm_medium=remote-nursing-list) | Somerville, MA |  | Dec 23 |
 | [Utilization Management Nurse, Escalation Support](https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support?utm_source=github&utm_medium=remote-nursing-list) | Remote |  | Dec 16 |

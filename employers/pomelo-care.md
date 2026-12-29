@@ -7,7 +7,9 @@ description: "16 remote nursing jobs open at Pomelo Care, with the pay each one 
 
 **16 remote jobs for nurses open at Pomelo Care. Updated Dec 29, 2026.** Each opens its posting, from Pomelo Care's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Lead Advanced Practice Provider, Women's Health & Primary Care](https://nursingjobs.now/jobs/pomelo-care/lead-advanced-practice-provider-women-s-health-primary-care?utm_source=github&utm_medium=remote-nursing-list) | United States |  | Dec 22 |
 | [Women's Primary Care Provider (CNM/NP) ,  California](https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-california?utm_source=github&utm_medium=remote-nursing-list) | California |  | Dec 18 |

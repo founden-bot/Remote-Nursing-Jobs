@@ -7,9 +7,11 @@ description: "5 remote nursing jobs whose posting names South Carolina, with the
 
 **5 remote jobs for nurses whose posting names South Carolina. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Physician Office - LPN - PT- Remote (1-3 months Onsite Training Required) - Dillon Family Medicine](https://nursingjobs.now/jobs/mcleod-health/physician-office-lpn-pt-remote-1-3-months-onsite-training-required-dillon-family-medicine?utm_source=github&utm_medium=remote-nursing-list) | McLeod Health | Dillon, SC |  | Dec 15 |
 | [Remote Hospice Triage RN FT Monday-Friday 8:30a-5p (No Wknds)](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-ft-monday-friday-8-30a-5p-no-wknds?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Charleston, South Carolina | $25 an hour | Oct 9 |

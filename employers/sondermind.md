@@ -7,7 +7,9 @@ description: "26 remote nursing jobs open at SonderMind, with the pay each one s
 
 **26 remote jobs for nurses open at SonderMind. Updated Dec 29, 2026.** Each opens its posting, from SonderMind's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Nurse Practitioner W2](https://nursingjobs.now/jobs/sondermind/nurse-practitioner-w2?utm_source=github&utm_medium=remote-nursing-list) | Los Angeles, United States, Irvine, Oakland, San Diego, Long Beach, Sacramento, San Francisco, San Jose |  | Sep 4 |
 | [Psychiatric Nurse Practitioner- Virginia](https://nursingjobs.now/jobs/sondermind/psychiatric-nurse-practitioner-virginia?utm_source=github&utm_medium=remote-nursing-list) | Alexandria | $240 an hour | Aug 28 |

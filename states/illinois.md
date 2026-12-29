@@ -7,9 +7,11 @@ description: "11 remote nursing jobs whose posting names Illinois, with the pay 
 
 **11 remote jobs for nurses whose posting names Illinois. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Clinical Documentation & Coding Auditor (RN or NP)](https://nursingjobs.now/jobs/trio-health-partners/clinical-documentation-coding-auditor-rn-or-np?utm_source=github&utm_medium=remote-nursing-list) | Trio Health Partners | Chicago, IL |  | Dec 24 |
 | [Utilization Management Nurse Consultant](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, IL | $32.01 to $68.55 an hour | Dec 17 |

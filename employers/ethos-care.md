@@ -7,7 +7,9 @@ description: "5 remote nursing jobs open at Ethos Care, with the pay each one st
 
 **5 remote jobs for nurses open at Ethos Care. Updated Dec 29, 2026.** Each opens its posting, from Ethos Care's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Psychiatric Mental Health Nurse Practitioner - New Mexico](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-new-mexico?utm_source=github&utm_medium=remote-nursing-list) | Santa Fe, NM |  | Dec 3 |
 | [Psychiatric Mental Health Nurse Practitioner - Idaho](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-idaho?utm_source=github&utm_medium=remote-nursing-list) | Boise, ID |  | Jun 27 |

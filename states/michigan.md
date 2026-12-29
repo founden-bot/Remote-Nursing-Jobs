@@ -7,9 +7,11 @@ description: "6 remote nursing jobs whose posting names Michigan, with the pay e
 
 **6 remote jobs for nurses whose posting names Michigan. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Part Time Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | PA - Bethlehem and 4 more |  | Dec 16 |
 | [Nurse Auditor Revenue Integrity (Remote)](https://nursingjobs.now/jobs/trinity-health/nurse-auditor-revenue-integrity-remote?utm_source=github&utm_medium=remote-nursing-list) | Trinity Health | Livonia, MI | $32.52 to $48.78 an hour | Dec 9 |

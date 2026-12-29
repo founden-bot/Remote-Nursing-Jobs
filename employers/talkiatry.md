@@ -7,7 +7,9 @@ description: "52 remote nursing jobs open at Talkiatry, with the pay each one st
 
 **52 remote jobs for nurses open at Talkiatry. Updated Dec 29, 2026.** Each opens its posting, from Talkiatry's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Washington, D.C.](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-washington-d-c?utm_source=github&utm_medium=remote-nursing-list) | Washington, D.C. |  | Oct 7 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Maryland](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maryland?utm_source=github&utm_medium=remote-nursing-list) | Maryland |  | Oct 7 |

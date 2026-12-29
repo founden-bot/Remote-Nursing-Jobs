@@ -7,9 +7,11 @@ description: "15 remote nursing jobs whose posting names North Carolina, with th
 
 **15 remote jobs for nurses whose posting names North Carolina. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Case Manager, Registered Nurse - Remote](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, NC |  | Dec 23 |
 | [Virtual Advanced Practice Provider - Neurology](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-provider-neurology?utm_source=github&utm_medium=remote-nursing-list) | Advocate Health | Charlotte, NC | $47.50 to $71.25 an hour | Dec 21 |

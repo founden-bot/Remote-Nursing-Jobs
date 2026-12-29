@@ -7,9 +7,11 @@ description: "19 remote nursing jobs whose posting names Colorado, with the pay 
 
 **19 remote jobs for nurses whose posting names Colorado. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Phone Triage RN (Every Other Weekend)](https://nursingjobs.now/jobs/st-pauls-senior-services/phone-triage-rn-every-other-weekend?utm_source=github&utm_medium=remote-nursing-list) | St. Paul's Senior Services | Lafayette, CO |  | Dec 23 |
 | [RN Nurse Advice Line - Full-Time Nights - Must Live in Denver Metro Area](https://nursingjobs.now/jobs/denver-health/rn-nurse-advice-line-full-time-nights-must-live-in-denver-metro-area?utm_source=github&utm_medium=remote-nursing-list) | Denver Health | Rocky Mountain Poison & Drug Safety - 1391 Speer Blvd, Denver, CO 80204 and 1 more | $37.38 to $56.07 an hour | Dec 17 |

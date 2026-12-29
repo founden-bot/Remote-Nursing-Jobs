@@ -7,7 +7,9 @@ description: "12 remote nursing jobs open at IntellaTriage, with the pay each on
 
 **12 remote jobs for nurses open at IntellaTriage. Updated Dec 29, 2026.** Each opens its posting, from IntellaTriage's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Remote Hospice Triage RN PT 3:30p-11p + rotating Sat & Sun 3:30p-11p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-3-30p-11p-rotating-sat-sun-3-30p-11p-cst?utm_source=github&utm_medium=remote-nursing-list) | Florida, Georgia, Mississippi, Alabama, Tennessee | $25 an hour | Dec 28 |
 | [Remote Hospice Triage RN PT 3:30p-9p + rotating Sat & Sun 9:30a-4p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-3-30p-9p-rotating-sat-sun-9-30a-4p-cst?utm_source=github&utm_medium=remote-nursing-list) | Oklahoma, Missouri, Arkansas | $25 an hour | Dec 28 |

@@ -7,9 +7,11 @@ description: "48 remote nursing jobs whose posting names Massachusetts, with the
 
 **48 remote jobs for nurses whose posting names Massachusetts. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Registered Nurse – Remote](https://nursingjobs.now/jobs/south-boston-community-health-center/registered-nurse-remote?utm_source=github&utm_medium=remote-nursing-list) | South Boston Community Health Center | Boston, MA | $42.64 to $50.91 an hour | Dec 23 |
 | [Clinical Appeal and Grievance Nurse](https://nursingjobs.now/jobs/mass-general-brigham/clinical-appeal-and-grievance-nurse?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA |  | Dec 23 |

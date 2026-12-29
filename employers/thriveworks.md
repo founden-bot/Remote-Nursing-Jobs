@@ -7,7 +7,9 @@ description: "6 remote nursing jobs open at Thriveworks, with the pay each one s
 
 **6 remote jobs for nurses open at Thriveworks. Updated Dec 29, 2026.** Each opens its posting, from Thriveworks's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Weekends and Evenings Remote Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | DE - Remote and 12 more |  | Dec 18 |
 | [Weekends and Evenings Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | NY - Remote and 2 more |  | Dec 18 |

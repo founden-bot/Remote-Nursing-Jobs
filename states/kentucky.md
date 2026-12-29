@@ -7,9 +7,11 @@ description: "5 remote nursing jobs whose posting names Kentucky, with the pay e
 
 **5 remote jobs for nurses whose posting names Kentucky. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Behavioral Health Licensed Practical Nurse (LPN) Transfer Center (Remote)](https://nursingjobs.now/jobs/lifepoint-health/behavioral-health-licensed-practical-nurse-lpn-transfer-center-remote?utm_source=github&utm_medium=remote-nursing-list) | LifePoint Health | Louisville, KY |  | Dec 22 |
 | [Remote Hospice Triage RN PT Every Weekend, Sat & Sun 7:30a-6p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-every-weekend-sat-sun-7-30a-6p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Tennessee, South Carolina, Kentucky | $27 an hour | Dec 1 |

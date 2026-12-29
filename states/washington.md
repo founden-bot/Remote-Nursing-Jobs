@@ -7,9 +7,11 @@ description: "7 remote nursing jobs whose posting names Washington, with the pay
 
 **7 remote jobs for nurses whose posting names Washington. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Revenue Cycle Auditor RN - Remote](https://nursingjobs.now/jobs/providence/revenue-cycle-auditor-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | Providence | Irvine, CA and 4 more | $42.04 to $65.27 an hour | Dec 24 |
 | [Psychiatric Advanced Practice Provider, Washington State, Remote](https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advanced-practice-provider-washington-state-remote?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Washington |  | Dec 17 |

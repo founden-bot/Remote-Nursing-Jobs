@@ -7,9 +7,11 @@ description: "8 remote nursing jobs whose posting names Oregon, with the pay eac
 
 **8 remote jobs for nurses whose posting names Oregon. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Revenue Cycle Auditor RN - Remote](https://nursingjobs.now/jobs/providence/revenue-cycle-auditor-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | Providence | Irvine, CA and 4 more | $42.04 to $65.27 an hour | Dec 24 |
 | [Physician Assistant/Nurse Practitioner Telepsychiatric Mental Health](https://nursingjobs.now/jobs/clear-choice-dermatology/physician-assistant-nurse-practitioner-telepsychiatric-mental-health?utm_source=github&utm_medium=remote-nursing-list) | Clear Choice Dermatology | Warrenton, OR |  | Dec 21 |

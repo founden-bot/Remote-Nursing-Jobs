@@ -7,9 +7,11 @@ description: "6 remote nursing jobs whose posting names Pennsylvania, with the p
 
 **6 remote jobs for nurses whose posting names Pennsylvania. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Home Infusion RN - Independent Contractor (Alexandria, PA)](https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-alexandria-pa?utm_source=github&utm_medium=remote-nursing-list) | AmeriPharma | Alexandria, PA |  | Dec 29 |
 | [RN Case Manager- Lancaster, PA - Remote](https://nursingjobs.now/jobs/davita/rn-case-manager-lancaster-pa-remote?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Chesterbrook, PA |  | Dec 22 |

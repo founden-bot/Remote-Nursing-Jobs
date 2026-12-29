@@ -7,7 +7,9 @@ description: "4 remote nursing jobs open at Baptist Health South Florida, with t
 
 **4 remote jobs for nurses open at Baptist Health South Florida. Updated Dec 29, 2026.** Each opens its posting, from Baptist Health South Florida's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Nurse Auditor, Remote, Business Office, FT, 07A-3:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-auditor-remote-business-office-ft-07a-3-30p?utm_source=github&utm_medium=remote-nursing-list) | Remote, FL |  | Nov 23 |
 | [QA Nurse Coordinator, MCVI Outcomes, FT, 8A-4:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/qa-nurse-coordinator-mcvi-outcomes-ft-8a-4-30p?utm_source=github&utm_medium=remote-nursing-list) | Remote, FL |  | Nov 10 |

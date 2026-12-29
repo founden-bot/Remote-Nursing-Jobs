@@ -7,9 +7,11 @@ description: "8 remote nursing jobs whose posting names Nevada, with the pay eac
 
 **8 remote jobs for nurses whose posting names Nevada. Updated Dec 29, 2026.**
 
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
-| Job | Employer | Where, in the posting | Pay in the posting | Posted |
+| Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | [Hospice Phone Triage (LPN) - Remote](https://nursingjobs.now/jobs/lifecare-home-health/hospice-phone-triage-lpn-remote?utm_source=github&utm_medium=remote-nursing-list) | LifeCare Home Health | Las Vegas, NV |  | Dec 22 |
 | [Nurse Practitioner, Evenings, Nights and Weekends Per Diem](https://nursingjobs.now/jobs/chapters-health-system/nurse-practitioner-evenings-nights-and-weekends-per-diem?utm_source=github&utm_medium=remote-nursing-list) | Chapters Health System | Remote - Florida and 25 more |  | Dec 21 |

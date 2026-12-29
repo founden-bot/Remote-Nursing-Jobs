@@ -7,7 +7,9 @@ description: "6 remote nursing jobs open at Advocate Health, with the pay each o
 
 **6 remote jobs for nurses open at Advocate Health. Updated Dec 29, 2026.** Each opens its posting, from Advocate Health's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Virtual Advanced Practice Provider - Neurology](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-provider-neurology?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Dec 21 |
 | [Virtual Advanced Practice Professional - Women's Health](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-professional-women-s-health?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Dec 17 |

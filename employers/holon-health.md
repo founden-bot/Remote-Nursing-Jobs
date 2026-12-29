@@ -7,7 +7,9 @@ description: "4 remote nursing jobs open at Holon Health, with the pay each one 
 
 **4 remote jobs for nurses open at Holon Health. Updated Dec 29, 2026.** Each opens its posting, from Holon Health's own job board.
 
-| Job | Where, in the posting | Pay in the posting | Posted |
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+| Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Telehealth Nurse Practitioner (Substance Use Disorder) - VT](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-vt?utm_source=github&utm_medium=remote-nursing-list) | Burlington, VT | $72 to $78 an hour | Dec 17 |
 | [Licensed Nurse Practitioner (1099) – License & DEA Sponsorship for State Expansion](https://nursingjobs.now/jobs/holon-health/licensed-nurse-practitioner-1099-license-dea-sponsorship-for-state-expansion?utm_source=github&utm_medium=remote-nursing-list) | Billings, MT and 1 more |  | Dec 17 |
