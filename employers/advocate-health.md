@@ -1,0 +1,19 @@
+---
+title: "Advocate Health Remote Nursing Jobs"
+description: "6 remote nursing jobs open at Advocate Health, with the pay each one states. Updated every day."
+---
+
+# Advocate Health Remote Nursing Jobs
+
+**6 remote jobs for nurses open at Advocate Health. Updated Dec 29, 2026.** Each opens its posting, from Advocate Health's own job board.
+
+| Job | Where, in the posting | Pay in the posting | Posted |
+|---|---|---|---|
+| [Virtual Advanced Practice Provider - Neurology](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-provider-neurology?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Dec 21 |
+| [Virtual Advanced Practice Professional - Women's Health](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-professional-women-s-health?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Dec 17 |
+| [Virtual Advanced Practice Professional - Digestive Health](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-professional-digestive-health?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Dec 17 |
+| [Physician Assistant or Family Nurse Practitioner - Virtual Emergency Care](https://nursingjobs.now/jobs/advocate-health/physician-assistant-or-family-nurse-practitioner-virtual-emergency-care?utm_source=github&utm_medium=remote-nursing-list) | Winston Salem, NC | $59 to $88.50 an hour | Nov 12 |
+| [Virtual Health- Full-Time- NP/PA](https://nursingjobs.now/jobs/advocate-health/virtual-health-full-time-np-pa?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $51.05 to $76.60 an hour | Oct 9 |
+| [Virtual Health-Sleep Specialty- Full-Time- NP/PA](https://nursingjobs.now/jobs/advocate-health/virtual-health-sleep-specialty-full-time-np-pa?utm_source=github&utm_medium=remote-nursing-list) | Charlotte, NC | $47.50 to $71.25 an hour | Jan 11 |
+
+[All remote nursing jobs](../README.md)

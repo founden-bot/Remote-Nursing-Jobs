@@ -1,0 +1,11 @@
+title: "Remote Nursing Jobs"
+description: "Remote nursing jobs in the US: work from home RN, LPN and nurse practitioner jobs in telephone triage, case management, utilization review and virtual care, with the pay in the posting. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Remote-Nursing-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
