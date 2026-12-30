@@ -1,13 +1,13 @@
 ---
 title: "Remote Nurse Practitioner (NP) Jobs"
-description: "58 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
+description: "57 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Nurse Practitioner (NP) Jobs
 
-**58 open, 30 with the pay in the posting. Updated Dec 29, 2026.** The title of the posting names the work.
+**57 open, 29 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -25,7 +25,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Nurse Practitioner, Oncology Navigation](https://nursingjobs.now/jobs/thyme-care/nurse-practitioner-oncology-navigation?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote |  | Dec 15 |
 | [1099 Telehealth Nurse Practitioner,  Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Arizona and 19 more |  | Dec 14 |
 | [1099 Telehealth Nurse Practitioner ,  Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | North Carolina and 19 more |  | Dec 14 |
-| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
+| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Maryland and 19 more |  | Dec 14 |
 | [Telephonic Nurse Practitioner (Part-Time) - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |
 | [Telephonic Nurse Practitioner - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |
 | [Remote Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Dec 7 |
@@ -37,7 +37,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Per Diem Digital Clinician ,  NP (CA license)](https://nursingjobs.now/jobs/galileo/per-diem-digital-clinician-np-ca-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 16 |
 | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/davita/palliative-care-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Richmond, VA |  | Nov 10 |
 | [Digital Nurse Practitioner (Remote, NY License)](https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-ny-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 5 |
-| [Digital Nurse Practitioner (Remote, MA License)](https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-ma-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 5 |
 | [Virtual Functional Medicine - Nurse Practitioner](https://nursingjobs.now/jobs/aligned-modern-health/virtual-functional-medicine-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Aligned Modern Health | Chicago, IL |  | Nov 2 |
 | [BFT Nurse Practitioner Inbasket APP Team Remote work! Local Applicants Only](https://nursingjobs.now/jobs/mass-general-brigham/bft-nurse-practitioner-inbasket-app-team-remote-work-local-applicants-only?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA | $59.04 to $83.59 an hour | Oct 23 |
 | [Telehealth Nurse Practitioner (Full-Time) (Remote)](https://nursingjobs.now/jobs/fast-pace-health/telehealth-nurse-practitioner-full-time-remote?utm_source=github&utm_medium=remote-nursing-list) | Fast Pace Health | United States |  | Oct 20 |

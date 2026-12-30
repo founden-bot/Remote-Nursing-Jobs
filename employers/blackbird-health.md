@@ -5,9 +5,9 @@ description: "8 remote nursing jobs open at Blackbird Health, with the pay each 
 
 # Blackbird Health Remote Nursing Jobs
 
-**8 remote jobs for nurses open at Blackbird Health. Updated Dec 29, 2026.** Each opens its posting, from Blackbird Health's own job board.
+**8 remote jobs for nurses open at Blackbird Health. Updated Dec 30, 2026.** Each opens its posting, from Blackbird Health's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

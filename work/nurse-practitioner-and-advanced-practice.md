@@ -1,18 +1,19 @@
 ---
 title: "Remote Nurse Practitioner Jobs"
-description: "322 remote jobs for nurse practitioners and other advanced practice nurses, with the pay each one states. Updated every day."
+description: "321 remote jobs for nurse practitioners and other advanced practice nurses, with the pay each one states. Updated every day."
 ---
 
 # Remote Nurse Practitioner Jobs
 
-**322 open, 72 with the pay in the posting. Updated Dec 29, 2026.**
+**321 open, 71 with the pay in the posting. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Full-time Inboxologist, NP/PA Primary Care](https://nursingjobs.now/jobs/christianacare/full-time-inboxologist-np-pa-primary-care?utm_source=github&utm_medium=remote-nursing-list) | ChristianaCare | Wilmington, DE |  | Dec 29 |
 | [Clinical Documentation & Coding Auditor (RN or NP)](https://nursingjobs.now/jobs/trio-health-partners/clinical-documentation-coding-auditor-rn-or-np?utm_source=github&utm_medium=remote-nursing-list) | Trio Health Partners | Chicago, IL |  | Dec 24 |
 | [Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP)](https://nursingjobs.now/jobs/amae-health/virtual-psychiatric-mental-health-nurse-practitioner-phmnp?utm_source=github&utm_medium=remote-nursing-list) | Amae Health | Remote (California) |  | Dec 23 |
 | [Neurology Nurse Practitioner](https://nursingjobs.now/jobs/ascension/neurology-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Remote |  | Dec 23 |
@@ -53,8 +54,8 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [APRN Clinical Manager ,  FT W2](https://nursingjobs.now/jobs/allara-health/aprn-clinical-manager-ft-w2?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas, California, New York, Florida |  | Dec 14 |
 | [1099 Telehealth Nurse Practitioner,  Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Arizona and 19 more |  | Dec 14 |
 | [1099 Telehealth Nurse Practitioner ,  Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | North Carolina and 19 more |  | Dec 14 |
-| [Telehealth FNP: FT W2](https://nursingjobs.now/jobs/allara-health/telehealth-fnp-ft-w2?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
-| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
+| [Telehealth FNP: FT W2](https://nursingjobs.now/jobs/allara-health/telehealth-fnp-ft-w2?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | California and 19 more |  | Dec 14 |
+| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Maryland and 19 more |  | Dec 14 |
 | [1099 Telehealth Family Nurse Practitioner ,  Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-family-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | California and 19 more |  | Dec 14 |
 | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/bluesky-telepsych/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | BlueSky Telepsych | Rockford, Illinois and 307 more | $70 to $100 an hour | Dec 12 |
 | [Psychiatric-Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/televero-health/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Televero Health | Indianapolis, IN and 4 more | $85 an hour | Dec 11 |
@@ -68,25 +69,23 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/backpack-healthcare/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Backpack Healthcare | Annapolis, MD and 15 more |  | Dec 8 |
 | [PMHNP](https://nursingjobs.now/jobs/backpack-healthcare/pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Backpack Healthcare | Alexandria, VA and 6 more |  | Dec 8 |
 | [Remote Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Dec 7 |
-| [Adult & Children PMHNP](https://nursingjobs.now/jobs/community-counseling-solutions/adult-children-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Community Counseling Solutions | Remote Worker - N/A |  | Dec 4 |
 | [Nurse Practitioner - Bakersfield (Part-time)](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-bakersfield-part-time?utm_source=github&utm_medium=remote-nursing-list) | Marathon Health | CA-Bakersfield and 1 more |  | Dec 4 |
 | [PMHNP (Psychiatric Mental Health Nurse Practitioner), Full-Time](https://nursingjobs.now/jobs/duly-health-and-care/pmhnp-psychiatric-mental-health-nurse-practitioner-full-time?utm_source=github&utm_medium=remote-nursing-list) | Duly Health and Care | Romeoville, Illinois |  | Dec 2 |
 | [Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote)](https://nursingjobs.now/jobs/equip/telehealth-family-nurse-practitioner-eating-disorders-pst-remote?utm_source=github&utm_medium=remote-nursing-list) | Equip | Remote - USA, United States, Colorado, Nevada, Utah, California, Idaho, Washington, Arizona, New Mexico |  | Nov 30 |
-| [Family Nurse Practitioner (Women’s & Pediatric Primary Care) ,  TX or GA License](https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-tx-or-ga-license?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | Dallas, United States, Fort Worth, San Antonio |  | Nov 30 |
+| [Family Nurse Practitioner (Women’s & Pediatric Primary Care) ,  TX, GA, or CA License](https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-tx-ga-or-ca-license?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | Dallas, United States, Fort Worth, San Antonio |  | Nov 30 |
 | [Remote Cardiology Nurse Practitioner - MS License Required](https://nursingjobs.now/jobs/cadence/remote-cardiology-nurse-practitioner-ms-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Nov 23 |
 | [Remote Cardiology Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-cardiology-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Nov 23 |
 | [Neurology Nurse Practitioner (Active Nebraska license required)](https://nursingjobs.now/jobs/isaac-health/neurology-nurse-practitioner-active-nebraska-license-required?utm_source=github&utm_medium=remote-nursing-list) | Isaac Health | NE |  | Nov 22 |
 | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/included-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Included Health | Remote |  | Nov 20 |
 | [Remote Telehealth Clinician Nurse Practitioner](https://nursingjobs.now/jobs/american-physiatry/remote-telehealth-clinician-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | American Physiatry | N/a, CT |  | Nov 20 |
 | [Intake Psychiatric Mental Health Nurse Practitioner - PMHNP](https://nursingjobs.now/jobs/blackbird-health/intake-psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Blackbird Health | Remote |  | Nov 18 |
-| [Women's Primary Care Provider (CNM/NP) ,  CA, TX, or GA License](https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-ca-tx-or-ga-license?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Nov 17 |
+| [Women's Primary Care Provider (CNM/NP) ,  TX, GA, or CA License](https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-tx-ga-or-ca-license?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Nov 17 |
 | [Per Diem Digital Clinician ,  NP (CA license)](https://nursingjobs.now/jobs/galileo/per-diem-digital-clinician-np-ca-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 16 |
 | [Physician Assistant or Family Nurse Practitioner - Virtual Emergency Care](https://nursingjobs.now/jobs/advocate-health/physician-assistant-or-family-nurse-practitioner-virtual-emergency-care?utm_source=github&utm_medium=remote-nursing-list) | Advocate Health | Winston Salem, NC | $59 to $88.50 an hour | Nov 12 |
 | [Psychiatric Mental Health Nurse Practitioner (PMHNP) – 100% Remote, Oregon-Licensed -Florence RHC based](https://nursingjobs.now/jobs/oregon-integrated-health/psychiatric-mental-health-nurse-practitioner-pmhnp-100-remote-oregon-licensed-florence?utm_source=github&utm_medium=remote-nursing-list) | Oregon Integrated Health | Remote |  | Nov 11 |
 | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/davita/palliative-care-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Richmond, VA |  | Nov 10 |
 | [Digital Nurse Practitioner (Remote, NY License)](https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-ny-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 5 |
 | [Psychiatric Nurse Practitioner - Telehealth Position](https://nursingjobs.now/jobs/hco-behavioral-health/psychiatric-nurse-practitioner-telehealth-position?utm_source=github&utm_medium=remote-nursing-list) | HCO Behavioral Health | New Orleans, LA |  | Nov 5 |
-| [Digital Nurse Practitioner (Remote, MA License)](https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-ma-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Nov 5 |
 | [Virtual Functional Medicine - Nurse Practitioner](https://nursingjobs.now/jobs/aligned-modern-health/virtual-functional-medicine-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Aligned Modern Health | Chicago, IL |  | Nov 2 |
 | [Behavioral Health Quality and Program Manager (PMHNP & PA-C)](https://nursingjobs.now/jobs/ascend-healthcare/behavioral-health-quality-and-program-manager-pmhnp-pa-c?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Remote |  | Oct 29 |
 | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/arc-health-partners/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | Ann Arbor, MI |  | Oct 29 |
@@ -295,7 +294,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Pennsylvania](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-pennsylvania?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Pennsylvania |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - South Carolina](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-carolina?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | South Carolina |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Tennessee](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-tennessee?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Tennessee |  | Mar 20 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Texas |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nationwide?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Remote |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Louisiana](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-louisiana?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Louisiana |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wyoming](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wyoming?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Wyoming |  | Mar 20 |
@@ -304,6 +302,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | New Hampshire |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Rhode Island |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | New York |  | Mar 20 |
+| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Texas |  | Mar 20 |
 | [General Opportunities - Psychiatric Mental Health Nurse Practitioner - PMHNP](https://nursingjobs.now/jobs/blackbird-health/general-opportunities-psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Blackbird Health | New Jersey, Pennsylvania, Virginia |  | Mar 10 |
 | [Nurse Practitioner - Massachusetts (MA) License](https://nursingjobs.now/jobs/midi-health/nurse-practitioner-massachusetts-ma-license?utm_source=github&utm_medium=remote-nursing-list) | Midi Health | Boston, MA | $55 to $75 an hour | Feb 25 |
 | [Virtual Health-Sleep Specialty- Full-Time- NP/PA](https://nursingjobs.now/jobs/advocate-health/virtual-health-sleep-specialty-full-time-np-pa?utm_source=github&utm_medium=remote-nursing-list) | Advocate Health | Charlotte, NC | $47.50 to $71.25 an hour | Jan 11 |

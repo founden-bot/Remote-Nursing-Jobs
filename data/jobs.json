@@ -5,90 +5,288 @@
   "credit": "Jobs from NursingJobs.Now (https://nursingjobs.now)",
   "license": "CC BY 4.0"
  },
- "read": "2026-12-29",
+ "read": "2026-12-30",
  "jobs": [
   {
-   "title": "Home Infusion RN - Independent Contractor (Alexandria, PA)",
-   "employer": "AmeriPharma",
-   "employer_slug": "ameripharma",
+   "title": "RN Clinical Reviewer (CPC Coding Academy) - San Juan, PR - Remote",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
    "places": [
-    "Alexandria, PA"
+    "San Juan, PR"
    ],
-   "states": [
-    "PA"
-   ],
-   "towns": [
-    {
-     "name": "Alexandria",
-     "state": "PA",
-     "slug": "alexandria"
-    }
-   ],
+   "states": [],
+   "towns": [],
    "pay": null,
-   "specialty": {
-    "slug": "infusion-nurse",
-    "name": "Infusion nurse"
-   },
+   "specialty": null,
    "units": [],
    "start": null,
-   "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-alexandria-pa",
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-clinical-reviewer-cpc-coding-academy-san-juan-pr-remote",
    "kind": "nurses"
   },
   {
-   "title": "Home Infusion RN - Independent Contractor (Lawrence, KS)",
-   "employer": "AmeriPharma",
-   "employer_slug": "ameripharma",
+   "title": "Utilization Management RN FML",
+   "employer": "FMOL Health",
+   "employer_slug": "fmol-health",
    "places": [
-    "Lawrence, KS"
+    "Baton Rouge, LA"
    ],
    "states": [
-    "KS"
+    "LA"
    ],
    "towns": [
     {
-     "name": "Lawrence",
-     "state": "KS",
-     "slug": "lawrence"
+     "name": "Baton Rouge",
+     "state": "LA",
+     "slug": "baton-rouge"
     }
    ],
    "pay": null,
    "specialty": {
-    "slug": "infusion-nurse",
-    "name": "Infusion nurse"
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
    },
    "units": [],
    "start": null,
    "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-lawrence-ks",
+   "url": "https://nursingjobs.now/jobs/fmol-health/utilization-management-rn-fml",
    "kind": "nurses"
   },
   {
-   "title": "Home Infusion RN - Independent Contractor (Martinsburg, WV)",
-   "employer": "AmeriPharma",
-   "employer_slug": "ameripharma",
+   "title": "Registered Nurse Research Coordinator",
+   "employer": "Ascension",
+   "employer_slug": "ascension",
    "places": [
-    "Martinsburg, WV"
+    "Tulsa, OK"
    ],
    "states": [
-    "WV"
+    "OK"
    ],
    "towns": [
     {
-     "name": "Martinsburg",
-     "state": "WV",
-     "slug": "martinsburg"
+     "name": "Tulsa",
+     "state": "OK",
+     "slug": "tulsa"
     }
    ],
-   "pay": null,
+   "pay": {
+    "low": 36.37,
+    "high": 68.46
+   },
    "specialty": {
-    "slug": "infusion-nurse",
-    "name": "Infusion nurse"
+    "slug": "research-nurse",
+    "name": "Research nurse"
    },
    "units": [],
    "start": null,
    "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/ameripharma/home-infusion-rn-independent-contractor-martinsburg-wv",
+   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-research-coordinator",
+   "kind": "nurses"
+  },
+  {
+   "title": "Registered Nurse II- (RN) Virtual Clinic",
+   "employer": "Duke Health",
+   "employer_slug": "duke-health",
+   "places": [
+    "Remote, NC"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "ambulatory-care-nurse",
+    "name": "Clinic RN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/duke-health/registered-nurse-ii-rn-virtual-clinic",
+   "kind": "nurses"
+  },
+  {
+   "title": "National Nursing Program Specialist",
+   "employer": "Soleo Health",
+   "employer_slug": "soleo-health",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/soleo-health/national-nursing-program-specialist",
+   "kind": "nurses"
+  },
+  {
+   "title": "Utilization Management Nurse Consultant (Remote)",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Work at Home, GA",
+    "Work at Home, NY",
+    "Atlanta, GA"
+   ],
+   "states": [
+    "GA",
+    "NY"
+   ],
+   "towns": [
+    {
+     "name": "Atlanta",
+     "state": "GA",
+     "slug": "atlanta"
+    }
+   ],
+   "pay": {
+    "low": 26.01,
+    "high": 74.78
+   },
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote",
+   "kind": "nurses"
+  },
+  {
+   "title": "Denial & Appeals Administrator (RN) - 30 hours (3, 10's, Weekend, Days)",
+   "employer": "Boston Medical Center",
+   "employer_slug": "boston-medical-center",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 43.03,
+    "high": 62.5
+   },
+   "specialty": {
+    "slug": "nurse-manager",
+    "name": "Nurse manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-30-hours-3-10-s-weekend-days",
+   "kind": "nurses"
+  },
+  {
+   "title": "Utilization Review RN - PRN - Days & Weekends",
+   "employer": "Northeast Georgia Health System",
+   "employer_slug": "northeast-georgia-health-system",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/northeast-georgia-health-system/utilization-review-rn-prn-days-weekends",
+   "kind": "nurses"
+  },
+  {
+   "title": "Remote Hospice Triage RN PT Every Saturday 8:30a-5p CST",
+   "employer": "IntellaTriage",
+   "employer_slug": "intellatriage",
+   "places": [
+    "Florida, United States, Georgia, South Carolina"
+   ],
+   "states": [
+    "SC"
+   ],
+   "towns": [],
+   "pay": {
+    "low": 27,
+    "high": 27
+   },
+   "specialty": {
+    "slug": "hospice-nurse",
+    "name": "Hospice nurse"
+   },
+   "units": [
+    "home-health-and-hospice"
+   ],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-every-saturday-8-30a-5p-cst",
+   "kind": "nurses"
+  },
+  {
+   "title": "Compliance UM Nurse 2",
+   "employer": "Humana",
+   "employer_slug": "humana",
+   "places": [
+    "Remote, KY"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/humana/compliance-um-nurse-2",
+   "kind": "nurses"
+  },
+  {
+   "title": "Denial & Appeals Administrator (RN) (40 Hours, Permanent Days, Monday-Friday)",
+   "employer": "Boston Medical Center",
+   "employer_slug": "boston-medical-center",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 43.03,
+    "high": 62.5
+   },
+   "specialty": {
+    "slug": "nurse-manager",
+    "name": "Nurse manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-40-hours-permanent-days-monday-friday",
+   "kind": "nurses"
+  },
+  {
+   "title": "Utilization Management Nurse Consultant - Concurrent Review (Remote)",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Work at Home, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "towns": [],
+   "pay": {
+    "low": 26.01,
+    "high": 74.78
+   },
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-concurrent-review-remote",
    "kind": "nurses"
   },
   {
@@ -96,8 +294,7 @@
    "employer": "Humana",
    "employer_slug": "humana",
    "places": [
-    "Remote, SC",
-    "Remote, IL"
+    "Remote, SC"
    ],
    "states": [],
    "towns": [],
@@ -110,6 +307,28 @@
    "start": null,
    "posted": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/humana/care-manager-telephonic-nurse",
+   "kind": "nurses"
+  },
+  {
+   "title": "Case Manager Registered Nurse - Compact RN Licensure Required",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Work at Home, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required",
    "kind": "nurses"
   },
   {
@@ -202,28 +421,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Case Manager Registered Nurse - Compact RN Licensure Required",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required",
-   "kind": "nurses"
-  },
-  {
    "title": "Remote Hospice Triage RN PT 3:30p-9p + rotating Sat & Sun 9:30a-4p CST",
    "employer": "IntellaTriage",
    "employer_slug": "intellatriage",
@@ -307,31 +504,6 @@
    "start": null,
    "posted": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/providence/revenue-cycle-auditor-rn-remote",
-   "kind": "nurses"
-  },
-  {
-   "title": "RN Workflow Specialist",
-   "employer": "Addus HomeCare",
-   "employer_slug": "addus-homecare",
-   "places": [
-    "Albuquerque, NM"
-   ],
-   "states": [
-    "NM"
-   ],
-   "towns": [
-    {
-     "name": "Albuquerque",
-     "state": "NM",
-     "slug": "albuquerque"
-    }
-   ],
-   "pay": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/addus-homecare/rn-workflow-specialist",
    "kind": "nurses"
   },
   {
@@ -600,36 +772,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Behavioral Health Licensed Practical Nurse (LPN) Transfer Center (Remote)",
-   "employer": "LifePoint Health",
-   "employer_slug": "lifepoint-health",
-   "places": [
-    "Louisville, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "towns": [
-    {
-     "name": "Louisville",
-     "state": "KY",
-     "slug": "louisville"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/behavioral-health-licensed-practical-nurse-lpn-transfer-center-remote",
-   "kind": "nurses"
-  },
-  {
    "title": "Hospice Phone Triage (LPN) - Remote",
    "employer": "LifeCare Home Health",
    "employer_slug": "lifecare-home-health",
@@ -732,31 +874,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Utilization Management Nurse Consultant (Remote)",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "towns": [],
-   "pay": {
-    "low": 26.01,
-    "high": 56.14
-   },
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote",
-   "kind": "nurses"
-  },
-  {
    "title": "Oncology Prior Authorization Case Manager, Non-RN - Remote",
    "employer": "University of Miami",
    "employer_slug": "university-of-miami",
@@ -784,6 +901,26 @@
    "start": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/university-of-miami/oncology-prior-authorization-case-manager-non-rn-remote",
+   "kind": "nurses"
+  },
+  {
+   "title": "Field Care Manager, RN",
+   "employer": "Humana",
+   "employer_slug": "humana",
+   "places": [
+    "Remote, IL"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/humana/field-care-manager-rn",
    "kind": "nurses"
   },
   {
@@ -815,23 +952,31 @@
    "kind": "nurses"
   },
   {
-   "title": "Field Care Manager, RN",
-   "employer": "Humana",
-   "employer_slug": "humana",
+   "title": "RN Triage",
+   "employer": "Allina Health",
+   "employer_slug": "allina-health",
    "places": [
-    "Remote, IL"
+    "Minneapolis, MN"
    ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
+   "states": [
+    "MN"
+   ],
+   "towns": [
+    {
+     "name": "Minneapolis",
+     "state": "MN",
+     "slug": "minneapolis"
+    }
+   ],
+   "pay": {
+    "low": 40.08,
+    "high": 54.93
    },
+   "specialty": null,
    "units": [],
    "start": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/humana/field-care-manager-rn",
+   "posted": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/allina-health/rn-triage",
    "kind": "nurses"
   },
   {
@@ -862,62 +1007,6 @@
    "start": null,
    "posted": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/lifecare-home-health/remote-clinical-manager-rn-home-health",
-   "kind": "nurses"
-  },
-  {
-   "title": "RN Triage",
-   "employer": "Allina Health",
-   "employer_slug": "allina-health",
-   "places": [
-    "Minneapolis, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "towns": [
-    {
-     "name": "Minneapolis",
-     "state": "MN",
-     "slug": "minneapolis"
-    }
-   ],
-   "pay": {
-    "low": 40.08,
-    "high": 54.93
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/allina-health/rn-triage",
-   "kind": "nurses"
-  },
-  {
-   "title": "Integrated Case Manager, Registered Nurse- Virginia Remote",
-   "employer": "Sentara Health",
-   "employer_slug": "sentara-health",
-   "places": [
-    "Virginia Beach, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "towns": [
-    {
-     "name": "Virginia Beach",
-     "state": "VA",
-     "slug": "virginia-beach"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/sentara-health/integrated-case-manager-registered-nurse-virginia-remote",
    "kind": "nurses"
   },
   {
@@ -1082,6 +1171,25 @@
    "start": null,
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/gohealth-urgent-care/licensed-practical-nurse",
+   "kind": "nurses"
+  },
+  {
+   "title": "Hospice Phone Triage RN - PART TIME (30 hours) - Nights/Weekends",
+   "employer": "Mercy",
+   "employer_slug": "mercy",
+   "places": [
+    "Mercy Ministry Office"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": null,
+   "units": [
+    "home-health-and-hospice"
+   ],
+   "start": null,
+   "posted": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/hospice-phone-triage-rn-part-time-30-hours-nights-weekends",
    "kind": "nurses"
   },
   {
@@ -1255,34 +1363,6 @@
    "kind": "nurses"
   },
   {
-   "title": "RN Nurse Advice Line - Full-Time Nights - Must Live in Denver Metro Area",
-   "employer": "Denver Health",
-   "employer_slug": "denver-health",
-   "places": [
-    "Rocky Mountain Poison & Drug Safety - 1391 Speer Blvd, Denver, CO 80204; Fully Remote (CO)"
-   ],
-   "states": [
-    "CO"
-   ],
-   "towns": [
-    {
-     "name": "Denver",
-     "state": "CO",
-     "slug": "denver"
-    }
-   ],
-   "pay": {
-    "low": 37.38,
-    "high": 56.07
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/denver-health/rn-nurse-advice-line-full-time-nights-must-live-in-denver-metro-area",
-   "kind": "nurses"
-  },
-  {
    "title": "Utilization Management Nurse Consultant - Work at Home - EST/CST",
    "employer": "CVS Health",
    "employer_slug": "cvs-health",
@@ -1305,6 +1385,26 @@
    "start": null,
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-work-at-home-est-cst",
+   "kind": "nurses"
+  },
+  {
+   "title": "Primary Care Nursing Manager (RN)",
+   "employer": "Mercy",
+   "employer_slug": "mercy",
+   "places": [
+    "Mercy Technology Services"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "nurse-manager",
+    "name": "Nurse manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/mercy/primary-care-nursing-manager-rn",
    "kind": "nurses"
   },
   {
@@ -1438,29 +1538,6 @@
    "start": null,
    "posted": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/sr-clinical-appeals-rn-remote",
-   "kind": "nurses"
-  },
-  {
-   "title": "LPN Clinic - Transitional Virtual Care",
-   "employer": "MultiCare Health System",
-   "employer_slug": "multicare-health-system",
-   "places": [
-    "Remote, USA"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 30.4,
-    "high": 43.75
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/multicare-health-system/lpn-clinic-transitional-virtual-care",
    "kind": "nurses"
   },
   {
@@ -1686,34 +1763,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Ambulatory Registered Nurse (Remote) - Carbondale General - FT - Day",
-   "employer": "Stormont Vail Health",
-   "employer_slug": "stormont-vail-health",
-   "places": [
-    "Carbondale, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "towns": [
-    {
-     "name": "Carbondale",
-     "state": "KS",
-     "slug": "carbondale"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "ambulatory-care-nurse",
-    "name": "Clinic RN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-carbondale-general-ft-day",
-   "kind": "nurses"
-  },
-  {
    "title": "Hospice Intake Nurse Coordinator (Remote)",
    "employer": "Ennoble Care",
    "employer_slug": "ennoble-care",
@@ -1877,65 +1926,6 @@
    "start": null,
    "posted": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/bon-secours/licensed-practical-nurse-lpn-care-coordination-population-health",
-   "kind": "nurses"
-  },
-  {
-   "title": "Nurse Advice Line - 3x10s, 1 weekend shift required per week - Must Live in Denver Metro Area",
-   "employer": "Denver Health",
-   "employer_slug": "denver-health",
-   "places": [
-    "Rocky Mountain Poison & Drug Safety - 1391 Speer Blvd, Denver, CO 80204; Fully Remote (CO)"
-   ],
-   "states": [
-    "CO"
-   ],
-   "towns": [
-    {
-     "name": "Denver",
-     "state": "CO",
-     "slug": "denver"
-    }
-   ],
-   "pay": {
-    "low": 37.38,
-    "high": 56.07
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/denver-health/nurse-advice-line-3x10s-1-weekend-shift-required-per-week-must-live-in-denver-metro-area",
-   "kind": "nurses"
-  },
-  {
-   "title": "LVN Service Coordinator - Telephonic Role - Remote TX",
-   "employer": "UnitedHealth Group",
-   "employer_slug": "unitedhealth-group",
-   "places": [
-    "Sugar Land, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [
-    {
-     "name": "Sugar Land",
-     "state": "TX",
-     "slug": "sugar-land"
-    }
-   ],
-   "pay": {
-    "low": 24,
-    "high": 43
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/lvn-service-coordinator-telephonic-role-remote-tx",
    "kind": "nurses"
   },
   {
@@ -2400,6 +2390,34 @@
    "kind": "nurses"
   },
   {
+   "title": "Preoperative ASC Intake RN - Remote in WA",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Everett, WA"
+   ],
+   "states": [
+    "WA"
+   ],
+   "towns": [
+    {
+     "name": "Everett",
+     "state": "WA",
+     "slug": "everett"
+    }
+   ],
+   "pay": {
+    "low": 29,
+    "high": 52
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/preoperative-asc-intake-rn-remote-in-wa",
+   "kind": "nurses"
+  },
+  {
    "title": "Nurse Care Manager, Praxis Health",
    "employer": "Praxis Health",
    "employer_slug": "praxis-health",
@@ -2596,6 +2614,25 @@
    "start": null,
    "posted": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/kaiser-permanente/utilization-review-nurse-ii",
+   "kind": "nurses"
+  },
+  {
+   "title": "Revenue Integrity RN",
+   "employer": "Baptist Health (Kentucky)",
+   "employer_slug": "baptist-health-kentucky",
+   "places": [
+    "Kentucky"
+   ],
+   "states": [
+    "KY"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-11-30",
+   "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/revenue-integrity-rn",
    "kind": "nurses"
   },
   {
@@ -2935,36 +2972,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Triage Medical Assistant (MA) / Registered Nurse (RN) - Virtual Care - Pediatrics",
-   "employer": "Modern Pediatrics",
-   "employer_slug": "modern-pediatrics",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [
-    {
-     "name": "Austin",
-     "state": "TX",
-     "slug": "austin"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "pediatric-nurse",
-    "name": "Peds nurse"
-   },
-   "units": [
-    "pediatrics"
-   ],
-   "start": null,
-   "posted": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/modern-pediatrics/triage-medical-assistant-ma-registered-nurse-rn-virtual-care-pediatrics",
-   "kind": "nurses"
-  },
-  {
    "title": "Quality Assurance Nurse (RN/LPN) – Home Health (Part-Time)",
    "employer": "Reliable Home Care Providers",
    "employer_slug": "reliable-home-care-providers",
@@ -2999,6 +3006,36 @@
    "start": null,
    "posted": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/walgreens/registered-nurse-rn-specialty-fertility",
+   "kind": "nurses"
+  },
+  {
+   "title": "Triage Medical Assistant (MA) / Registered Nurse (RN) - Virtual Care - Pediatrics",
+   "employer": "Modern Pediatrics",
+   "employer_slug": "modern-pediatrics",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "towns": [
+    {
+     "name": "Austin",
+     "state": "TX",
+     "slug": "austin"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "pediatric-nurse",
+    "name": "Peds nurse"
+   },
+   "units": [
+    "pediatrics"
+   ],
+   "start": null,
+   "posted": "2026-11-18",
+   "url": "https://nursingjobs.now/jobs/modern-pediatrics/triage-medical-assistant-ma-registered-nurse-rn-virtual-care-pediatrics",
    "kind": "nurses"
   },
   {
@@ -4444,6 +4481,34 @@
    "kind": "nurses"
   },
   {
+   "title": "Full-time Inboxologist, NP/PA Primary Care",
+   "employer": "ChristianaCare",
+   "employer_slug": "christianacare",
+   "places": [
+    "Wilmington, DE"
+   ],
+   "states": [
+    "DE"
+   ],
+   "towns": [
+    {
+     "name": "Wilmington",
+     "state": "DE",
+     "slug": "wilmington"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "advanced-practice-provider",
+    "name": "APP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/christianacare/full-time-inboxologist-np-pa-primary-care",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Clinical Documentation & Coding Auditor (RN or NP)",
    "employer": "Trio Health Partners",
    "employer_slug": "trio-health-partners",
@@ -5547,7 +5612,6 @@
     "Illinois, United States",
     "Virginia, United States",
     "Maryland, United States",
-    "Texas, United States",
     "District of Columbia (DC), United States",
     "New York, United States",
     "California, United States",
@@ -5561,7 +5625,8 @@
     "Florida, United States",
     "Delaware, United States",
     "Connecticut, United States",
-    "United States , United States"
+    "United States , United States",
+    "Texas, United States"
    ],
    "states": [
     "AZ",
@@ -5569,7 +5634,6 @@
     "IL",
     "VA",
     "MD",
-    "TX",
     "DC",
     "NY",
     "CA",
@@ -5582,7 +5646,8 @@
     "MA",
     "FL",
     "DE",
-    "CT"
+    "CT",
+    "TX"
    ],
    "towns": [],
    "pay": null,
@@ -5613,14 +5678,14 @@
     "Nevada, United States",
     "Washington, United States",
     "Ohio, United States",
-    "Texas, United States",
     "Florida, United States",
     "Illinois, United States",
     "Michigan, United States",
     "Virginia, United States",
     "New York, United States",
     "California, United States",
-    "Maryland, United States"
+    "Maryland, United States",
+    "Texas, United States"
    ],
    "states": [
     "NC",
@@ -5634,14 +5699,14 @@
     "NV",
     "WA",
     "OH",
-    "TX",
     "FL",
     "IL",
     "MI",
     "VA",
     "NY",
     "CA",
-    "MD"
+    "MD",
+    "TX"
    ],
    "towns": [],
    "pay": null,
@@ -5660,7 +5725,6 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
-    "Texas, United States",
     "California, United States",
     "United States , United States",
     "Arizona, United States",
@@ -5679,10 +5743,10 @@
     "Maryland, United States",
     "Virginia, United States",
     "Illinois, United States",
-    "New York, United States"
+    "New York, United States",
+    "Texas, United States"
    ],
    "states": [
-    "TX",
     "CA",
     "AZ",
     "CO",
@@ -5700,7 +5764,8 @@
     "MD",
     "VA",
     "IL",
-    "NY"
+    "NY",
+    "TX"
    ],
    "towns": [],
    "pay": null,
@@ -5719,7 +5784,6 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
-    "Texas, United States",
     "Maryland, United States",
     "Illinois, United States",
     "Michigan, United States",
@@ -5738,10 +5802,10 @@
     "Connecticut, United States",
     "Washington, United States",
     "United States , United States",
-    "California, United States"
+    "California, United States",
+    "Texas, United States"
    ],
    "states": [
-    "TX",
     "MD",
     "IL",
     "MI",
@@ -5759,7 +5823,8 @@
     "NJ",
     "CT",
     "WA",
-    "CA"
+    "CA",
+    "TX"
    ],
    "towns": [],
    "pay": null,
@@ -5854,9 +5919,9 @@
     "Peoria, Illinois, United States",
     "Minnesota, United States",
     "North Carolina, United States",
-    "Texas, United States",
     "Illinois, United States",
     "Ohio, United States",
+    "Texas, United States",
     "United States Remote",
     "Tennessee, United States",
     "Colorado, United States",
@@ -5864,11 +5929,11 @@
     "Massachusetts, United States",
     "United States- Remote",
     "Illinois City, Illinois, United States",
+    "Lubbock. Texas",
+    "Garland. Texas",
     "Grand Prairie, Texas",
     "Amarillo, Texas",
     "Irving, Texas",
-    "Lubbock. Texas",
-    "Garland. Texas",
     "Laredo, Texas",
     "Plano, Texas",
     "Corpus Christi, Texas",
@@ -5897,9 +5962,6 @@
     "Black Mountain, North Carolina",
     "Dunn, North Carolina",
     "Conover, North Carolina",
-    "Richardson, Texas",
-    "College Station, Texas",
-    "Round Rock, Texas",
     "Burien, Washington",
     "Olympia, Washington",
     "Lacey, Washington",
@@ -5920,6 +5982,9 @@
     "Bel Air South, Maryland",
     "Waltham, Massachusetts",
     "Pittsfield, Massachusetts",
+    "Richardson, Texas",
+    "College Station, Texas",
+    "Round Rock, Texas",
     "Eagan, Minnesota",
     "Saint Cloud, Minnesota",
     "Maple Grove, Minnesota",
@@ -5929,9 +5994,7 @@
     "Ogden, North Carolina",
     "Zebulon, North Carolina",
     "Oxford, North Carolina",
-    "Pearland, Texas",
     "Abilene, Texas",
-    "Lewisville, Texas",
     "Shoreline, Washington",
     "Lakewood, Washington",
     "Richland, Washington",
@@ -5953,15 +6016,14 @@
     "Brockton, Massachusetts",
     "White Bear Lake, Minnesota",
     "Coon Rapids, Minnesota",
+    "Pearland, Texas",
+    "Lewisville, Texas",
     "Bloomingdale, Illinois",
     "Roselle, Illinois",
     "Machesney Park, Illinois",
     "Rockingham, North Carolina",
     "Wesley Chapel, North Carolina",
     "Kings Grant, North Carolina",
-    "Carrollton, Texas",
-    "Midland, Texas",
-    "Waco, Texas",
     "Sammamish, Washington",
     "South Hill, Washington",
     "Marysville, Washington",
@@ -5983,6 +6045,9 @@
     "Faribault, Minnesota",
     "Willmar, Minnesota",
     "Shakopee, Minnesota",
+    "Carrollton, Texas",
+    "Midland, Texas",
+    "Waco, Texas",
     "Maywood, Illinois",
     "Lisle, Illinois",
     "Loves Park, Illinois",
@@ -5991,7 +6056,6 @@
     "Oak Island, North Carolina",
     "McAllen, Texas",
     "Pasadena, Texas",
-    "Mesquite, Texas",
     "Redmond, Washington",
     "Pasco, Washington",
     "Kennewick, Washington",
@@ -6014,13 +6078,12 @@
     "Framingham, Massachusetts",
     "Minnetonka, Minnesota",
     "Eden Prairie, Minnesota",
+    "Mesquite, Texas",
     "Arlington Heights, Illinois",
     "Schaumburg, Illinois",
     "Cicero, Illinois",
     "Boone, North Carolina",
     "Gastonia, North Carolina",
-    "Denton, Texas",
-    "Killeen, Texas",
     "Brownsville, Texas",
     "Auburn, Washington",
     "Kirkland, Washington",
@@ -6040,11 +6103,12 @@
     "Blaine, Minnesota",
     "Lakeville, Minnesota",
     "Woodbury, Minnesota",
+    "Denton, Texas",
+    "Killeen, Texas",
     "Parma, Ohio",
     "Wake Forest, North Carolina",
     "Mooresville, North Carolina",
     "Rocky Mount, North Carolina",
-    "McKinney, Texas",
     "Yakima, Washington",
     "Federal Way, Washington",
     "Renton, Washington",
@@ -6066,6 +6130,7 @@
     "Elmhurst, Illinois",
     "Wheaton, Illinois",
     "Des Plaines, Illinois",
+    "McKinney, Texas",
     "Kannapolis, North Carolina",
     "Burlington, North Carolina",
     "Jacksonville, North Carolina",
@@ -6090,10 +6155,10 @@
     "Lorain, Ohio",
     "Canton, Ohio",
     "Dayton, Ohio",
-    "Garland, Texas",
     "Berwyn, Illinois",
     "Decatur, Illinois",
     "Evanston, Illinois",
+    "Garland, Texas",
     "Gilbert, Arizona",
     "Yuma, Arizona",
     "Tempe, Arizona",
@@ -6124,11 +6189,11 @@
     "Champaign, Illinois",
     "Peoria, Illinois",
     "Elgin, Illinois",
+    "Austin,Texas",
+    "San Antonio,Texas",
     "Arlington,Texas",
     "El Paso,Texas",
     "Fort Worth,Texas",
-    "Austin,Texas",
-    "San Antonio,Texas",
     "Cincinnati, Ohio",
     "Cleveland, Ohio",
     "Columbus, Ohio",
@@ -6388,21 +6453,6 @@
      "slug": "conover"
     },
     {
-     "name": "Richardson",
-     "state": "TX",
-     "slug": "richardson"
-    },
-    {
-     "name": "College Station",
-     "state": "TX",
-     "slug": "college-station"
-    },
-    {
-     "name": "Round Rock",
-     "state": "TX",
-     "slug": "round-rock"
-    },
-    {
      "name": "Burien",
      "state": "WA",
      "slug": "burien"
@@ -6503,6 +6553,21 @@
      "slug": "pittsfield"
     },
     {
+     "name": "Richardson",
+     "state": "TX",
+     "slug": "richardson"
+    },
+    {
+     "name": "College Station",
+     "state": "TX",
+     "slug": "college-station"
+    },
+    {
+     "name": "Round Rock",
+     "state": "TX",
+     "slug": "round-rock"
+    },
+    {
      "name": "Eagan",
      "state": "MN",
      "slug": "eagan"
@@ -6548,19 +6613,9 @@
      "slug": "oxford"
     },
     {
-     "name": "Pearland",
-     "state": "TX",
-     "slug": "pearland"
-    },
-    {
      "name": "Abilene",
      "state": "TX",
      "slug": "abilene"
-    },
-    {
-     "name": "Lewisville",
-     "state": "TX",
-     "slug": "lewisville"
     },
     {
      "name": "Shoreline",
@@ -6668,6 +6723,16 @@
      "slug": "coon-rapids"
     },
     {
+     "name": "Pearland",
+     "state": "TX",
+     "slug": "pearland"
+    },
+    {
+     "name": "Lewisville",
+     "state": "TX",
+     "slug": "lewisville"
+    },
+    {
      "name": "Bloomingdale",
      "state": "IL",
      "slug": "bloomingdale"
@@ -6696,21 +6761,6 @@
      "name": "Kings Grant",
      "state": "NC",
      "slug": "kings-grant"
-    },
-    {
-     "name": "Carrollton",
-     "state": "TX",
-     "slug": "carrollton"
-    },
-    {
-     "name": "Midland",
-     "state": "TX",
-     "slug": "midland"
-    },
-    {
-     "name": "Waco",
-     "state": "TX",
-     "slug": "waco"
     },
     {
      "name": "Sammamish",
@@ -6818,6 +6868,21 @@
      "slug": "shakopee"
     },
     {
+     "name": "Carrollton",
+     "state": "TX",
+     "slug": "carrollton"
+    },
+    {
+     "name": "Midland",
+     "state": "TX",
+     "slug": "midland"
+    },
+    {
+     "name": "Waco",
+     "state": "TX",
+     "slug": "waco"
+    },
+    {
      "name": "Maywood",
      "state": "IL",
      "slug": "maywood"
@@ -6856,11 +6921,6 @@
      "name": "Pasadena",
      "state": "TX",
      "slug": "pasadena"
-    },
-    {
-     "name": "Mesquite",
-     "state": "TX",
-     "slug": "mesquite"
     },
     {
      "name": "Redmond",
@@ -6963,6 +7023,11 @@
      "slug": "eden-prairie"
     },
     {
+     "name": "Mesquite",
+     "state": "TX",
+     "slug": "mesquite"
+    },
+    {
      "name": "Arlington Heights",
      "state": "IL",
      "slug": "arlington-heights"
@@ -6986,16 +7051,6 @@
      "name": "Gastonia",
      "state": "NC",
      "slug": "gastonia"
-    },
-    {
-     "name": "Denton",
-     "state": "TX",
-     "slug": "denton"
-    },
-    {
-     "name": "Killeen",
-     "state": "TX",
-     "slug": "killeen"
     },
     {
      "name": "Brownsville",
@@ -7093,6 +7148,16 @@
      "slug": "woodbury"
     },
     {
+     "name": "Denton",
+     "state": "TX",
+     "slug": "denton"
+    },
+    {
+     "name": "Killeen",
+     "state": "TX",
+     "slug": "killeen"
+    },
+    {
      "name": "Parma",
      "state": "OH",
      "slug": "parma"
@@ -7111,11 +7176,6 @@
      "name": "Rocky Mount",
      "state": "NC",
      "slug": "rocky-mount"
-    },
-    {
-     "name": "McKinney",
-     "state": "TX",
-     "slug": "mckinney"
     },
     {
      "name": "Yakima",
@@ -7216,6 +7276,11 @@
      "name": "Des Plaines",
      "state": "IL",
      "slug": "des-plaines"
+    },
+    {
+     "name": "McKinney",
+     "state": "TX",
+     "slug": "mckinney"
     },
     {
      "name": "Kannapolis",
@@ -7333,11 +7398,6 @@
      "slug": "dayton"
     },
     {
-     "name": "Garland",
-     "state": "TX",
-     "slug": "garland"
-    },
-    {
      "name": "Berwyn",
      "state": "IL",
      "slug": "berwyn"
@@ -7351,6 +7411,11 @@
      "name": "Evanston",
      "state": "IL",
      "slug": "evanston"
+    },
+    {
+     "name": "Garland",
+     "state": "TX",
+     "slug": "garland"
     },
     {
      "name": "Gilbert",
@@ -8073,26 +8138,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Adult & Children PMHNP",
-   "employer": "Community Counseling Solutions",
-   "employer_slug": "community-counseling-solutions",
-   "places": [
-    "Remote Worker - N/A"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/community-counseling-solutions/adult-children-pmhnp",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Nurse Practitioner - Bakersfield (Part-time)",
    "employer": "Marathon Health",
    "employer_slug": "marathon-health",
@@ -8171,7 +8216,7 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Family Nurse Practitioner (Women’s & Pediatric Primary Care) | TX or GA License",
+   "title": "Family Nurse Practitioner (Women’s & Pediatric Primary Care) | TX, GA, or CA License",
    "employer": "Pomelo Care",
    "employer_slug": "pomelo-care",
    "places": [
@@ -8189,7 +8234,7 @@
    ],
    "start": null,
    "posted": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-tx-or-ga-license",
+   "url": "https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-tx-ga-or-ca-license",
    "kind": "nurse-practitioners"
   },
   {
@@ -8327,7 +8372,7 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Women's Primary Care Provider (CNM/NP) | CA, TX, or GA License",
+   "title": "Women's Primary Care Provider (CNM/NP) | TX, GA, or CA License",
    "employer": "Pomelo Care",
    "employer_slug": "pomelo-care",
    "places": [
@@ -8345,7 +8390,7 @@
    ],
    "start": null,
    "posted": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-ca-tx-or-ga-license",
+   "url": "https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-tx-ga-or-ca-license",
    "kind": "nurse-practitioners"
   },
   {
@@ -8503,29 +8548,6 @@
    "start": null,
    "posted": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/hco-behavioral-health/psychiatric-nurse-practitioner-telehealth-position",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Digital Nurse Practitioner (Remote, MA License)",
-   "employer": "Galileo",
-   "employer_slug": "galileo",
-   "places": [
-    "Remote, United States"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 80,
-    "high": 80
-   },
-   "specialty": {
-    "slug": "nurse-practitioner",
-    "name": "NP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-11-05",
-   "url": "https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-ma-license",
    "kind": "nurse-practitioners"
   },
   {
@@ -14516,36 +14538,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Texas",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Texas, United States, Dallas, TX, Houston, TX, San Antonio, TX, Fort Worth, TX, Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [
-    {
-     "name": "San Antonio",
-     "state": "TX",
-     "slug": "san-antonio"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -14775,6 +14767,36 @@
    "start": null,
    "posted": "2026-03-20",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Texas",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Texas, United States, Dallas, TX, Houston, TX, San Antonio, TX, Fort Worth, TX, Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "towns": [
+    {
+     "name": "San Antonio",
+     "state": "TX",
+     "slug": "san-antonio"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-03-20",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas",
    "kind": "nurse-practitioners"
   },
   {

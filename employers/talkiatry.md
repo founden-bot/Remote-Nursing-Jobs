@@ -5,9 +5,9 @@ description: "52 remote nursing jobs open at Talkiatry, with the pay each one st
 
 # Talkiatry Remote Nursing Jobs
 
-**52 remote jobs for nurses open at Talkiatry. Updated Dec 29, 2026.** Each opens its posting, from Talkiatry's own job board.
+**52 remote jobs for nurses open at Talkiatry. Updated Dec 30, 2026.** Each opens its posting, from Talkiatry's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
@@ -54,7 +54,6 @@ description: "52 remote nursing jobs open at Talkiatry, with the pay each one st
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Pennsylvania](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-pennsylvania?utm_source=github&utm_medium=remote-nursing-list) | Pennsylvania |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - South Carolina](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-carolina?utm_source=github&utm_medium=remote-nursing-list) | South Carolina |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Tennessee](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-tennessee?utm_source=github&utm_medium=remote-nursing-list) | Tennessee |  | Mar 20 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Texas |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nationwide?utm_source=github&utm_medium=remote-nursing-list) | Remote |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Louisiana](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-louisiana?utm_source=github&utm_medium=remote-nursing-list) | Louisiana |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wyoming](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wyoming?utm_source=github&utm_medium=remote-nursing-list) | Wyoming |  | Mar 20 |
@@ -63,5 +62,6 @@ description: "52 remote nursing jobs open at Talkiatry, with the pay each one st
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire?utm_source=github&utm_medium=remote-nursing-list) | New Hampshire |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=remote-nursing-list) | Rhode Island |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=remote-nursing-list) | New York |  | Mar 20 |
+| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Texas |  | Mar 20 |
 
 [All remote nursing jobs](../README.md)

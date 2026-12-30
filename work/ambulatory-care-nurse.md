@@ -5,15 +5,15 @@ description: "3 remote Clinic RN jobs in the US, with the pay each one states. U
 
 # Remote Clinic RN Jobs
 
-**3 open, 1 with the pay in the posting. Updated Dec 29, 2026.** The title of the posting names the work.
+**3 open, 1 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| [Ambulatory Registered Nurse (Remote) - Carbondale General - FT - Day](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-carbondale-general-ft-day?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Carbondale, KS |  | Dec 15 |
+| [Registered Nurse II- (RN) Virtual Clinic](https://nursingjobs.now/jobs/duke-health/registered-nurse-ii-rn-virtual-clinic?utm_source=github&utm_medium=remote-nursing-list) | Duke Health | Remote, NC |  | Dec 29 |
 | [Clinic Office Assistant; RN, LPN, CMA/RMA (Phone Nurse)](https://nursingjobs.now/jobs/deaconess-health-system/clinic-office-assistant-rn-lpn-cma-rma-phone-nurse?utm_source=github&utm_medium=remote-nursing-list) | Deaconess Health System | Boonville, IN | $19.52 to $27.33 an hour | Dec 2 |
 | [Ambulatory Registered Nurse (Remote - Flint Hills) - RHC - PRN](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-flint-hills-rhc-prn?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Manhattan, KS |  | Nov 24 |
 

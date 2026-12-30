@@ -1,13 +1,13 @@
 ---
 title: "Remote Psychiatric Nurse Practitioner (PMHNP) Jobs"
-description: "223 remote psychiatric nurse practitioner (PMHNP) jobs in the US, with the pay each one states. Updated every day."
+description: "222 remote psychiatric nurse practitioner (PMHNP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Psychiatric Nurse Practitioner (PMHNP) Jobs
 
-**223 open, 29 with the pay in the posting. Updated Dec 29, 2026.** The title of the posting names the work.
+**222 open, 29 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -26,7 +26,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [NP Psychiatric Consultant (Collaborative Care Model – CoCM)](https://nursingjobs.now/jobs/medelite-group/np-psychiatric-consultant-collaborative-care-model-cocm?utm_source=github&utm_medium=remote-nursing-list) | MedElite Group | Pennsylvania, Indiana, New Jersey |  | Dec 9 |
 | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/backpack-healthcare/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Backpack Healthcare | Annapolis, MD and 15 more |  | Dec 8 |
 | [PMHNP](https://nursingjobs.now/jobs/backpack-healthcare/pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Backpack Healthcare | Alexandria, VA and 6 more |  | Dec 8 |
-| [Adult & Children PMHNP](https://nursingjobs.now/jobs/community-counseling-solutions/adult-children-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Community Counseling Solutions | Remote Worker - N/A |  | Dec 4 |
 | [PMHNP (Psychiatric Mental Health Nurse Practitioner), Full-Time](https://nursingjobs.now/jobs/duly-health-and-care/pmhnp-psychiatric-mental-health-nurse-practitioner-full-time?utm_source=github&utm_medium=remote-nursing-list) | Duly Health and Care | Romeoville, Illinois |  | Dec 2 |
 | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/included-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Included Health | Remote |  | Nov 20 |
 | [Intake Psychiatric Mental Health Nurse Practitioner - PMHNP](https://nursingjobs.now/jobs/blackbird-health/intake-psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Blackbird Health | Remote |  | Nov 18 |
@@ -219,7 +218,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Pennsylvania](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-pennsylvania?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Pennsylvania |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - South Carolina](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-carolina?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | South Carolina |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Tennessee](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-tennessee?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Tennessee |  | Mar 20 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Texas |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nationwide?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Remote |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Louisiana](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-louisiana?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Louisiana |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wyoming](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wyoming?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Wyoming |  | Mar 20 |
@@ -228,6 +226,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | New Hampshire |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Rhode Island |  | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | New York |  | Mar 20 |
+| [Remote Psychiatric Nurse Practitioner (PMHNP) - Texas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-texas?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Texas |  | Mar 20 |
 | [General Opportunities - Psychiatric Mental Health Nurse Practitioner - PMHNP](https://nursingjobs.now/jobs/blackbird-health/general-opportunities-psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Blackbird Health | New Jersey, Pennsylvania, Virginia |  | Mar 10 |
 | [Psychiatric Mental Health Nurse Practitioner - New Mexico](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-new-mexico?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Santa Fe, NM |  | Dec 3 |
 | [Collaborating Psychiatrist for PMHNP](https://nursingjobs.now/jobs/sanzie-healthcare-services/collaborating-psychiatrist-for-pmhnp?utm_source=github&utm_medium=remote-nursing-list) | Sanzie HealthCare Services | Fayetteville, GA and 1 more |  | May 12 |

@@ -1,18 +1,19 @@
 ---
 title: "Remote Advanced Practice Provider (APP) Jobs"
-description: "28 remote advanced practice provider (APP) jobs in the US, with the pay each one states. Updated every day."
+description: "29 remote advanced practice provider (APP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Advanced Practice Provider (APP) Jobs
 
-**28 open, 12 with the pay in the posting. Updated Dec 29, 2026.** The title of the posting names the work.
+**29 open, 12 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Full-time Inboxologist, NP/PA Primary Care](https://nursingjobs.now/jobs/christianacare/full-time-inboxologist-np-pa-primary-care?utm_source=github&utm_medium=remote-nursing-list) | ChristianaCare | Wilmington, DE |  | Dec 29 |
 | [Lead Advanced Practice Provider, Women's Health & Primary Care](https://nursingjobs.now/jobs/pomelo-care/lead-advanced-practice-provider-women-s-health-primary-care?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Dec 22 |
 | [Physician Assistant/Nurse Practitioner Telepsychiatric Mental Health](https://nursingjobs.now/jobs/clear-choice-dermatology/physician-assistant-nurse-practitioner-telepsychiatric-mental-health?utm_source=github&utm_medium=remote-nursing-list) | Clear Choice Dermatology | Warrenton, OR |  | Dec 21 |
 | [Virtual Advanced Practice Provider - Neurology](https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-provider-neurology?utm_source=github&utm_medium=remote-nursing-list) | Advocate Health | Charlotte, NC | $47.50 to $71.25 an hour | Dec 21 |

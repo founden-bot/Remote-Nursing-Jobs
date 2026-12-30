@@ -5,9 +5,9 @@ description: "4 remote nursing jobs open at Mass General Brigham, with the pay e
 
 # Mass General Brigham Remote Nursing Jobs
 
-**4 remote jobs for nurses open at Mass General Brigham. Updated Dec 29, 2026.** Each opens its posting, from Mass General Brigham's own job board.
+**4 remote jobs for nurses open at Mass General Brigham. Updated Dec 30, 2026.** Each opens its posting, from Mass General Brigham's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
