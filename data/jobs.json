@@ -3908,6 +3908,62 @@
    "kind": "nurses"
   },
   {
+   "title": "Registered Nurse (PRN) - Bilingual (Vietnamese - English)",
+   "employer": "Guidehealth",
+   "employer_slug": "guidehealth",
+   "places": [
+    "Atlanta, Georgia"
+   ],
+   "states": [
+    "GA"
+   ],
+   "towns": [
+    {
+     "name": "Atlanta",
+     "state": "GA",
+     "slug": "atlanta"
+    }
+   ],
+   "pay": {
+    "low": 42,
+    "high": 42
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-09-03",
+   "url": "https://nursingjobs.now/jobs/guidehealth/registered-nurse-prn-bilingual-vietnamese-english",
+   "kind": "nurses"
+  },
+  {
+   "title": "Registered Nurse (PRN) - Bilingual (Korean - English)",
+   "employer": "Guidehealth",
+   "employer_slug": "guidehealth",
+   "places": [
+    "Atlanta, Georgia"
+   ],
+   "states": [
+    "GA"
+   ],
+   "towns": [
+    {
+     "name": "Atlanta",
+     "state": "GA",
+     "slug": "atlanta"
+    }
+   ],
+   "pay": {
+    "low": 42,
+    "high": 42
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-09-03",
+   "url": "https://nursingjobs.now/jobs/guidehealth/registered-nurse-prn-bilingual-korean-english",
+   "kind": "nurses"
+  },
+  {
    "title": "Alert LPN",
    "employer": "Cadence",
    "employer_slug": "cadence",

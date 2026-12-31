@@ -1,11 +1,11 @@
 ---
 title: "Remote RN and LPN Jobs"
-description: "183 remote jobs for RNs and LPNs, with the pay each one states. Updated every day."
+description: "185 remote jobs for RNs and LPNs, with the pay each one states. Updated every day."
 ---
 
 # Remote RN and LPN Jobs
 
-**183 open, 68 with the pay in the posting. Updated Dec 30, 2026.**
+**185 open, 70 with the pay in the posting. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -171,6 +171,8 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Obstetric Behavioral Health Nurse - Weekend Evening Shift (Fri-Sun, 5p-1a ET)](https://nursingjobs.now/jobs/pomelo-care/obstetric-behavioral-health-nurse-weekend-evening-shift-fri-sun-5p-1a-et?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Sep 20 |
 | [Obstetric Behavioral Health Nurse - Night Shift (1a-9a ET, Tue-Fri)](https://nursingjobs.now/jobs/pomelo-care/obstetric-behavioral-health-nurse-night-shift-1a-9a-et-tue-fri?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Sep 20 |
 | [Obstetric Behavioral Health Nurse - Night Shift (5p-1a ET, M-Th)](https://nursingjobs.now/jobs/pomelo-care/obstetric-behavioral-health-nurse-night-shift-5p-1a-et-m-th?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Sep 20 |
+| [Registered Nurse (PRN) - Bilingual (Vietnamese - English)](https://nursingjobs.now/jobs/guidehealth/registered-nurse-prn-bilingual-vietnamese-english?utm_source=github&utm_medium=remote-nursing-list) | Guidehealth | Atlanta, Georgia | $42 an hour | Sep 3 |
+| [Registered Nurse (PRN) - Bilingual (Korean - English)](https://nursingjobs.now/jobs/guidehealth/registered-nurse-prn-bilingual-korean-english?utm_source=github&utm_medium=remote-nursing-list) | Guidehealth | Atlanta, Georgia | $42 an hour | Sep 3 |
 | [Alert LPN](https://nursingjobs.now/jobs/cadence/alert-lpn?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Aug 14 |
 | [Care Manager (Clinical) (LPN)](https://nursingjobs.now/jobs/guideway-care/care-manager-clinical-lpn?utm_source=github&utm_medium=remote-nursing-list) | Guideway Care | Birmingham, AL | $20 to $26 an hour | Aug 11 |
 | [Parenteral Services Clinical RN Specialist](https://nursingjobs.now/jobs/ameripharma/parenteral-services-clinical-rn-specialist?utm_source=github&utm_medium=remote-nursing-list) | AmeriPharma | Laguna Hills, CA |  | Aug 10 |

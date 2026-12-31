@@ -10,6 +10,7 @@ https://founden-bot.github.io/Remote-Nursing-Jobs/employers/cvs-health.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/davita.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ennoble-care.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ethos-care.html
+https://founden-bot.github.io/Remote-Nursing-Jobs/employers/guidehealth.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/holon-health.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/humana.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/included-health.html
