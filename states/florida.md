@@ -1,13 +1,13 @@
 ---
 title: "Remote Nursing Jobs in Florida"
-description: "17 remote nursing jobs whose posting names Florida, with the pay each one states. Updated every day."
+description: "18 remote nursing jobs whose posting names Florida, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in Florida
 
-**17 remote jobs for nurses whose posting names Florida. Updated Dec 30, 2026.**
+**18 remote jobs for nurses whose posting names Florida. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -26,6 +26,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [On Call Home Nurse](https://nursingjobs.now/jobs/davita/on-call-home-nurse?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Deland, FL | $33.50 to $51 an hour | Nov 10 |
 | [Remote Triage Nurse](https://nursingjobs.now/jobs/florida-cancer-specialists-and-research-institute/remote-triage-nurse?utm_source=github&utm_medium=remote-nursing-list) | Florida Cancer Specialists & Research Institute | United States |  | Nov 2 |
 | [Nurse Triage](https://nursingjobs.now/jobs/florida-cancer-specialists-and-research-institute/nurse-triage?utm_source=github&utm_medium=remote-nursing-list) | Florida Cancer Specialists & Research Institute | US-FL-Estero |  | Oct 28 |
+| [High Earning Potential ,  PMHNP ,  Remote and/or Onsite Opportunities – Florida](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-florida?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | FL |  | Sep 30 |
 | [Prescribing Nurse Practitioner or Physician Assistant (Virtual - Remote) - 1099 Contractor](https://nursingjobs.now/jobs/lyra-health/prescribing-nurse-practitioner-or-physician-assistant-virtual-remote-1099-contractor?utm_source=github&utm_medium=remote-nursing-list) | Lyra Health | Kentucky, South Carolina, Missouri, Wisconsin and 8 more |  | Jun 12 |
 | [APRN AgeWell](https://nursingjobs.now/jobs/baptist-health-jacksonville/aprn-agewell?utm_source=github&utm_medium=remote-nursing-list) | Baptist Health (Jacksonville) | Metro Square |  | May 22 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Florida](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-florida?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Florida |  | Mar 20 |

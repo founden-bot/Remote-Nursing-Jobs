@@ -1,21 +1,20 @@
 ---
 title: "Remote Nursing Jobs in California"
-description: "14 remote nursing jobs whose posting names California, with the pay each one states. Updated every day."
+description: "13 remote nursing jobs whose posting names California, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in California
 
-**14 remote jobs for nurses whose posting names California. Updated Dec 30, 2026.**
+**13 remote jobs for nurses whose posting names California. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Registered Nurse – Utilization Review - Managed Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care?utm_source=github&utm_medium=remote-nursing-list) | AMN Healthcare | Oakland, CA |  | Dec 30 |
 | [Revenue Cycle Auditor RN - Remote](https://nursingjobs.now/jobs/providence/revenue-cycle-auditor-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | Providence | Irvine, CA and 4 more | $42.04 to $65.27 an hour | Dec 24 |
-| [Appeals RN - Case Management - Full-time - REMOTE](https://nursingjobs.now/jobs/providence/appeals-rn-case-management-full-time-remote?utm_source=github&utm_medium=remote-nursing-list) | Providence | Torrance, CA | $57.28 to $88.92 an hour | Dec 23 |
-| [Registered Nurse – Utilization Review - Managed Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care?utm_source=github&utm_medium=remote-nursing-list) | AMN Healthcare | Oakland, CA |  | Dec 22 |
 | [Women's Primary Care Provider (CNM/NP) ,  California](https://nursingjobs.now/jobs/pomelo-care/women-s-primary-care-provider-cnm-np-california?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | California |  | Dec 18 |
 | [Fertility Provider (CNM or NP) ,  California](https://nursingjobs.now/jobs/pomelo-care/fertility-provider-cnm-or-np-california?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | California |  | Dec 18 |
 | [Family Nurse Practitioner (Women’s & Pediatric Primary Care) ,  California](https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-california?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | California |  | Dec 18 |

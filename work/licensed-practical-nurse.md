@@ -1,13 +1,13 @@
 ---
 title: "Remote Licensed Practical Nurse (LPN) Jobs"
-description: "20 remote licensed practical nurse (LPN) jobs in the US, with the pay each one states. Updated every day."
+description: "21 remote licensed practical nurse (LPN) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Licensed Practical Nurse (LPN) Jobs
 
-**20 open, 12 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
+**21 open, 13 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -22,6 +22,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Licensed Practical Nurse (LPN) - Care Coordination - Population Health](https://nursingjobs.now/jobs/bon-secours/licensed-practical-nurse-lpn-care-coordination-population-health?utm_source=github&utm_medium=remote-nursing-list) | Bon Secours | Any city in Ohio, OH |  | Dec 14 |
 | [Clinic Quality LPN - Remote in the Metairie/New Orleans area](https://nursingjobs.now/jobs/unitedhealth-group/clinic-quality-lpn-remote-in-the-metairie-new-orleans-area?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Metairie, LA | $20 to $36 an hour | Dec 10 |
 | [Telehealth Care Coordinator LVN](https://nursingjobs.now/jobs/adaptive-home-health/telehealth-care-coordinator-lvn?utm_source=github&utm_medium=remote-nursing-list) | Adaptive Home Health | San Antonio |  | Dec 7 |
+| [Population Health LPN - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/population-health-lpn-rapid-city-sd?utm_source=github&utm_medium=remote-nursing-list) | Monument Health | Rapid City, SD | $25.87 to $29.74 an hour | Dec 4 |
 | [Remote LPN CCM Care Manager](https://nursingjobs.now/jobs/american-physiatry/remote-lpn-ccm-care-manager?utm_source=github&utm_medium=remote-nursing-list) | American Physiatry | N/a, N/A | $30 to $34 an hour | Nov 20 |
 | [LPN Review Nurse- Value Based Services (Remote in FL)](https://nursingjobs.now/jobs/evara-health/lpn-review-nurse-value-based-services-remote-in-fl?utm_source=github&utm_medium=remote-nursing-list) | Evara Health | Clearwater, FL |  | Nov 19 |
 | [LPN - Telehealth/Remote](https://nursingjobs.now/jobs/sentara-health/lpn-telehealth-remote?utm_source=github&utm_medium=remote-nursing-list) | Sentara Health | Suffolk, VA | $28.57 to $43.04 an hour | Nov 16 |

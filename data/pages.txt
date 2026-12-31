@@ -1,6 +1,7 @@
 https://founden-bot.github.io/Remote-Nursing-Jobs/
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/advocate-health.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/allara-health.html
+https://founden-bot.github.io/Remote-Nursing-Jobs/employers/arc-health-partners.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ascend-healthcare.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ascension.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/baptist-health-south-florida.html
@@ -10,6 +11,7 @@ https://founden-bot.github.io/Remote-Nursing-Jobs/employers/cvs-health.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/davita.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ennoble-care.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/ethos-care.html
+https://founden-bot.github.io/Remote-Nursing-Jobs/employers/galileo.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/guidehealth.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/holon-health.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/employers/humana.html
@@ -62,10 +64,8 @@ https://founden-bot.github.io/Remote-Nursing-Jobs/states/texas.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/states/vermont.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/states/virginia.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/states/washington.html
-https://founden-bot.github.io/Remote-Nursing-Jobs/states/wisconsin.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/advanced-practice-provider.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/ambulatory-care-nurse.html
-https://founden-bot.github.io/Remote-Nursing-Jobs/work/director-of-nursing.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/family-nurse-practitioner.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/hospice-nurse.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/licensed-practical-nurse.html

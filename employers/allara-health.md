@@ -5,9 +5,9 @@ description: "6 remote nursing jobs open at Allara Health, with the pay each one
 
 # Allara Health Remote Nursing Jobs
 
-**6 remote jobs for nurses open at Allara Health. Updated Dec 30, 2026.** Each opens its posting, from Allara Health's own job board.
+**6 remote jobs for nurses open at Allara Health. Updated Dec 31, 2026.** Each opens its posting, from Allara Health's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

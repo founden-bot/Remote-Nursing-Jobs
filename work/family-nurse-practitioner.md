@@ -5,9 +5,9 @@ description: "5 remote family nurse practitioner (FNP) jobs in the US, with the 
 
 # Remote Family Nurse Practitioner (FNP) Jobs
 
-**5 open, 1 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
+**5 open, 1 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 

@@ -5,8 +5,36 @@
   "credit": "Jobs from NursingJobs.Now (https://nursingjobs.now)",
   "license": "CC BY 4.0"
  },
- "read": "2026-12-30",
+ "read": "2026-12-31",
  "jobs": [
+  {
+   "title": "Registered Nurse – Utilization Review - Managed Care",
+   "employer": "AMN Healthcare",
+   "employer_slug": "amn-healthcare",
+   "places": [
+    "Oakland, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "towns": [
+    {
+     "name": "Oakland",
+     "state": "CA",
+     "slug": "oakland"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care",
+   "kind": "nurses"
+  },
   {
    "title": "RN Clinical Reviewer (CPC Coding Academy) - San Juan, PR - Remote",
    "employer": "UnitedHealth Group",
@@ -22,6 +50,48 @@
    "start": null,
    "posted": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-clinical-reviewer-cpc-coding-academy-san-juan-pr-remote",
+   "kind": "nurses"
+  },
+  {
+   "title": "Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day",
+   "employer": "Stormont Vail Health",
+   "employer_slug": "stormont-vail-health",
+   "places": [
+    "Topeka, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "towns": [
+    {
+     "name": "Topeka",
+     "state": "KS",
+     "slug": "topeka"
+    }
+   ],
+   "pay": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-remote-virtual-nursing-and-patient-safety-ft-day",
+   "kind": "nurses"
+  },
+  {
+   "title": "RN, Triage",
+   "employer": "Chapters Health System",
+   "employer_slug": "chapters-health-system",
+   "places": [
+    "Remote - Florida"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/chapters-health-system/rn-triage",
    "kind": "nurses"
   },
   {
@@ -507,26 +577,6 @@
    "kind": "nurses"
   },
   {
-   "title": "LTSS Utilization Management Nurse",
-   "employer": "Humana",
-   "employer_slug": "humana",
-   "places": [
-    "Remote, FL"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/humana/ltss-utilization-management-nurse",
-   "kind": "nurses"
-  },
-  {
    "title": "RN – Pediatric Operating Room PRN Subject Matter Expert (SME)",
    "employer": "Interim HealthCare - North Charleston, SC",
    "employer_slug": "interim-healthcare-north-charleston-sc",
@@ -604,37 +654,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Appeals RN - Case Management - Full-time - REMOTE",
-   "employer": "Providence",
-   "employer_slug": "providence",
-   "places": [
-    "Torrance, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "towns": [
-    {
-     "name": "Torrance",
-     "state": "CA",
-     "slug": "torrance"
-    }
-   ],
-   "pay": {
-    "low": 57.28,
-    "high": 88.92
-   },
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/providence/appeals-rn-case-management-full-time-remote",
-   "kind": "nurses"
-  },
-  {
    "title": "Access Center Triage RN",
    "employer": "Lehigh Valley Health Network",
    "employer_slug": "lehigh-valley-health-network",
@@ -694,81 +713,6 @@
    "start": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/mass-general-brigham/clinical-appeal-and-grievance-nurse",
-   "kind": "nurses"
-  },
-  {
-   "title": "Case Manager, Registered Nurse - Remote",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-remote",
-   "kind": "nurses"
-  },
-  {
-   "title": "Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day",
-   "employer": "Stormont Vail Health",
-   "employer_slug": "stormont-vail-health",
-   "places": [
-    "Topeka, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "towns": [
-    {
-     "name": "Topeka",
-     "state": "KS",
-     "slug": "topeka"
-    }
-   ],
-   "pay": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-remote-virtual-nursing-and-patient-safety-ft-day",
-   "kind": "nurses"
-  },
-  {
-   "title": "Registered Nurse – Utilization Review - Managed Care",
-   "employer": "AMN Healthcare",
-   "employer_slug": "amn-healthcare",
-   "places": [
-    "Oakland, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "towns": [
-    {
-     "name": "Oakland",
-     "state": "CA",
-     "slug": "oakland"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care",
    "kind": "nurses"
   },
   {
@@ -980,36 +924,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Remote Clinical Manager - RN - Home Health",
-   "employer": "LifeCare Home Health",
-   "employer_slug": "lifecare-home-health",
-   "places": [
-    "San Antonio, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [
-    {
-     "name": "San Antonio",
-     "state": "TX",
-     "slug": "san-antonio"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "nurse-manager",
-    "name": "Nurse manager"
-   },
-   "units": [
-    "home-health-and-hospice"
-   ],
-   "start": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/lifecare-home-health/remote-clinical-manager-rn-home-health",
-   "kind": "nurses"
-  },
-  {
    "title": "Utilization Review - RN",
    "employer": "Malone Healthcare",
    "employer_slug": "malone-healthcare",
@@ -1060,34 +974,6 @@
    "start": null,
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/parkview-health/ur-specialist-bsn",
-   "kind": "nurses"
-  },
-  {
-   "title": "Senior Director of Nursing Practice",
-   "employer": "Ascension",
-   "employer_slug": "ascension",
-   "places": [
-    "Saint Louis, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "towns": [
-    {
-     "name": "St. Louis",
-     "state": "MO",
-     "slug": "st-louis"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "director-of-nursing",
-    "name": "DON"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/ascension/senior-director-of-nursing-practice",
    "kind": "nurses"
   },
   {
@@ -1363,6 +1249,56 @@
    "kind": "nurses"
   },
   {
+   "title": "Senior Case Manager RN - (Remote) - Home, DE",
+   "employer": "Allegheny Health Network",
+   "employer_slug": "allegheny-health-network",
+   "places": [
+    "Home, DE"
+   ],
+   "states": [
+    "DE"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/allegheny-health-network/senior-case-manager-rn-remote-home-de",
+   "kind": "nurses"
+  },
+  {
+   "title": "DRG Coding/Clinical RN Auditor",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Eden Prairie, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "towns": [
+    {
+     "name": "Eden Prairie",
+     "state": "MN",
+     "slug": "eden-prairie"
+    }
+   ],
+   "pay": {
+    "low": 35,
+    "high": 63
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/drg-coding-clinical-rn-auditor",
+   "kind": "nurses"
+  },
+  {
    "title": "Utilization Management Nurse Consultant - Work at Home - EST/CST",
    "employer": "CVS Health",
    "employer_slug": "cvs-health",
@@ -1492,24 +1428,6 @@
    "start": null,
    "posted": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/humana/utilization-management-nurse-sunday-thursday",
-   "kind": "nurses"
-  },
-  {
-   "title": "Utilization Management Nurse, Escalation Support",
-   "employer": "Mass General Brigham",
-   "employer_slug": "mass-general-brigham",
-   "places": [],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support",
    "kind": "nurses"
   },
   {
@@ -2321,25 +2239,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Clinical Specialist Registered Nurse (RN)",
-   "employer": "Charter Senior Living",
-   "employer_slug": "charter-senior-living",
-   "places": [
-    "N/a, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-12-06",
-   "url": "https://nursingjobs.now/jobs/charter-senior-living/clinical-specialist-registered-nurse-rn",
-   "kind": "nurses"
-  },
-  {
    "title": "Nurse, Virtual RN $5000 Signing Bonus",
    "employer": "Westside Family Healthcare",
    "employer_slug": "westside-family-healthcare",
@@ -2362,6 +2261,37 @@
    "start": null,
    "posted": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/westside-family-healthcare/nurse-virtual-rn-5000-signing-bonus",
+   "kind": "nurses"
+  },
+  {
+   "title": "Population Health LPN - Rapid City, SD",
+   "employer": "Monument Health",
+   "employer_slug": "monument-health",
+   "places": [
+    "Rapid City, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "towns": [
+    {
+     "name": "Rapid City",
+     "state": "SD",
+     "slug": "rapid-city"
+    }
+   ],
+   "pay": {
+    "low": 25.87,
+    "high": 29.74
+   },
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/monument-health/population-health-lpn-rapid-city-sd",
    "kind": "nurses"
   },
   {
@@ -2441,6 +2371,37 @@
    "kind": "nurses"
   },
   {
+   "title": "Registered Nurse (MNA) Gastroenterology Atrius Health Kenmore (per diem)",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Boston",
+     "state": "MA",
+     "slug": "boston"
+    }
+   ],
+   "pay": {
+    "low": 38.66,
+    "high": 71.87
+   },
+   "specialty": {
+    "slug": "endoscopy-nurse",
+    "name": "Endo nurse"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-mna-gastroenterology-atrius-health-kenmore-per-diem",
+   "kind": "nurses"
+  },
+  {
    "title": "Clinic Office Assistant; RN, LPN, CMA/RMA (Phone Nurse)",
    "employer": "Deaconess Health System",
    "employer_slug": "deaconess-health-system",
@@ -2489,6 +2450,34 @@
    "start": null,
    "posted": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/hines-and-associates/case-manager-rn",
+   "kind": "nurses"
+  },
+  {
+   "title": "Clinical Appeals RN",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Boston",
+     "state": "MA",
+     "slug": "boston"
+    }
+   ],
+   "pay": {
+    "low": 29,
+    "high": 52
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/clinical-appeals-rn",
    "kind": "nurses"
   },
   {
@@ -2617,25 +2606,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Revenue Integrity RN",
-   "employer": "Baptist Health (Kentucky)",
-   "employer_slug": "baptist-health-kentucky",
-   "places": [
-    "Kentucky"
-   ],
-   "states": [
-    "KY"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/revenue-integrity-rn",
-   "kind": "nurses"
-  },
-  {
    "title": "Clinical Consultant RN, Medical Policy Writer - Remote",
    "employer": "UnitedHealth Group",
    "employer_slug": "unitedhealth-group",
@@ -2689,6 +2659,34 @@
    "start": null,
    "posted": "2026-11-27",
    "url": "https://nursingjobs.now/jobs/fairview-health-services/utilization-management-specialist-rn",
+   "kind": "nurses"
+  },
+  {
+   "title": "Clinical Denials RN (Remote)",
+   "employer": "Advocate Health",
+   "employer_slug": "advocate-health",
+   "places": [
+    "Oak Brook, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "towns": [
+    {
+     "name": "Oak Brook",
+     "state": "IL",
+     "slug": "oak-brook"
+    }
+   ],
+   "pay": {
+    "low": 38.2,
+    "high": 57.3
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "posted": "2026-11-27",
+   "url": "https://nursingjobs.now/jobs/advocate-health/clinical-denials-rn-remote",
    "kind": "nurses"
   },
   {
@@ -3285,7 +3283,7 @@
    "kind": "nurses"
   },
   {
-   "title": "Utilization Review Nurse- 40hr",
+   "title": "Utilization Review Nurse-40hr-Evenings",
    "employer": "Connecticut Children's",
    "employer_slug": "connecticut-childrens",
    "places": [
@@ -3309,7 +3307,7 @@
    "units": [],
    "start": null,
    "posted": "2026-11-09",
-   "url": "https://nursingjobs.now/jobs/connecticut-childrens/utilization-review-nurse-40hr",
+   "url": "https://nursingjobs.now/jobs/connecticut-childrens/utilization-review-nurse-40hr-evenings",
    "kind": "nurses"
   },
   {
@@ -4537,6 +4535,186 @@
    "kind": "nurses"
   },
   {
+   "title": "Digital Nurse Practitioner (Remote, ME License)",
+   "employer": "Galileo",
+   "employer_slug": "galileo",
+   "places": [
+    "Remote, United States"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 80,
+    "high": 80
+   },
+   "specialty": {
+    "slug": "nurse-practitioner",
+    "name": "NP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-me-license",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Addiction Medicine Nurse Practitioner (Virtual Intake)",
+   "employer": "Spero Health",
+   "employer_slug": "spero-health",
+   "places": [],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "nurse-practitioner",
+    "name": "NP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner-virtual-intake",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Part Time Remote Psychiatric Nurse Practitioner - Fee For Service",
+   "employer": "Thriveworks",
+   "employer_slug": "thriveworks",
+   "places": [
+    "GA - Remote",
+    "NY - Remote",
+    "DE - Remote",
+    "Idaho",
+    "Alaska",
+    "Colorado",
+    "IL - Remote",
+    "Massachusetts",
+    "New Mexico",
+    "IN - Remote",
+    "DC - Remote",
+    "MS - Remote",
+    "Virginia",
+    "North Carolina",
+    "MI - Remote",
+    "Rhode Island",
+    "SC - Remote",
+    "WA - Remote",
+    "New Jersey",
+    "MD - Remote",
+    "MT - Remote",
+    "NH - Remote",
+    "Oregon",
+    "Ohio",
+    "LA - Remote",
+    "ME - Remote",
+    "Arizona",
+    "Arkansas",
+    "Oklahoma",
+    "Kansas",
+    "CT - Remote",
+    "California",
+    "Pennsylvania",
+    "AL - Remote"
+   ],
+   "states": [
+    "ID",
+    "AK",
+    "CO",
+    "MA",
+    "NM",
+    "VA",
+    "NC",
+    "RI",
+    "NJ",
+    "OR",
+    "OH",
+    "AZ",
+    "AR",
+    "OK",
+    "KS",
+    "CA",
+    "PA"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Pediatric NP / PA-C | Telehealth | Future Opportunities",
+   "employer": "Luro Health",
+   "employer_slug": "luro-health",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "towns": [
+    {
+     "name": "Hartford",
+     "state": "CT",
+     "slug": "hartford"
+    }
+   ],
+   "pay": {
+    "low": 57,
+    "high": 68
+   },
+   "specialty": {
+    "slug": "advanced-practice-provider",
+    "name": "APP"
+   },
+   "units": [
+    "pediatrics"
+   ],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/luro-health/pediatric-np-pa-c-telehealth-future-opportunities",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Weekends and Evenings Remote Nurse Practitioner - Fee For Service",
+   "employer": "Thriveworks",
+   "employer_slug": "thriveworks",
+   "places": [
+    "GA - Remote",
+    "DE - Remote",
+    "IN - Remote",
+    "VA - Remote",
+    "SC - Remote",
+    "WA - Remote",
+    "MI - Remote",
+    "NH - Remote",
+    "DC - Remote",
+    "AZ - Remote",
+    "MD - Remote",
+    "IL - Remote",
+    "KS - Remote",
+    "CT - Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "nurse-practitioner",
+    "name": "NP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-nurse-practitioner-fee-for-service",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Full-time Inboxologist, NP/PA Primary Care",
    "employer": "ChristianaCare",
    "employer_slug": "christianacare",
@@ -4868,38 +5046,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Weekends and Evenings Remote Nurse Practitioner - Fee For Service",
-   "employer": "Thriveworks",
-   "employer_slug": "thriveworks",
-   "places": [
-    "DE - Remote",
-    "IN - Remote",
-    "VA - Remote",
-    "SC - Remote",
-    "WA - Remote",
-    "MI - Remote",
-    "NH - Remote",
-    "DC - Remote",
-    "AZ - Remote",
-    "MD - Remote",
-    "IL - Remote",
-    "KS - Remote",
-    "CT - Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "nurse-practitioner",
-    "name": "NP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-nurse-practitioner-fee-for-service",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Telephonic Nurse Practitioner - CT License Required",
    "employer": "UnitedHealth Group",
    "employer_slug": "unitedhealth-group",
@@ -4998,11 +5144,65 @@
    "kind": "nurse-practitioners"
   },
   {
+   "title": "Telehealth Nurse Practitioner (Substance Use Disorder) - VT",
+   "employer": "Holon Health",
+   "employer_slug": "holon-health",
+   "places": [
+    "Burlington, VT"
+   ],
+   "states": [
+    "VT"
+   ],
+   "towns": [
+    {
+     "name": "Burlington",
+     "state": "VT",
+     "slug": "burlington"
+    }
+   ],
+   "pay": {
+    "low": 72,
+    "high": 78
+   },
+   "specialty": {
+    "slug": "nurse-practitioner",
+    "name": "NP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-vt",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Psychiatric Advanced Practice Provider- California, Remote",
+   "employer": "Ascend Healthcare",
+   "employer_slug": "ascend-healthcare",
+   "places": [
+    "California, United States"
+   ],
+   "states": [
+    "CA"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "advanced-practice-provider",
+    "name": "APP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advanced-practice-provider-california-remote",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Remote Psychiatric Nurse Practitioner - Fee For Service",
    "employer": "Thriveworks",
    "employer_slug": "thriveworks",
    "places": [
-    "NY - Remote",
     "New Hampshire",
     "MI - Remote",
     "Colorado",
@@ -5057,134 +5257,8 @@
     "behavioral-health"
    ],
    "start": null,
-   "posted": "2026-12-18",
+   "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Part Time Remote Psychiatric Nurse Practitioner - Fee For Service",
-   "employer": "Thriveworks",
-   "employer_slug": "thriveworks",
-   "places": [
-    "DE - Remote",
-    "Idaho",
-    "Alaska",
-    "Colorado",
-    "IL - Remote",
-    "Massachusetts",
-    "New Mexico",
-    "IN - Remote",
-    "DC - Remote",
-    "MS - Remote",
-    "Virginia",
-    "North Carolina",
-    "MI - Remote",
-    "Rhode Island",
-    "SC - Remote",
-    "WA - Remote",
-    "New Jersey",
-    "MD - Remote",
-    "MT - Remote",
-    "NH - Remote",
-    "Oregon",
-    "Ohio",
-    "LA - Remote",
-    "ME - Remote",
-    "Arizona",
-    "Arkansas",
-    "Oklahoma",
-    "Kansas",
-    "CT - Remote",
-    "California",
-    "Pennsylvania",
-    "AL - Remote"
-   ],
-   "states": [
-    "ID",
-    "AK",
-    "CO",
-    "MA",
-    "NM",
-    "VA",
-    "NC",
-    "RI",
-    "NJ",
-    "OR",
-    "OH",
-    "AZ",
-    "AR",
-    "OK",
-    "KS",
-    "CA",
-    "PA"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Telehealth Nurse Practitioner (Substance Use Disorder) - VT",
-   "employer": "Holon Health",
-   "employer_slug": "holon-health",
-   "places": [
-    "Burlington, VT"
-   ],
-   "states": [
-    "VT"
-   ],
-   "towns": [
-    {
-     "name": "Burlington",
-     "state": "VT",
-     "slug": "burlington"
-    }
-   ],
-   "pay": {
-    "low": 72,
-    "high": 78
-   },
-   "specialty": {
-    "slug": "nurse-practitioner",
-    "name": "NP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-vt",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Psychiatric Advanced Practice Provider- California, Remote",
-   "employer": "Ascend Healthcare",
-   "employer_slug": "ascend-healthcare",
-   "places": [
-    "California, United States"
-   ],
-   "states": [
-    "CA"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "advanced-practice-provider",
-    "name": "APP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advanced-practice-provider-california-remote",
    "kind": "nurse-practitioners"
   },
   {
@@ -5280,7 +5354,7 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Virtual Advanced Practice Professional - Digestive Health",
+   "title": "Virtual Advanced Practice Professional - Digestive Health | Gastroenterology",
    "employer": "Advocate Health",
    "employer_slug": "advocate-health",
    "places": [
@@ -5307,7 +5381,7 @@
    "units": [],
    "start": null,
    "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-professional-digestive-health",
+   "url": "https://nursingjobs.now/jobs/advocate-health/virtual-advanced-practice-professional-digestive-health-gastroenterology",
    "kind": "nurse-practitioners"
   },
   {
@@ -8252,6 +8326,33 @@
    "kind": "nurse-practitioners"
   },
   {
+   "title": "Chair, Psychiatry and Behavioral Health (Ph.D., DNP, PMHNP)",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Worcester, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Worcester",
+     "state": "MA",
+     "slug": "worcester"
+    }
+   ],
+   "pay": null,
+   "specialty": null,
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/chair-psychiatry-and-behavioral-health-ph-d-dnp-pmhnp",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote)",
    "employer": "Equip",
    "employer_slug": "equip",
@@ -8291,6 +8392,28 @@
    "start": null,
    "posted": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/pomelo-care/family-nurse-practitioner-women-s-pediatric-primary-care-tx-ga-or-ca-license",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Telemedicine Post Acute Nurse Practitioner",
+   "employer": "Sound Physicians",
+   "employer_slug": "sound-physicians",
+   "places": [
+    "PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "nurse-practitioner",
+    "name": "NP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/sound-physicians/telemedicine-post-acute-nurse-practitioner",
    "kind": "nurse-practitioners"
   },
   {
@@ -9026,6 +9149,28 @@
    "kind": "nurse-practitioners"
   },
   {
+   "title": "High Earning Potential | PMHNP | Remote and/or Onsite Opportunities – District of Columbia",
+   "employer": "ARC Health Partners",
+   "employer_slug": "arc-health-partners",
+   "places": [
+    "DC"
+   ],
+   "states": [
+    "DC"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-district-of-columbia",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Psychiatric Mental Health Nurse Practitioner - Remote",
    "employer": "Headlight Health",
    "employer_slug": "headlight-health",
@@ -9045,6 +9190,100 @@
    "start": null,
    "posted": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-remote",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "High Earning Potential | PMHNP | Remote and/or Onsite Opportunities – Florida",
+   "employer": "ARC Health Partners",
+   "employer_slug": "arc-health-partners",
+   "places": [
+    "FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-florida",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "High Earning Potential | PMHNP | Remote and/or Onsite Opportunities – North Carolina",
+   "employer": "ARC Health Partners",
+   "employer_slug": "arc-health-partners",
+   "places": [
+    "NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-north-carolina",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "High Earning Potential | PMHNP | Remote and/or Onsite Opportunities – New York",
+   "employer": "ARC Health Partners",
+   "employer_slug": "arc-health-partners",
+   "places": [
+    "NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "towns": [],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-new-york",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Physician Assistant or Nurse Practitioner",
+   "employer": "Porch Light Health",
+   "employer_slug": "porch-light-health",
+   "places": [
+    "Denver, CO"
+   ],
+   "states": [
+    "CO"
+   ],
+   "towns": [
+    {
+     "name": "Denver",
+     "state": "CO",
+     "slug": "denver"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "advanced-practice-provider",
+    "name": "APP"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-09-23",
+   "url": "https://nursingjobs.now/jobs/porch-light-health/physician-assistant-or-nurse-practitioner",
    "kind": "nurse-practitioners"
   },
   {
@@ -13417,6 +13656,36 @@
    "kind": "nurse-practitioners"
   },
   {
+   "title": "Psychiatric Nurse Practitioner (PMHNP-BC) - Boston, MA",
+   "employer": "OptiMindHealth",
+   "employer_slug": "optimindhealth",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Boston",
+     "state": "MA",
+     "slug": "boston"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-06-18",
+   "url": "https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-boston-ma",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - California",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -15603,6 +15872,36 @@
    "start": null,
    "posted": "2023-07-24",
    "url": "https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-hawaii",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Psychiatric Mental Health Nurse Practitioner - Ohio",
+   "employer": "Ethos Care",
+   "employer_slug": "ethos-care",
+   "places": [
+    "Columbus, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "towns": [
+    {
+     "name": "Columbus",
+     "state": "OH",
+     "slug": "columbus"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2022-10-04",
+   "url": "https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-ohio",
    "kind": "nurse-practitioners"
   },
   {

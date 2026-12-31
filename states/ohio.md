@@ -1,13 +1,13 @@
 ---
 title: "Remote Nursing Jobs in Ohio"
-description: "22 remote nursing jobs whose posting names Ohio, with the pay each one states. Updated every day."
+description: "23 remote nursing jobs whose posting names Ohio, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in Ohio
 
-**22 remote jobs for nurses whose posting names Ohio. Updated Dec 30, 2026.**
+**23 remote jobs for nurses whose posting names Ohio. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -35,5 +35,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Ohio](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-ohio?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Ohio |  | Mar 20 |
 | [Remote Advanced Practice, Adult Telemedicine, Nurse Practitioner](https://nursingjobs.now/jobs/communicare-health-services/remote-advanced-practice-adult-telemedicine-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | CommuniCare Health Services | Personalized Health Partners and 2 more |  | Jan 6 |
 | [Telehealth Nurse Practitioner, 3rd Shift](https://nursingjobs.now/jobs/communicare-health-services/telehealth-nurse-practitioner-3rd-shift?utm_source=github&utm_medium=remote-nursing-list) | CommuniCare Health Services | Personalized Health Partners |  | Jun 10 |
+| [Psychiatric Mental Health Nurse Practitioner - Ohio](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-ohio?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Columbus, OH |  | Oct 4 |
 
 [All remote nursing jobs](../README.md)

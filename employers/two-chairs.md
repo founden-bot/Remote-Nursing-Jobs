@@ -5,9 +5,9 @@ description: "3 remote nursing jobs open at Two Chairs, with the pay each one st
 
 # Two Chairs Remote Nursing Jobs
 
-**3 remote jobs for nurses open at Two Chairs. Updated Dec 30, 2026.** Each opens its posting, from Two Chairs's own job board.
+**3 remote jobs for nurses open at Two Chairs. Updated Dec 31, 2026.** Each opens its posting, from Two Chairs's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

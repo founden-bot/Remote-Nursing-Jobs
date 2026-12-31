@@ -5,9 +5,9 @@ description: "16 remote nursing jobs open at Pomelo Care, with the pay each one 
 
 # Pomelo Care Remote Nursing Jobs
 
-**16 remote jobs for nurses open at Pomelo Care. Updated Dec 30, 2026.** Each opens its posting, from Pomelo Care's own job board.
+**16 remote jobs for nurses open at Pomelo Care. Updated Dec 31, 2026.** Each opens its posting, from Pomelo Care's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

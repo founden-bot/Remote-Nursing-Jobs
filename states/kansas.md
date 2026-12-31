@@ -5,16 +5,16 @@ description: "6 remote nursing jobs whose posting names Kansas, with the pay eac
 
 # Remote Nursing Jobs in Kansas
 
-**6 remote jobs for nurses whose posting names Kansas. Updated Dec 30, 2026.**
+**6 remote jobs for nurses whose posting names Kansas. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day](https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-remote-virtual-nursing-and-patient-safety-ft-day?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Topeka, KS |  | Dec 30 |
 | [Remote Hospice Triage RN PT 4:30p-11p + rotating Sat & Sun 7:30a-4p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-4-30p-11p-rotating-sat-sun-7-30a-4p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Missouri, Kansas | $25 an hour | Dec 28 |
-| [Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day](https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-remote-virtual-nursing-and-patient-safety-ft-day?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Topeka, KS |  | Dec 23 |
 | [Remote Hospice Triage RN FT Monday-Friday 7:30a-5p (No Wknds)](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-ft-monday-friday-7-30a-5p-no-wknds?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Arkansas, Missouri, Kansas | $25 an hour | Dec 9 |
 | [Ambulatory Registered Nurse (Remote - Flint Hills) - RHC - PRN](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-flint-hills-rhc-prn?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Manhattan, KS |  | Nov 24 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kansas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kansas?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Kansas |  | Mar 20 |

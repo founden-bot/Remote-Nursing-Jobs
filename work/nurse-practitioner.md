@@ -1,22 +1,24 @@
 ---
 title: "Remote Nurse Practitioner (NP) Jobs"
-description: "57 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
+description: "60 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Nurse Practitioner (NP) Jobs
 
-**57 open, 29 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
+**60 open, 30 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Digital Nurse Practitioner (Remote, ME License)](https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-me-license?utm_source=github&utm_medium=remote-nursing-list) | Galileo | Remote | $80 an hour | Dec 31 |
+| [Addiction Medicine Nurse Practitioner (Virtual Intake)](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner-virtual-intake?utm_source=github&utm_medium=remote-nursing-list) | Spero Health | Remote |  | Dec 30 |
+| [Weekends and Evenings Remote Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | GA - Remote and 13 more |  | Dec 30 |
 | [Clinical Documentation & Coding Auditor (RN or NP)](https://nursingjobs.now/jobs/trio-health-partners/clinical-documentation-coding-auditor-rn-or-np?utm_source=github&utm_medium=remote-nursing-list) | Trio Health Partners | Chicago, IL |  | Dec 24 |
 | [Neurology Nurse Practitioner](https://nursingjobs.now/jobs/ascension/neurology-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Remote |  | Dec 23 |
 | [Nurse Practitioner, Evenings, Nights and Weekends Per Diem](https://nursingjobs.now/jobs/chapters-health-system/nurse-practitioner-evenings-nights-and-weekends-per-diem?utm_source=github&utm_medium=remote-nursing-list) | Chapters Health System | Remote - Florida and 25 more |  | Dec 21 |
-| [Weekends and Evenings Remote Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | DE - Remote and 12 more |  | Dec 18 |
 | [Telephonic Nurse Practitioner - CT License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-ct-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Hartford, CT |  | Dec 18 |
 | [Telehealth Nurse Practitioner (Substance Use Disorder) - VT](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-vt?utm_source=github&utm_medium=remote-nursing-list) | Holon Health | Burlington, VT | $72 to $78 an hour | Dec 17 |
 | [Licensed Nurse Practitioner (1099) – License & DEA Sponsorship for State Expansion](https://nursingjobs.now/jobs/holon-health/licensed-nurse-practitioner-1099-license-dea-sponsorship-for-state-expansion?utm_source=github&utm_medium=remote-nursing-list) | Holon Health | Billings, MT and 1 more |  | Dec 17 |
@@ -30,6 +32,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Telephonic Nurse Practitioner - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |
 | [Remote Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Dec 7 |
 | [Nurse Practitioner - Bakersfield (Part-time)](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-bakersfield-part-time?utm_source=github&utm_medium=remote-nursing-list) | Marathon Health | CA-Bakersfield and 1 more |  | Dec 4 |
+| [Telemedicine Post Acute Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/telemedicine-post-acute-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Sound Physicians | PA |  | Nov 25 |
 | [Remote Cardiology Nurse Practitioner - MS License Required](https://nursingjobs.now/jobs/cadence/remote-cardiology-nurse-practitioner-ms-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Nov 23 |
 | [Remote Cardiology Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-cardiology-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Nov 23 |
 | [Neurology Nurse Practitioner (Active Nebraska license required)](https://nursingjobs.now/jobs/isaac-health/neurology-nurse-practitioner-active-nebraska-license-required?utm_source=github&utm_medium=remote-nursing-list) | Isaac Health | NE |  | Nov 22 |

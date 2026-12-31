@@ -1,23 +1,23 @@
 ---
 title: "Remote Psychiatric Nurse Practitioner (PMHNP) Jobs"
-description: "222 remote psychiatric nurse practitioner (PMHNP) jobs in the US, with the pay each one states. Updated every day."
+description: "228 remote psychiatric nurse practitioner (PMHNP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Psychiatric Nurse Practitioner (PMHNP) Jobs
 
-**222 open, 29 with the pay in the posting. Updated Dec 30, 2026.** The title of the posting names the work.
+**228 open, 29 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | GA - Remote and 33 more |  | Dec 30 |
 | [Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP)](https://nursingjobs.now/jobs/amae-health/virtual-psychiatric-mental-health-nurse-practitioner-phmnp?utm_source=github&utm_medium=remote-nursing-list) | Amae Health | Remote (California) |  | Dec 23 |
 | [Telehealth Psychiatric Nurse Practitioner - Eating Disorders (EST - Remote)](https://nursingjobs.now/jobs/equip/telehealth-psychiatric-nurse-practitioner-eating-disorders-est-remote?utm_source=github&utm_medium=remote-nursing-list) | Equip | Remote - USA |  | Dec 23 |
 | [Weekends and Evenings Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/weekends-and-evenings-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | NY - Remote and 2 more |  | Dec 18 |
-| [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | NY - Remote and 23 more |  | Dec 18 |
-| [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | DE - Remote and 31 more |  | Dec 18 |
+| [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | New Hampshire and 22 more |  | Dec 17 |
 | [Psychiatric Nurse Practitioner, Nevada, Remote](https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-nurse-practitioner-nevada-remote?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Nevada |  | Dec 17 |
 | [Bilingual Psychiatric Nurse Practitioner - Oregon, Remote](https://nursingjobs.now/jobs/ascend-healthcare/bilingual-psychiatric-nurse-practitioner-oregon-remote?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Oregon |  | Dec 16 |
 | [Part Time Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | PA - Bethlehem and 4 more |  | Dec 16 |
@@ -40,7 +40,11 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nevada?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Nevada |  | Oct 6 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Utah](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-utah?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Utah |  | Oct 6 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nebraska?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Nebraska |  | Oct 6 |
+| [High Earning Potential ,  PMHNP ,  Remote and/or Onsite Opportunities – District of Columbia](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-district-of-columbia?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | DC |  | Sep 30 |
 | [Psychiatric Mental Health Nurse Practitioner - Remote](https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-remote?utm_source=github&utm_medium=remote-nursing-list) | Headlight Health | Remote, California |  | Sep 30 |
+| [High Earning Potential ,  PMHNP ,  Remote and/or Onsite Opportunities – Florida](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-florida?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | FL |  | Sep 30 |
+| [High Earning Potential ,  PMHNP ,  Remote and/or Onsite Opportunities – North Carolina](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-north-carolina?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | NC |  | Sep 30 |
+| [High Earning Potential ,  PMHNP ,  Remote and/or Onsite Opportunities – New York](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-new-york?utm_source=github&utm_medium=remote-nursing-list) | ARC Health Partners | NY |  | Sep 30 |
 | [Psychiatric Nurse Practitioner (Part-time, W2) - Stay in the know about openings as we grow!](https://nursingjobs.now/jobs/two-chairs/psychiatric-nurse-practitioner-part-time-w2-stay-in-the-know-about-openings-as-we-grow?utm_source=github&utm_medium=remote-nursing-list) | Two Chairs | Remote | $62 to $96 an hour | Sep 11 |
 | [Psychiatric Nurse Practitioner- Virginia](https://nursingjobs.now/jobs/sondermind/psychiatric-nurse-practitioner-virginia?utm_source=github&utm_medium=remote-nursing-list) | SonderMind | Alexandria | $240 an hour | Aug 28 |
 | [Referrals Only (Employee and Referred Use Only) - Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/referrals-only-employee-and-referred-use-only-psychiatric-nurse-practitioner-fee-for?utm_source=github&utm_medium=remote-nursing-list) | Thriveworks | VA - Remote |  | Aug 28 |
@@ -183,6 +187,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Connecticut |  | Jun 18 |
 | [Psychiatric Nurse Practitioner (APRN/PNP/PMHNP) - Westminster, CO](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-aprn-pnp-pmhnp-westminster-co?utm_source=github&utm_medium=remote-nursing-list) | OptiMindHealth | Westminster, CO |  | Jun 18 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Illinois](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-illinois?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Illinois |  | Jun 18 |
+| [Psychiatric Nurse Practitioner (PMHNP-BC) - Boston, MA](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-boston-ma?utm_source=github&utm_medium=remote-nursing-list) | OptiMindHealth | Boston, MA |  | Jun 18 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | California |  | Jun 18 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Wisconsin |  | Jun 18 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Jersey](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-jersey?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | New Jersey |  | Jun 18 |
@@ -234,6 +239,7 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Psychiatric Mental Health Nurse Practitioner - Idaho](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-idaho?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Boise, ID |  | Jun 27 |
 | [Psychiatric Mental Health Nurse Practitioner - South Carolina](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-south-carolina?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Charleston, SC |  | Sep 14 |
 | [Psychiatric Mental Health Nurse Practitioner - Hawaii](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-hawaii?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Honolulu, HI |  | Jul 24 |
+| [Psychiatric Mental Health Nurse Practitioner - Ohio](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-ohio?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Columbus, OH |  | Oct 4 |
 | [Psychiatric Mental Health Nurse Practitioner - CT](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-ct?utm_source=github&utm_medium=remote-nursing-list) | Ethos Care | Hartford, CT |  | Sep 29 |
 
 [Psychiatric nurse practitioner (PMHNP) pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) · [All remote nursing jobs](../README.md)

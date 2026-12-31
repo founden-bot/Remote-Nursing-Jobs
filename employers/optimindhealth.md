@@ -1,13 +1,13 @@
 ---
 title: "OptiMindHealth Remote Nursing Jobs"
-description: "108 remote nursing jobs open at OptiMindHealth, with the pay each one states. Updated every day."
+description: "109 remote nursing jobs open at OptiMindHealth, with the pay each one states. Updated every day."
 ---
 
 # OptiMindHealth Remote Nursing Jobs
 
-**108 remote jobs for nurses open at OptiMindHealth. Updated Dec 30, 2026.** Each opens its posting, from OptiMindHealth's own job board.
+**109 remote jobs for nurses open at OptiMindHealth. Updated Dec 31, 2026.** Each opens its posting, from OptiMindHealth's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
@@ -119,5 +119,6 @@ description: "108 remote nursing jobs open at OptiMindHealth, with the pay each 
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Woburn, MA (Remote)](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-woburn-ma-remote?utm_source=github&utm_medium=remote-nursing-list) | Woburn, MA |  | Jun 19 |
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Youngstown, OH (Remote)](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-youngstown-oh-remote?utm_source=github&utm_medium=remote-nursing-list) | Youngstown, OH |  | Jun 19 |
 | [Psychiatric Nurse Practitioner (APRN/PNP/PMHNP) - Westminster, CO](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-aprn-pnp-pmhnp-westminster-co?utm_source=github&utm_medium=remote-nursing-list) | Westminster, CO |  | Jun 18 |
+| [Psychiatric Nurse Practitioner (PMHNP-BC) - Boston, MA](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-boston-ma?utm_source=github&utm_medium=remote-nursing-list) | Boston, MA |  | Jun 18 |
 
 [All remote nursing jobs](../README.md)
