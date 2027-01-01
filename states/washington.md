@@ -5,9 +5,9 @@ description: "8 remote nursing jobs whose posting names Washington, with the pay
 
 # Remote Nursing Jobs in Washington
 
-**8 remote jobs for nurses whose posting names Washington. Updated Dec 31, 2026.**
+**8 remote jobs for nurses whose posting names Washington. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 

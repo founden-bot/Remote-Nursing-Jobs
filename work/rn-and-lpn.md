@@ -5,21 +5,28 @@ description: "184 remote jobs for RNs and LPNs, with the pay each one states. Up
 
 # Remote RN and LPN Jobs
 
-**184 open, 74 with the pay in the posting. Updated Dec 31, 2026.**
+**184 open, 73 with the pay in the posting. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Dec 31 |
+| [Registered Nurse Utilization Review](https://nursingjobs.now/jobs/ascension/registered-nurse-utilization-review?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Pensacola, FL |  | Dec 31 |
+| [Oncology RN Case Manager - Remote](https://nursingjobs.now/jobs/unitedhealth-group/oncology-rn-case-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Schaumburg, IL |  | Dec 31 |
+| [Utilization Management Nurse, Escalation Support](https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA and 1 more |  | Dec 31 |
+| [Patient Care Specialist (LPN/LVN) - Remote](https://nursingjobs.now/jobs/elara-caring/patient-care-specialist-lpn-lvn-remote?utm_source=github&utm_medium=remote-nursing-list) | Elara Caring | Dallas, TX |  | Dec 31 |
+| [Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Dec 31 |
+| [Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Dec 31 |
+| [Bilingual/Spanish Speaking Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Dec 31 |
 | [Registered Nurse – Utilization Review - Managed Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care?utm_source=github&utm_medium=remote-nursing-list) | AMN Healthcare | Oakland, CA |  | Dec 30 |
 | [RN Clinical Reviewer (CPC Coding Academy) - San Juan, PR - Remote](https://nursingjobs.now/jobs/unitedhealth-group/rn-clinical-reviewer-cpc-coding-academy-san-juan-pr-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | San Juan, PR |  | Dec 30 |
 | [Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day](https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-remote-virtual-nursing-and-patient-safety-ft-day?utm_source=github&utm_medium=remote-nursing-list) | Stormont Vail Health | Topeka, KS |  | Dec 30 |
 | [RN, Triage](https://nursingjobs.now/jobs/chapters-health-system/rn-triage?utm_source=github&utm_medium=remote-nursing-list) | Chapters Health System | Remote - Florida |  | Dec 30 |
 | [Utilization Management RN FML](https://nursingjobs.now/jobs/fmol-health/utilization-management-rn-fml?utm_source=github&utm_medium=remote-nursing-list) | FMOL Health | Baton Rouge, LA |  | Dec 29 |
 | [Registered Nurse Research Coordinator](https://nursingjobs.now/jobs/ascension/registered-nurse-research-coordinator?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Tulsa, OK | $36.37 to $68.46 an hour | Dec 29 |
-| [Registered Nurse II- (RN) Virtual Clinic](https://nursingjobs.now/jobs/duke-health/registered-nurse-ii-rn-virtual-clinic?utm_source=github&utm_medium=remote-nursing-list) | Duke Health | Remote, NC |  | Dec 29 |
 | [National Nursing Program Specialist](https://nursingjobs.now/jobs/soleo-health/national-nursing-program-specialist?utm_source=github&utm_medium=remote-nursing-list) | Soleo Health | Remote |  | Dec 29 |
 | [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, GA and 2 more | $26.01 to $74.78 an hour | Dec 29 |
 | [Denial & Appeals Administrator (RN) - 30 hours (3, 10's, Weekend, Days)](https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-30-hours-3-10-s-weekend-days?utm_source=github&utm_medium=remote-nursing-list) | Boston Medical Center | Remote | $43.03 to $62.50 an hour | Dec 29 |
@@ -48,7 +55,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Licensed Practical Nurse](https://nursingjobs.now/jobs/saint-lukes-health-system/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Saint Luke's Health System | System Offices ,  901 E 104 St ,  Kansas City ,  MO |  | Dec 22 |
 | [Oncology Prior Authorization Case Manager, Non-RN - Remote](https://nursingjobs.now/jobs/university-of-miami/oncology-prior-authorization-case-manager-non-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | University of Miami | Miami, FL |  | Dec 22 |
 | [Field Care Manager, RN](https://nursingjobs.now/jobs/humana/field-care-manager-rn?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, IL |  | Dec 22 |
-| [RN Case Manager- Lancaster, PA - Remote](https://nursingjobs.now/jobs/davita/rn-case-manager-lancaster-pa-remote?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Chesterbrook, PA |  | Dec 22 |
 | [RN Triage](https://nursingjobs.now/jobs/allina-health/rn-triage?utm_source=github&utm_medium=remote-nursing-list) | Allina Health | Minneapolis, MN | $40.08 to $54.93 an hour | Dec 21 |
 | [Utilization Review - RN](https://nursingjobs.now/jobs/malone-healthcare/utilization-review-rn?utm_source=github&utm_medium=remote-nursing-list) | Malone Healthcare | Somerville, MA |  | Dec 18 |
 | [UR Specialist - BSN](https://nursingjobs.now/jobs/parkview-health/ur-specialist-bsn?utm_source=github&utm_medium=remote-nursing-list) | Parkview Health | Fort Wayne, IN |  | Dec 18 |
@@ -85,7 +91,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Hospice Intake Nurse Coordinator (Remote)](https://nursingjobs.now/jobs/ennoble-care/hospice-intake-nurse-coordinator-remote?utm_source=github&utm_medium=remote-nursing-list) | Ennoble Care | Remote |  | Dec 15 |
 | [Oncology Nurse Team Lead](https://nursingjobs.now/jobs/thyme-care/oncology-nurse-team-lead?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote |  | Dec 14 |
 | [RN Case Manager - Remote](https://nursingjobs.now/jobs/duly-health-and-care/rn-case-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | Duly Health and Care | Downers Grove, Illinois |  | Dec 14 |
-| [After Hours Hospice Triage Registered Nurse](https://nursingjobs.now/jobs/residential-home-health-and-hospice/after-hours-hospice-triage-registered-nurse?utm_source=github&utm_medium=remote-nursing-list) | Residential Home Health and Hospice | Remote/Nationwide |  | Dec 14 |
 | [Licensed Practical Nurse (LPN) - Care Coordination - Population Health](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/licensed-practical-nurse-lpn-care-coordination-population-health?utm_source=github&utm_medium=remote-nursing-list) | Mercy Health (Ohio and Kentucky) | Any city in Ohio, OH |  | Dec 14 |
 | [SSBV Clinical Claim Review Nurse Manager - Remote](https://nursingjobs.now/jobs/unitedhealth-group/ssbv-clinical-claim-review-nurse-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Plymouth, MN |  | Dec 14 |
 | [Licensed Practical Nurse (LPN) - Care Coordination - Population Health](https://nursingjobs.now/jobs/bon-secours/licensed-practical-nurse-lpn-care-coordination-population-health?utm_source=github&utm_medium=remote-nursing-list) | Bon Secours | Any city in Ohio, OH |  | Dec 14 |
@@ -155,10 +160,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Obstetric Weekend RN - Sat/Sun 2p-2a](https://nursingjobs.now/jobs/pomelo-care/obstetric-weekend-rn-sat-sun-2p-2a?utm_source=github&utm_medium=remote-nursing-list) | Pomelo Care | United States |  | Oct 27 |
 | [Utilization Management Nurse](https://nursingjobs.now/jobs/archwell-health/utilization-management-nurse?utm_source=github&utm_medium=remote-nursing-list) | ArchWell Health | Nashville, TN |  | Oct 27 |
 | [Per Diem Quality Assurance Nurse](https://nursingjobs.now/jobs/optimal-care/per-diem-quality-assurance-nurse?utm_source=github&utm_medium=remote-nursing-list) | Optimal Care | Jackson, MI | $36 to $42 an hour | Oct 15 |
-| [Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Oct 15 |
-| [Bilingual/Spanish Speaking Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Oct 15 |
-| [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Oct 15 |
-| [Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Oct 15 |
 | [Oncology Triage Nurse (8:30AM - 5PM EST Shift)](https://nursingjobs.now/jobs/thyme-care/oncology-triage-nurse-8-30am-5pm-est-shift?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote | $41.54 an hour | Oct 14 |
 | [Remote Hospice Triage RN FT Monday-Friday 8:30a-5p (No Wknds)](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-ft-monday-friday-8-30a-5p-no-wknds?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Charleston, South Carolina | $25 an hour | Oct 9 |
 | [Palliative Oncology Nurse Navigator (11:30am - 8:00pm EST)](https://nursingjobs.now/jobs/thyme-care/palliative-oncology-nurse-navigator-11-30am-8-00pm-est?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote | $46.35 an hour | Oct 7 |
@@ -178,7 +179,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Licensed Practical Nurse-4](https://nursingjobs.now/jobs/musc-health/licensed-practical-nurse-4?utm_source=github&utm_medium=remote-nursing-list) | MUSC Health | Remote - South Carolina |  | Jul 21 |
 | [Oncology Triage Nurse (Telehealth)](https://nursingjobs.now/jobs/guideway-care/oncology-triage-nurse-telehealth?utm_source=github&utm_medium=remote-nursing-list) | Guideway Care | Birmingham, AL | $30 an hour | Jul 17 |
 | [Denials Management Appeals Nurse (Anesthesia)](https://nursingjobs.now/jobs/shriners-childrens/denials-management-appeals-nurse-anesthesia?utm_source=github&utm_medium=remote-nursing-list) | Shriners Children's | Remote - United States |  | Jul 1 |
-| [Registered Nurse - TeleNurse (16 Hours/Week)](https://nursingjobs.now/jobs/springfield-clinic/registered-nurse-telenurse-16-hours-week?utm_source=github&utm_medium=remote-nursing-list) | Springfield Clinic | Springfield, IL | $35.87 to $53.82 an hour | Jun 17 |
 | [Licensed Practical Nurse - TeleNurse (8 Hours/Week)](https://nursingjobs.now/jobs/springfield-clinic/licensed-practical-nurse-telenurse-8-hours-week?utm_source=github&utm_medium=remote-nursing-list) | Springfield Clinic | Springfield, IL | $23.93 to $35.89 an hour | Jun 15 |
 | [Remote Triage Nurse](https://nursingjobs.now/jobs/firsthand-health/remote-triage-nurse?utm_source=github&utm_medium=remote-nursing-list) | firsthand Health | Remote |  | Jun 3 |
 | [Registered Nurse - Alerts - Nights](https://nursingjobs.now/jobs/cadence/registered-nurse-alerts-nights?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | May 27 |

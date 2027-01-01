@@ -1,13 +1,13 @@
 ---
 title: "Remote Advanced Practice Provider (APP) Jobs"
-description: "31 remote advanced practice provider (APP) jobs in the US, with the pay each one states. Updated every day."
+description: "30 remote advanced practice provider (APP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Advanced Practice Provider (APP) Jobs
 
-**31 open, 13 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
+**30 open, 12 with the pay in the posting. Updated Jan 1, 2027.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -42,7 +42,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Psychiatric Advance Practice Provider, Iowa, Remote](https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-advance-practice-provider-iowa-remote?utm_source=github&utm_medium=remote-nursing-list) | Ascend Healthcare | Remote |  | Aug 24 |
 | [Prescribing Nurse Practitioner or Physician Assistant (Virtual - Remote) - 1099 Contractor](https://nursingjobs.now/jobs/lyra-health/prescribing-nurse-practitioner-or-physician-assistant-virtual-remote-1099-contractor?utm_source=github&utm_medium=remote-nursing-list) | Lyra Health | Kentucky, South Carolina, Missouri, Wisconsin and 8 more |  | Jun 12 |
 | [Remote APP (Physician Assistant or Nurse Practitioner)](https://nursingjobs.now/jobs/berkshire-health-systems/remote-app-physician-assistant-or-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Berkshire Health Systems | Lenox, MA | $54.81 to $74.42 an hour | Apr 23 |
-| [Virtual Health-Sleep Specialty- Full-Time- NP/PA](https://nursingjobs.now/jobs/advocate-health/virtual-health-sleep-specialty-full-time-np-pa?utm_source=github&utm_medium=remote-nursing-list) | Advocate Health | Charlotte, NC | $47.50 to $71.25 an hour | Jan 11 |
 | [Nurse Practitioner - Pennsylvania (PA) License (Remote)](https://nursingjobs.now/jobs/midi-health/nurse-practitioner-pennsylvania-pa-license-remote?utm_source=github&utm_medium=remote-nursing-list) | Midi Health | Philadelphia, PA | $55 to $75 an hour | Feb 14 |
 
 [Advanced practice provider (APP) pay, state by state](https://nursingjobs.now/salaries/advanced-practice-provider?utm_source=github&utm_medium=remote-nursing-list) · [All remote nursing jobs](../README.md)

@@ -1,18 +1,19 @@
 ---
 title: "Remote Nursing Jobs in Texas"
-description: "5 remote nursing jobs whose posting names Texas, with the pay each one states. Updated every day."
+description: "6 remote nursing jobs whose posting names Texas, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in Texas
 
-**5 remote jobs for nurses whose posting names Texas. Updated Dec 31, 2026.**
+**6 remote jobs for nurses whose posting names Texas. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Patient Care Specialist (LPN/LVN) - Remote](https://nursingjobs.now/jobs/elara-caring/patient-care-specialist-lpn-lvn-remote?utm_source=github&utm_medium=remote-nursing-list) | Elara Caring | Dallas, TX |  | Dec 31 |
 | [Case Manager Registered Nurse - Compact RN Licensure Required](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, TX |  | Dec 28 |
 | [Triage Medical Assistant (MA) / Registered Nurse (RN) - Virtual Care - Pediatrics](https://nursingjobs.now/jobs/modern-pediatrics/triage-medical-assistant-ma-registered-nurse-rn-virtual-care-pediatrics?utm_source=github&utm_medium=remote-nursing-list) | Modern Pediatrics | Austin, TX |  | Nov 18 |
 | [Remote Hospice Triage RN PT OVN 3 week rotation 10:30p-5a CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-ovn-3-week-rotation-10-30p-5a-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | San Antonio, Texas | $25 an hour | Oct 6 |

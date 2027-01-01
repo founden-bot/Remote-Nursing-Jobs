@@ -65,7 +65,6 @@ https://founden-bot.github.io/Remote-Nursing-Jobs/states/vermont.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/states/virginia.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/states/washington.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/advanced-practice-provider.html
-https://founden-bot.github.io/Remote-Nursing-Jobs/work/ambulatory-care-nurse.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/family-nurse-practitioner.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/hospice-nurse.html
 https://founden-bot.github.io/Remote-Nursing-Jobs/work/licensed-practical-nurse.html

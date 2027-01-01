@@ -1,18 +1,23 @@
 ---
 title: "Remote Licensed Practical Nurse (LPN) Jobs"
-description: "21 remote licensed practical nurse (LPN) jobs in the US, with the pay each one states. Updated every day."
+description: "22 remote licensed practical nurse (LPN) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Licensed Practical Nurse (LPN) Jobs
 
-**21 open, 13 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
+**22 open, 13 with the pay in the posting. Updated Jan 1, 2027.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Dec 31 |
+| [Patient Care Specialist (LPN/LVN) - Remote](https://nursingjobs.now/jobs/elara-caring/patient-care-specialist-lpn-lvn-remote?utm_source=github&utm_medium=remote-nursing-list) | Elara Caring | Dallas, TX |  | Dec 31 |
+| [Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Dec 31 |
+| [Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Dec 31 |
+| [Bilingual/Spanish Speaking Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Dec 31 |
 | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Atlanta, GA | $20 to $36 an hour | Dec 28 |
 | [Hospice Phone Triage (LPN) - Remote](https://nursingjobs.now/jobs/lifecare-home-health/hospice-phone-triage-lpn-remote?utm_source=github&utm_medium=remote-nursing-list) | LifeCare Home Health | Las Vegas, NV |  | Dec 22 |
 | [Licensed Practical Nurse](https://nursingjobs.now/jobs/saint-lukes-health-system/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Saint Luke's Health System | System Offices ,  901 E 104 St ,  Kansas City ,  MO |  | Dec 22 |
@@ -26,10 +31,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Remote LPN CCM Care Manager](https://nursingjobs.now/jobs/american-physiatry/remote-lpn-ccm-care-manager?utm_source=github&utm_medium=remote-nursing-list) | American Physiatry | N/a, N/A | $30 to $34 an hour | Nov 20 |
 | [LPN Review Nurse- Value Based Services (Remote in FL)](https://nursingjobs.now/jobs/evara-health/lpn-review-nurse-value-based-services-remote-in-fl?utm_source=github&utm_medium=remote-nursing-list) | Evara Health | Clearwater, FL |  | Nov 19 |
 | [LPN - Telehealth/Remote](https://nursingjobs.now/jobs/sentara-health/lpn-telehealth-remote?utm_source=github&utm_medium=remote-nursing-list) | Sentara Health | Suffolk, VA | $28.57 to $43.04 an hour | Nov 16 |
-| [Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Oct 15 |
-| [Bilingual/Spanish Speaking Licensed Practical Nurse](https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Oct 15 |
-| [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Oct 15 |
-| [Licensed Practical Nurse (CA license required)](https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $31 an hour | Oct 15 |
 | [Alert LPN](https://nursingjobs.now/jobs/cadence/alert-lpn?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote | $26 to $30 an hour | Aug 14 |
 | [Care Manager (Clinical) (LPN)](https://nursingjobs.now/jobs/guideway-care/care-manager-clinical-lpn?utm_source=github&utm_medium=remote-nursing-list) | Guideway Care | Birmingham, AL | $20 to $26 an hour | Aug 11 |
 | [Licensed Practical Nurse-4](https://nursingjobs.now/jobs/musc-health/licensed-practical-nurse-4?utm_source=github&utm_medium=remote-nursing-list) | MUSC Health | Remote - South Carolina |  | Jul 21 |

@@ -5,8 +5,214 @@
   "credit": "Jobs from NursingJobs.Now (https://nursingjobs.now)",
   "license": "CC BY 4.0"
  },
- "read": "2026-12-31",
+ "read": "2027-01-01",
  "jobs": [
+  {
+   "title": "Part Time + Weekends Licensed Practical Nurse (CA license required)",
+   "employer": "Cadence",
+   "employer_slug": "cadence",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 26,
+    "high": 31
+   },
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required",
+   "kind": "nurses"
+  },
+  {
+   "title": "Registered Nurse Utilization Review",
+   "employer": "Ascension",
+   "employer_slug": "ascension",
+   "places": [
+    "Pensacola, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "towns": [
+    {
+     "name": "Pensacola",
+     "state": "FL",
+     "slug": "pensacola"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-utilization-review",
+   "kind": "nurses"
+  },
+  {
+   "title": "Oncology RN Case Manager - Remote",
+   "employer": "UnitedHealth Group",
+   "employer_slug": "unitedhealth-group",
+   "places": [
+    "Schaumburg, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "towns": [
+    {
+     "name": "Schaumburg",
+     "state": "IL",
+     "slug": "schaumburg"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [
+    "oncology"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/oncology-rn-case-manager-remote",
+   "kind": "nurses"
+  },
+  {
+   "title": "Utilization Management Nurse, Escalation Support",
+   "employer": "Mass General Brigham",
+   "employer_slug": "mass-general-brigham",
+   "places": [
+    "Somerville, MA; Mass General Brigham Health Plan"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Somerville",
+     "state": "MA",
+     "slug": "somerville"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support",
+   "kind": "nurses"
+  },
+  {
+   "title": "Patient Care Specialist (LPN/LVN) - Remote",
+   "employer": "Elara Caring",
+   "employer_slug": "elara-caring",
+   "places": [
+    "Dallas, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "towns": [
+    {
+     "name": "Dallas",
+     "state": "TX",
+     "slug": "dallas"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/elara-caring/patient-care-specialist-lpn-lvn-remote",
+   "kind": "nurses"
+  },
+  {
+   "title": "Licensed Practical Nurse (CA license required)",
+   "employer": "Cadence",
+   "employer_slug": "cadence",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 26,
+    "high": 31
+   },
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required",
+   "kind": "nurses"
+  },
+  {
+   "title": "Licensed Practical Nurse",
+   "employer": "Cadence",
+   "employer_slug": "cadence",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 26,
+    "high": 30
+   },
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cadence/licensed-practical-nurse",
+   "kind": "nurses"
+  },
+  {
+   "title": "Bilingual/Spanish Speaking Licensed Practical Nurse",
+   "employer": "Cadence",
+   "employer_slug": "cadence",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 26,
+    "high": 30
+   },
+   "specialty": {
+    "slug": "licensed-practical-nurse",
+    "name": "LPN"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse",
+   "kind": "nurses"
+  },
   {
    "title": "Registered Nurse – Utilization Review - Managed Care",
    "employer": "AMN Healthcare",
@@ -151,26 +357,6 @@
    "start": null,
    "posted": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-research-coordinator",
-   "kind": "nurses"
-  },
-  {
-   "title": "Registered Nurse II- (RN) Virtual Clinic",
-   "employer": "Duke Health",
-   "employer_slug": "duke-health",
-   "places": [
-    "Remote, NC"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "ambulatory-care-nurse",
-    "name": "Clinic RN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/duke-health/registered-nurse-ii-rn-virtual-clinic",
    "kind": "nurses"
   },
   {
@@ -865,34 +1051,6 @@
    "start": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/humana/field-care-manager-rn",
-   "kind": "nurses"
-  },
-  {
-   "title": "RN Case Manager- Lancaster, PA - Remote",
-   "employer": "DaVita",
-   "employer_slug": "davita",
-   "places": [
-    "Chesterbrook, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "towns": [
-    {
-     "name": "Chesterbrook",
-     "state": "PA",
-     "slug": "chesterbrook"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/davita/rn-case-manager-lancaster-pa-remote",
    "kind": "nurses"
   },
   {
@@ -1750,28 +1908,6 @@
    "start": null,
    "posted": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/duly-health-and-care/rn-case-manager-remote",
-   "kind": "nurses"
-  },
-  {
-   "title": "After Hours Hospice Triage Registered Nurse",
-   "employer": "Residential Home Health and Hospice",
-   "employer_slug": "residential-home-health-and-hospice",
-   "places": [
-    "Remote/Nationwide, USA"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "hospice-nurse",
-    "name": "Hospice nurse"
-   },
-   "units": [
-    "home-health-and-hospice"
-   ],
-   "start": null,
-   "posted": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/residential-home-health-and-hospice/after-hours-hospice-triage-registered-nurse",
    "kind": "nurses"
   },
   {
@@ -3535,98 +3671,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Licensed Practical Nurse",
-   "employer": "Cadence",
-   "employer_slug": "cadence",
-   "places": [
-    "Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 26,
-    "high": 30
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-10-15",
-   "url": "https://nursingjobs.now/jobs/cadence/licensed-practical-nurse",
-   "kind": "nurses"
-  },
-  {
-   "title": "Bilingual/Spanish Speaking Licensed Practical Nurse",
-   "employer": "Cadence",
-   "employer_slug": "cadence",
-   "places": [
-    "Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 26,
-    "high": 30
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-10-15",
-   "url": "https://nursingjobs.now/jobs/cadence/bilingual-spanish-speaking-licensed-practical-nurse",
-   "kind": "nurses"
-  },
-  {
-   "title": "Part Time + Weekends Licensed Practical Nurse (CA license required)",
-   "employer": "Cadence",
-   "employer_slug": "cadence",
-   "places": [
-    "Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 26,
-    "high": 31
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-10-15",
-   "url": "https://nursingjobs.now/jobs/cadence/part-time-weekends-licensed-practical-nurse-ca-license-required",
-   "kind": "nurses"
-  },
-  {
-   "title": "Licensed Practical Nurse (CA license required)",
-   "employer": "Cadence",
-   "employer_slug": "cadence",
-   "places": [
-    "Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 26,
-    "high": 31
-   },
-   "specialty": {
-    "slug": "licensed-practical-nurse",
-    "name": "LPN"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-10-15",
-   "url": "https://nursingjobs.now/jobs/cadence/licensed-practical-nurse-ca-license-required",
-   "kind": "nurses"
-  },
-  {
    "title": "Oncology Triage Nurse (8:30AM - 5PM EST Shift)",
    "employer": "Thyme Care",
    "employer_slug": "thyme-care",
@@ -4111,34 +4155,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Registered Nurse - TeleNurse (16 Hours/Week)",
-   "employer": "Springfield Clinic",
-   "employer_slug": "springfield-clinic",
-   "places": [
-    "Springfield, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "towns": [
-    {
-     "name": "Springfield",
-     "state": "IL",
-     "slug": "springfield"
-    }
-   ],
-   "pay": {
-    "low": 35.87,
-    "high": 53.82
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "posted": "2026-06-17",
-   "url": "https://nursingjobs.now/jobs/springfield-clinic/registered-nurse-telenurse-16-hours-week",
-   "kind": "nurses"
-  },
-  {
    "title": "Licensed Practical Nurse - TeleNurse (8 Hours/Week)",
    "employer": "Springfield Clinic",
    "employer_slug": "springfield-clinic",
@@ -4535,6 +4551,36 @@
    "kind": "nurses"
   },
   {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New York",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "New York, United States, Queens, NY, New York, NY, Buffalo, NY, Suffolk, Long Island, NY, Manhattan, NY, Albany, NY, Nassau, Long Island, NY, Syracuse, NY, Brooklyn, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "towns": [
+    {
+     "name": "Buffalo",
+     "state": "NY",
+     "slug": "buffalo"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york",
+   "kind": "nurse-practitioners"
+  },
+  {
    "title": "Digital Nurse Practitioner (Remote, ME License)",
    "employer": "Galileo",
    "employer_slug": "galileo",
@@ -4555,6 +4601,576 @@
    "start": null,
    "posted": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/galileo/digital-nurse-practitioner-remote-me-license",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - California",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "San Francisco, CA, United States, Santa Rosa, CA, Salinas, CA, San Jose, CA, San Diego, CA, Escondido, CA, Fresno, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "towns": [
+    {
+     "name": "Santa Rosa",
+     "state": "CA",
+     "slug": "santa-rosa"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Virginia, United States, Chesapeake, VA, Virginia Beach, VA, Norfolk, VA, Richmond, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "towns": [
+    {
+     "name": "Chesapeake",
+     "state": "VA",
+     "slug": "chesapeake"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-virginia",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Iowa, United States, Des Moines, IA, Davenport, IA, Cedar Rapids, IA"
+   ],
+   "states": [
+    "IA"
+   ],
+   "towns": [
+    {
+     "name": "Davenport",
+     "state": "IA",
+     "slug": "davenport"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-iowa",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Rhode Island, United States, Cranston, RI, Providence, RI, Warwick, RI"
+   ],
+   "states": [
+    "RI"
+   ],
+   "towns": [
+    {
+     "name": "Cranston",
+     "state": "RI",
+     "slug": "cranston"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Maine",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Maine, United States, Portland, ME, Lewiston, ME, Bangor, ME"
+   ],
+   "states": [
+    "ME"
+   ],
+   "towns": [
+    {
+     "name": "Portland",
+     "state": "ME",
+     "slug": "portland"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusettes",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Massachusetts, United States, Worcester, MA, Cambridge, Massachusetts, Springfield, MA, Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "towns": [
+    {
+     "name": "Cambridge",
+     "state": "MA",
+     "slug": "cambridge"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusettes",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Vermont, United States, Burlington, VT"
+   ],
+   "states": [
+    "VT"
+   ],
+   "towns": [
+    {
+     "name": "Burlington",
+     "state": "VT",
+     "slug": "burlington"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-vermont",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Oregon, United States, Eugene, OR, Salem, OR, Portland, OR"
+   ],
+   "states": [
+    "OR"
+   ],
+   "towns": [
+    {
+     "name": "Eugene",
+     "state": "OR",
+     "slug": "eugene"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-oregon",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "South Dakota, United States, Sioux Falls, SD, Rapid City, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "towns": [
+    {
+     "name": "Sioux Falls",
+     "state": "SD",
+     "slug": "sioux-falls"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-dakota",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Kentucky, United States, Louisville, KY, Lexington, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "towns": [
+    {
+     "name": "Louisville",
+     "state": "KY",
+     "slug": "louisville"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Minnesota, United States, Rochester, MN, Minneapolis, MN, St. Paul, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "towns": [
+    {
+     "name": "Rochester",
+     "state": "MN",
+     "slug": "rochester"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Nevada, United States, Las Vegas, NV, Reno, NV"
+   ],
+   "states": [
+    "NV"
+   ],
+   "towns": [
+    {
+     "name": "Las Vegas",
+     "state": "NV",
+     "slug": "las-vegas"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nevada",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Idaho, United States, Boise, ID, Meridian, ID"
+   ],
+   "states": [
+    "ID"
+   ],
+   "towns": [
+    {
+     "name": "Meridian",
+     "state": "ID",
+     "slug": "meridian"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-idaho",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "New Hampshire, United States, Manchester, NJ, Nashua, NH, Concord, NH"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "towns": [
+    {
+     "name": "Manchester Township",
+     "state": "NJ",
+     "slug": "manchester-township"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Nebraska, United States, Lincoln, NE, Omaha, NE"
+   ],
+   "states": [
+    "NE"
+   ],
+   "towns": [
+    {
+     "name": "Omaha",
+     "state": "NE",
+     "slug": "omaha"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nebraska",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Utah",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Utah, United States, Salt Lake City, UT, Provo, UT"
+   ],
+   "states": [
+    "UT"
+   ],
+   "towns": [
+    {
+     "name": "Salt Lake City",
+     "state": "UT",
+     "slug": "salt-lake-city"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-utah",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Connecticut, United States, Bridgeport, CT, Stamford, CT, New Haven, CT, Greenwich, CT, Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "towns": [
+    {
+     "name": "Bridgeport",
+     "state": "CT",
+     "slug": "bridgeport"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Montana",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Montana, United States, Missoula, MT, Billings, MT, Great Falls, MT"
+   ],
+   "states": [
+    "MT"
+   ],
+   "towns": [
+    {
+     "name": "Billings",
+     "state": "MT",
+     "slug": "billings"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin",
+   "employer": "Talkiatry",
+   "employer_slug": "talkiatry",
+   "places": [
+    "Wisconsin, United States, Milwaukee, WI, Kenosha, WI, Madison, WI, Green Bay, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "towns": [
+    {
+     "name": "Madison",
+     "state": "WI",
+     "slug": "madison"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "psychiatric-nurse-practitioner",
+    "name": "PMHNP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin",
    "kind": "nurse-practitioners"
   },
   {
@@ -5737,6 +6353,7 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
+    "Texas, United States",
     "Arizona, United States",
     "Colorado, United States",
     "Illinois, United States",
@@ -5755,10 +6372,10 @@
     "Florida, United States",
     "Delaware, United States",
     "Connecticut, United States",
-    "United States , United States",
-    "Texas, United States"
+    "United States , United States"
    ],
    "states": [
+    "TX",
     "AZ",
     "CO",
     "IL",
@@ -5776,8 +6393,7 @@
     "MA",
     "FL",
     "DE",
-    "CT",
-    "TX"
+    "CT"
    ],
    "towns": [],
    "pay": null,
@@ -5796,6 +6412,7 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
+    "Texas, United States",
     "North Carolina, United States",
     "United States , United States",
     "Arizona, United States",
@@ -5814,10 +6431,10 @@
     "Virginia, United States",
     "New York, United States",
     "California, United States",
-    "Maryland, United States",
-    "Texas, United States"
+    "Maryland, United States"
    ],
    "states": [
+    "TX",
     "NC",
     "AZ",
     "CO",
@@ -5835,8 +6452,7 @@
     "VA",
     "NY",
     "CA",
-    "MD",
-    "TX"
+    "MD"
    ],
    "towns": [],
    "pay": null,
@@ -5855,6 +6471,7 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
+    "Texas, United States",
     "California, United States",
     "United States , United States",
     "Arizona, United States",
@@ -5873,10 +6490,10 @@
     "Maryland, United States",
     "Virginia, United States",
     "Illinois, United States",
-    "New York, United States",
-    "Texas, United States"
+    "New York, United States"
    ],
    "states": [
+    "TX",
     "CA",
     "AZ",
     "CO",
@@ -5894,8 +6511,7 @@
     "MD",
     "VA",
     "IL",
-    "NY",
-    "TX"
+    "NY"
    ],
    "towns": [],
    "pay": null,
@@ -5914,6 +6530,7 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
+    "Texas, United States",
     "Maryland, United States",
     "Illinois, United States",
     "Michigan, United States",
@@ -5932,10 +6549,10 @@
     "Connecticut, United States",
     "Washington, United States",
     "United States , United States",
-    "California, United States",
-    "Texas, United States"
+    "California, United States"
    ],
    "states": [
+    "TX",
     "MD",
     "IL",
     "MI",
@@ -5953,8 +6570,7 @@
     "NJ",
     "CT",
     "WA",
-    "CA",
-    "TX"
+    "CA"
    ],
    "towns": [],
    "pay": null,
@@ -5973,6 +6589,7 @@
    "employer": "Allara Health",
    "employer_slug": "allara-health",
    "places": [
+    "Texas, United States",
     "California, United States",
     "Arizona, United States",
     "Colorado, United States",
@@ -5991,10 +6608,10 @@
     "Washington, United States",
     "United States , United States",
     "Florida, United States",
-    "New York, United States",
-    "Texas, United States"
+    "New York, United States"
    ],
    "states": [
+    "TX",
     "CA",
     "AZ",
     "CO",
@@ -6012,8 +6629,7 @@
     "VA",
     "WA",
     "FL",
-    "NY",
-    "TX"
+    "NY"
    ],
    "towns": [],
    "pay": null,
@@ -7942,59 +8558,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Telephonic Nurse Practitioner (Part-Time) - NJ License Required",
-   "employer": "UnitedHealth Group",
-   "employer_slug": "unitedhealth-group",
-   "places": [
-    "Newark, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "towns": [
-    {
-     "name": "Newark",
-     "state": "NJ",
-     "slug": "newark"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "nurse-practitioner",
-    "name": "NP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner or Physician Assistant",
-   "employer": "Evolve Treatment Centers",
-   "employer_slug": "evolve-treatment-centers",
-   "places": [
-    "Remote"
-   ],
-   "states": [],
-   "towns": [],
-   "pay": {
-    "low": 70,
-    "high": 100
-   },
-   "specialty": {
-    "slug": "advanced-practice-provider",
-    "name": "APP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/evolve-treatment-centers/psychiatric-nurse-practitioner-or-physician-assistant",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Telephonic Nurse Practitioner - NJ License Required",
    "employer": "UnitedHealth Group",
    "employer_slug": "unitedhealth-group",
@@ -8020,6 +8583,31 @@
    "start": null,
    "posted": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required",
+   "kind": "nurse-practitioners"
+  },
+  {
+   "title": "Psychiatric Nurse Practitioner or Physician Assistant",
+   "employer": "Evolve Treatment Centers",
+   "employer_slug": "evolve-treatment-centers",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "towns": [],
+   "pay": {
+    "low": 70,
+    "high": 100
+   },
+   "specialty": {
+    "slug": "advanced-practice-provider",
+    "name": "APP"
+   },
+   "units": [
+    "behavioral-health"
+   ],
+   "start": null,
+   "posted": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/evolve-treatment-centers/psychiatric-nurse-practitioner-or-physician-assistant",
    "kind": "nurse-practitioners"
   },
   {
@@ -9056,96 +9644,6 @@
    "start": null,
    "posted": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maryland",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Nevada, United States, Las Vegas, NV, Reno, NV"
-   ],
-   "states": [
-    "NV"
-   ],
-   "towns": [
-    {
-     "name": "Las Vegas",
-     "state": "NV",
-     "slug": "las-vegas"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nevada",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Utah",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Utah, United States, Salt Lake City, UT, Provo, UT"
-   ],
-   "states": [
-    "UT"
-   ],
-   "towns": [
-    {
-     "name": "Salt Lake City",
-     "state": "UT",
-     "slug": "salt-lake-city"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-utah",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Nebraska, United States, Lincoln, NE, Omaha, NE"
-   ],
-   "states": [
-    "NE"
-   ],
-   "towns": [
-    {
-     "name": "Omaha",
-     "state": "NE",
-     "slug": "omaha"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nebraska",
    "kind": "nurse-practitioners"
   },
   {
@@ -10323,36 +10821,6 @@
    "start": null,
    "posted": "2026-07-08",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-west-virginia",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Kentucky, United States, Louisville, KY, Lexington, KY, Bowling Green, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "towns": [
-    {
-     "name": "Louisville",
-     "state": "KY",
-     "slug": "louisville"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-07-08",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky",
    "kind": "nurse-practitioners"
   },
   {
@@ -13566,20 +14034,20 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Illinois",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
    "places": [
-    "Connecticut, United States, Bridgeport, CT, Stamford, CT, New Haven, CT, Greenwich, CT, Hartford, CT"
+    "Illinois, United States, Naperville, IL, Aurora, IL, Chicago, IL, Joliet, IL"
    ],
    "states": [
-    "CT"
+    "IL"
    ],
    "towns": [
     {
-     "name": "Bridgeport",
-     "state": "CT",
-     "slug": "bridgeport"
+     "name": "Naperville",
+     "state": "IL",
+     "slug": "naperville"
     }
    ],
    "pay": null,
@@ -13592,7 +14060,7 @@
    ],
    "start": null,
    "posted": "2026-06-18",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-illinois",
    "kind": "nurse-practitioners"
   },
   {
@@ -13626,20 +14094,20 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Illinois",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New Jersey",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
    "places": [
-    "Illinois, United States, Naperville, IL, Aurora, IL, Chicago, IL, Joliet, IL"
+    "New Jersey, United States, Princeton, NJ, Montclair, NJ, Jersey City, NJ, Hoboken, NJ, Paterson, NJ, Elizabeth, NJ"
    ],
    "states": [
-    "IL"
+    "NJ"
    ],
    "towns": [
     {
-     "name": "Naperville",
-     "state": "IL",
-     "slug": "naperville"
+     "name": "Princeton",
+     "state": "NJ",
+     "slug": "princeton"
     }
    ],
    "pay": null,
@@ -13652,7 +14120,7 @@
    ],
    "start": null,
    "posted": "2026-06-18",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-illinois",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-jersey",
    "kind": "nurse-practitioners"
   },
   {
@@ -13683,96 +14151,6 @@
    "start": null,
    "posted": "2026-06-18",
    "url": "https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-boston-ma",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - California",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "California, United States, North Bay, CA, Salinas, CA, San Jose, CA, Los Angeles, CA, San Diego, CA, San Francisco, CA, Fresno, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "towns": [
-    {
-     "name": "Salinas",
-     "state": "CA",
-     "slug": "salinas"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-06-18",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Wisconsin, United States, Milwaukee, WI, Kenosha, WI, Madison, WI, Green Bay, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "towns": [
-    {
-     "name": "Madison",
-     "state": "WI",
-     "slug": "madison"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-06-18",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New Jersey",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "New Jersey, United States, Princeton, NJ, Montclair, NJ, Jersey City, NJ, Hoboken, NJ, Paterson, NJ, Elizabeth, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "towns": [
-    {
-     "name": "Princeton",
-     "state": "NJ",
-     "slug": "princeton"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-06-18",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-jersey",
    "kind": "nurse-practitioners"
   },
   {
@@ -14011,36 +14389,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Minnesota, United States, Rochester, MN, Minneapolis, MN, St. Paul, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "towns": [
-    {
-     "name": "Rochester",
-     "state": "MN",
-     "slug": "rochester"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Arkansas",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -14101,150 +14449,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Montana",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Montana, United States, Missoula, MT, Billings, MT, Great Falls, MT"
-   ],
-   "states": [
-    "MT"
-   ],
-   "towns": [
-    {
-     "name": "Billings",
-     "state": "MT",
-     "slug": "billings"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Iowa, United States, Des Moines, IA, Davenport, IA, Cedar Rapids, IA"
-   ],
-   "states": [
-    "IA"
-   ],
-   "towns": [
-    {
-     "name": "Davenport",
-     "state": "IA",
-     "slug": "davenport"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-iowa",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Vermont, United States"
-   ],
-   "states": [
-    "VT"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-vermont",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Virginia, United States, Chesapeake, VA, Virginia Beach, VA, Norfolk, VA, Richmond, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "towns": [
-    {
-     "name": "Chesapeake",
-     "state": "VA",
-     "slug": "chesapeake"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-virginia",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "South Dakota, United States, Sioux Falls, SD, Rapid City, SD"
-   ],
-   "states": [
-    "SD"
-   ],
-   "towns": [
-    {
-     "name": "Sioux Falls",
-     "state": "SD",
-     "slug": "sioux-falls"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-dakota",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Colorado",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -14272,36 +14476,6 @@
    "start": null,
    "posted": "2026-03-20",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-colorado",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusetts",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Massachusetts, United States, Worcester, MA, Cambridge, Massachusetts, Springfield, MA, Boston, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "towns": [
-    {
-     "name": "Cambridge",
-     "state": "MA",
-     "slug": "cambridge"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusetts",
    "kind": "nurse-practitioners"
   },
   {
@@ -14365,36 +14539,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Oregon, United States, Eugene, OR, Salem, OR, Portland, OR"
-   ],
-   "states": [
-    "OR"
-   ],
-   "towns": [
-    {
-     "name": "Eugene",
-     "state": "OR",
-     "slug": "eugene"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-oregon",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Arizona",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -14422,36 +14566,6 @@
    "start": null,
    "posted": "2026-03-20",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-arizona",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Idaho, United States, Boise, ID, Meridian, ID"
-   ],
-   "states": [
-    "ID"
-   ],
-   "towns": [
-    {
-     "name": "Meridian",
-     "state": "ID",
-     "slug": "meridian"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-idaho",
    "kind": "nurse-practitioners"
   },
   {
@@ -14975,126 +15089,6 @@
    "kind": "nurse-practitioners"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Maine",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Maine, United States, Portland, ME, Lewiston, ME, Bangor, ME"
-   ],
-   "states": [
-    "ME"
-   ],
-   "towns": [
-    {
-     "name": "Portland",
-     "state": "ME",
-     "slug": "portland"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "New Hampshire, United States, Manchester, NJ, Nashua, NH, Concord, NH"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "towns": [
-    {
-     "name": "Manchester Township",
-     "state": "NJ",
-     "slug": "manchester-township"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "Rhode Island, United States, Cranston, RI, Providence, RI, Warwick, RI"
-   ],
-   "states": [
-    "RI"
-   ],
-   "towns": [
-    {
-     "name": "Cranston",
-     "state": "RI",
-     "slug": "cranston"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New York",
-   "employer": "Talkiatry",
-   "employer_slug": "talkiatry",
-   "places": [
-    "New York, United States, Queens, NY, New York, NY, Buffalo, NY, Albany, NY, Syracuse, NY, Westchester, NY, Rochester, NY, Brooklyn, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "towns": [
-    {
-     "name": "Buffalo",
-     "state": "NY",
-     "slug": "buffalo"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "psychiatric-nurse-practitioner",
-    "name": "PMHNP"
-   },
-   "units": [
-    "behavioral-health"
-   ],
-   "start": null,
-   "posted": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york",
-   "kind": "nurse-practitioners"
-  },
-  {
    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Texas",
    "employer": "Talkiatry",
    "employer_slug": "talkiatry",
@@ -15175,37 +15169,6 @@
    "start": null,
    "posted": "2026-02-25",
    "url": "https://nursingjobs.now/jobs/midi-health/nurse-practitioner-massachusetts-ma-license",
-   "kind": "nurse-practitioners"
-  },
-  {
-   "title": "Virtual Health-Sleep Specialty- Full-Time- NP/PA",
-   "employer": "Advocate Health",
-   "employer_slug": "advocate-health",
-   "places": [
-    "Charlotte, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "towns": [
-    {
-     "name": "Charlotte",
-     "state": "NC",
-     "slug": "charlotte"
-    }
-   ],
-   "pay": {
-    "low": 47.5,
-    "high": 71.25
-   },
-   "specialty": {
-    "slug": "advanced-practice-provider",
-    "name": "APP"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-01-11",
-   "url": "https://nursingjobs.now/jobs/advocate-health/virtual-health-sleep-specialty-full-time-np-pa",
    "kind": "nurse-practitioners"
   },
   {

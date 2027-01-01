@@ -1,18 +1,21 @@
 ---
 title: "Remote RN Case Manager Jobs"
-description: "38 remote RN case manager jobs in the US, with the pay each one states. Updated every day."
+description: "40 remote RN case manager jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote RN Case Manager Jobs
 
-**38 open, 10 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
+**40 open, 10 with the pay in the posting. Updated Jan 1, 2027.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Registered Nurse Utilization Review](https://nursingjobs.now/jobs/ascension/registered-nurse-utilization-review?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Pensacola, FL |  | Dec 31 |
+| [Oncology RN Case Manager - Remote](https://nursingjobs.now/jobs/unitedhealth-group/oncology-rn-case-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Schaumburg, IL |  | Dec 31 |
+| [Utilization Management Nurse, Escalation Support](https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA and 1 more |  | Dec 31 |
 | [Registered Nurse – Utilization Review - Managed Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-utilization-review-managed-care?utm_source=github&utm_medium=remote-nursing-list) | AMN Healthcare | Oakland, CA |  | Dec 30 |
 | [Utilization Management RN FML](https://nursingjobs.now/jobs/fmol-health/utilization-management-rn-fml?utm_source=github&utm_medium=remote-nursing-list) | FMOL Health | Baton Rouge, LA |  | Dec 29 |
 | [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, GA and 2 more | $26.01 to $74.78 an hour | Dec 29 |
@@ -23,7 +26,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Utilization Management (UM) Specialist RN](https://nursingjobs.now/jobs/multicare-health-system/utilization-management-um-specialist-rn?utm_source=github&utm_medium=remote-nursing-list) | MultiCare Health System | Remote |  | Dec 23 |
 | [Oncology Prior Authorization Case Manager, Non-RN - Remote](https://nursingjobs.now/jobs/university-of-miami/oncology-prior-authorization-case-manager-non-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | University of Miami | Miami, FL |  | Dec 22 |
 | [Field Care Manager, RN](https://nursingjobs.now/jobs/humana/field-care-manager-rn?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, IL |  | Dec 22 |
-| [RN Case Manager- Lancaster, PA - Remote](https://nursingjobs.now/jobs/davita/rn-case-manager-lancaster-pa-remote?utm_source=github&utm_medium=remote-nursing-list) | DaVita | Chesterbrook, PA |  | Dec 22 |
 | [Utilization Review - RN](https://nursingjobs.now/jobs/malone-healthcare/utilization-review-rn?utm_source=github&utm_medium=remote-nursing-list) | Malone Healthcare | Somerville, MA |  | Dec 18 |
 | [Appeals Nurse Consultant - Utilization Management (Remote)](https://nursingjobs.now/jobs/cvs-health/appeals-nurse-consultant-utilization-management-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Atlanta, GA |  | Dec 18 |
 | [Registered Nurse Care Manager -- VBC](https://nursingjobs.now/jobs/cardiovascular-associates-of-america/registered-nurse-care-manager-vbc?utm_source=github&utm_medium=remote-nursing-list) | Cardiovascular Associates of America | FL |  | Dec 18 |

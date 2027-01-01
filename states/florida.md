@@ -1,18 +1,19 @@
 ---
 title: "Remote Nursing Jobs in Florida"
-description: "18 remote nursing jobs whose posting names Florida, with the pay each one states. Updated every day."
+description: "19 remote nursing jobs whose posting names Florida, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in Florida
 
-**18 remote jobs for nurses whose posting names Florida. Updated Dec 31, 2026.**
+**19 remote jobs for nurses whose posting names Florida. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Registered Nurse Utilization Review](https://nursingjobs.now/jobs/ascension/registered-nurse-utilization-review?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Pensacola, FL |  | Dec 31 |
 | [Oncology Prior Authorization Case Manager, Non-RN - Remote](https://nursingjobs.now/jobs/university-of-miami/oncology-prior-authorization-case-manager-non-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | University of Miami | Miami, FL |  | Dec 22 |
 | [Multi-State Licensed Family Nurse Practitioner (FNP)](https://nursingjobs.now/jobs/revivehealth/multi-state-licensed-family-nurse-practitioner-fnp?utm_source=github&utm_medium=remote-nursing-list) | Revivehealth | Ponte Vedra, FL |  | Dec 22 |
 | [Weekend Virtual Care Nurse](https://nursingjobs.now/jobs/concierge-home-care/weekend-virtual-care-nurse?utm_source=github&utm_medium=remote-nursing-list) | Concierge Home Care | Jacksonville, FL | $24 to $26 an hour | Dec 18 |

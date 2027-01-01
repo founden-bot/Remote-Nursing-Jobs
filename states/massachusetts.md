@@ -1,18 +1,20 @@
 ---
 title: "Remote Nursing Jobs in Massachusetts"
-description: "52 remote nursing jobs whose posting names Massachusetts, with the pay each one states. Updated every day."
+description: "53 remote nursing jobs whose posting names Massachusetts, with the pay each one states. Updated every day."
 ---
 
 # Remote Nursing Jobs in Massachusetts
 
-**52 remote jobs for nurses whose posting names Massachusetts. Updated Dec 31, 2026.**
+**53 remote jobs for nurses whose posting names Massachusetts. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Utilization Management Nurse, Escalation Support](https://nursingjobs.now/jobs/mass-general-brigham/utilization-management-nurse-escalation-support?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA and 1 more |  | Dec 31 |
+| [Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusettes](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusettes?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Massachusetts |  | Dec 31 |
 | [Registered Nurse – Remote](https://nursingjobs.now/jobs/south-boston-community-health-center/registered-nurse-remote?utm_source=github&utm_medium=remote-nursing-list) | South Boston Community Health Center | Boston, MA | $42.64 to $50.91 an hour | Dec 23 |
 | [Clinical Appeal and Grievance Nurse](https://nursingjobs.now/jobs/mass-general-brigham/clinical-appeal-and-grievance-nurse?utm_source=github&utm_medium=remote-nursing-list) | Mass General Brigham | Somerville, MA |  | Dec 23 |
 | [Utilization Review - RN](https://nursingjobs.now/jobs/malone-healthcare/utilization-review-rn?utm_source=github&utm_medium=remote-nursing-list) | Malone Healthcare | Somerville, MA |  | Dec 18 |
@@ -63,7 +65,6 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Woburn, MA (Remote)](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-woburn-ma-remote?utm_source=github&utm_medium=remote-nursing-list) | OptiMindHealth | Woburn, MA |  | Jun 19 |
 | [Psychiatric Nurse Practitioner (PMHNP-BC) - Boston, MA](https://nursingjobs.now/jobs/optimindhealth/psychiatric-nurse-practitioner-pmhnp-bc-boston-ma?utm_source=github&utm_medium=remote-nursing-list) | OptiMindHealth | Boston, MA |  | Jun 18 |
 | [Remote APP (Physician Assistant or Nurse Practitioner)](https://nursingjobs.now/jobs/berkshire-health-systems/remote-app-physician-assistant-or-nurse-practitioner?utm_source=github&utm_medium=remote-nursing-list) | Berkshire Health Systems | Lenox, MA | $54.81 to $74.42 an hour | Apr 23 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusetts](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusetts?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Massachusetts |  | Mar 20 |
 | [Nurse Practitioner - Massachusetts (MA) License](https://nursingjobs.now/jobs/midi-health/nurse-practitioner-massachusetts-ma-license?utm_source=github&utm_medium=remote-nursing-list) | Midi Health | Boston, MA | $55 to $75 an hour | Feb 25 |
 
 [All remote nursing jobs](../README.md)

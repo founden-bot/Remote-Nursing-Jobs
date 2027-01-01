@@ -5,12 +5,13 @@ description: "16 remote nursing jobs open at UnitedHealth Group, with the pay ea
 
 # UnitedHealth Group Remote Nursing Jobs
 
-**16 remote jobs for nurses open at UnitedHealth Group. Updated Dec 31, 2026.** Each opens its posting, from UnitedHealth Group's own job board.
+**16 remote jobs for nurses open at UnitedHealth Group. Updated Jan 1, 2027.** Each opens its posting, from UnitedHealth Group's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Oncology RN Case Manager - Remote](https://nursingjobs.now/jobs/unitedhealth-group/oncology-rn-case-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | Schaumburg, IL |  | Dec 31 |
 | [RN Clinical Reviewer (CPC Coding Academy) - San Juan, PR - Remote](https://nursingjobs.now/jobs/unitedhealth-group/rn-clinical-reviewer-cpc-coding-academy-san-juan-pr-remote?utm_source=github&utm_medium=remote-nursing-list) | San Juan, PR |  | Dec 30 |
 | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=remote-nursing-list) | Atlanta, GA | $20 to $36 an hour | Dec 28 |
 | [Senior Director, Digital Product- Payer Strategy & App Leader - Remote](https://nursingjobs.now/jobs/unitedhealth-group/senior-director-digital-product-payer-strategy-app-leader-remote?utm_source=github&utm_medium=remote-nursing-list) | Eden Prairie, MN |  | Dec 22 |
@@ -20,7 +21,6 @@ description: "16 remote nursing jobs open at UnitedHealth Group, with the pay ea
 | [SSBV Clinical Claim Review Nurse Manager - Remote](https://nursingjobs.now/jobs/unitedhealth-group/ssbv-clinical-claim-review-nurse-manager-remote?utm_source=github&utm_medium=remote-nursing-list) | Plymouth, MN |  | Dec 14 |
 | [Clinic Quality LPN - Remote in the Metairie/New Orleans area](https://nursingjobs.now/jobs/unitedhealth-group/clinic-quality-lpn-remote-in-the-metairie-new-orleans-area?utm_source=github&utm_medium=remote-nursing-list) | Metairie, LA | $20 to $36 an hour | Dec 10 |
 | [RN Case Manager - Remote in Arizona](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-remote-in-arizona?utm_source=github&utm_medium=remote-nursing-list) | Phoenix, AZ | $28.94 to $51.63 an hour | Dec 9 |
-| [Telephonic Nurse Practitioner (Part-Time) - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | Newark, NJ |  | Dec 9 |
 | [Telephonic Nurse Practitioner - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | Newark, NJ |  | Dec 9 |
 | [Preoperative ASC Intake RN - Remote in WA](https://nursingjobs.now/jobs/unitedhealth-group/preoperative-asc-intake-rn-remote-in-wa?utm_source=github&utm_medium=remote-nursing-list) | Everett, WA | $29 to $52 an hour | Dec 4 |
 | [Registered Nurse (MNA) Gastroenterology Atrius Health Kenmore (per diem)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-mna-gastroenterology-atrius-health-kenmore-per-diem?utm_source=github&utm_medium=remote-nursing-list) | Boston, MA | $38.66 to $71.87 an hour | Dec 3 |

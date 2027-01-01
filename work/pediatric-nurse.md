@@ -5,9 +5,9 @@ description: "3 remote Peds nurse jobs in the US, with the pay each one states. 
 
 # Remote Peds Nurse Jobs
 
-**3 open. Updated Dec 31, 2026.** The title of the posting names the work.
+**3 open. Updated Jan 1, 2027.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 

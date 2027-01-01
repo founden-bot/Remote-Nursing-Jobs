@@ -1,13 +1,13 @@
 ---
 title: "Remote Nurse Practitioner (NP) Jobs"
-description: "60 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
+description: "59 remote nurse practitioner (NP) jobs in the US, with the pay each one states. Updated every day."
 ---
 
 # Remote Nurse Practitioner (NP) Jobs
 
-**60 open, 30 with the pay in the posting. Updated Dec 31, 2026.** The title of the posting names the work.
+**59 open, 30 with the pay in the posting. Updated Jan 1, 2027.** The title of the posting names the work.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -25,10 +25,9 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Telehealth Nurse Practitioner (Substance Use Disorder) - NE](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-ne?utm_source=github&utm_medium=remote-nursing-list) | Holon Health | Omaha, NE | $72 to $78 an hour | Dec 17 |
 | [Telehealth Nurse Practitioner (Substance Use Disorder) - OK](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-ok?utm_source=github&utm_medium=remote-nursing-list) | Holon Health | Oklahoma City, OK | $72 to $78 an hour | Dec 16 |
 | [Nurse Practitioner, Oncology Navigation](https://nursingjobs.now/jobs/thyme-care/nurse-practitioner-oncology-navigation?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote |  | Dec 15 |
-| [1099 Telehealth Nurse Practitioner,  Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Arizona and 19 more |  | Dec 14 |
-| [1099 Telehealth Nurse Practitioner ,  Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | North Carolina and 19 more |  | Dec 14 |
-| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Maryland and 19 more |  | Dec 14 |
-| [Telephonic Nurse Practitioner (Part-Time) - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |
+| [1099 Telehealth Nurse Practitioner,  Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
+| [1099 Telehealth Nurse Practitioner ,  Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
+| [Telehealth Nurse Practitioner ,  W2 FT](https://nursingjobs.now/jobs/allara-health/telehealth-nurse-practitioner-w2-ft?utm_source=github&utm_medium=remote-nursing-list) | Allara Health | Texas and 19 more |  | Dec 14 |
 | [Telephonic Nurse Practitioner - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Newark, NJ |  | Dec 9 |
 | [Remote Nurse Practitioner - CT or NY License Required](https://nursingjobs.now/jobs/cadence/remote-nurse-practitioner-ct-or-ny-license-required?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Dec 7 |
 | [Nurse Practitioner - Bakersfield (Part-time)](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-bakersfield-part-time?utm_source=github&utm_medium=remote-nursing-list) | Marathon Health | CA-Bakersfield and 1 more |  | Dec 4 |

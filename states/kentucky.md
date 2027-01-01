@@ -5,17 +5,17 @@ description: "4 remote nursing jobs whose posting names Kentucky, with the pay e
 
 # Remote Nursing Jobs in Kentucky
 
-**4 remote jobs for nurses whose posting names Kentucky. Updated Dec 31, 2026.**
+**4 remote jobs for nurses whose posting names Kentucky. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Kentucky |  | Dec 31 |
 | [Remote Hospice Triage RN PT Every Weekend, Sat & Sun 7:30a-6p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-every-weekend-sat-sun-7-30a-6p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Tennessee, South Carolina, Kentucky | $27 an hour | Dec 1 |
 | [Remote Hospice Triage RN FT Monday-Friday 6:30a-4p (No Wknds)](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-ft-monday-friday-6-30a-4p-no-wknds?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Louisville, Kentucky | $25 an hour | Sep 24 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=remote-nursing-list) | Talkiatry | Kentucky |  | Jul 8 |
 | [Prescribing Nurse Practitioner or Physician Assistant (Virtual - Remote) - 1099 Contractor](https://nursingjobs.now/jobs/lyra-health/prescribing-nurse-practitioner-or-physician-assistant-virtual-remote-1099-contractor?utm_source=github&utm_medium=remote-nursing-list) | Lyra Health | Kentucky, South Carolina, Missouri, Wisconsin and 8 more |  | Jun 12 |
 
 [All remote nursing jobs](../README.md)

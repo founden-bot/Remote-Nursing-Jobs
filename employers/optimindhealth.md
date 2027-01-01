@@ -5,9 +5,9 @@ description: "109 remote nursing jobs open at OptiMindHealth, with the pay each 
 
 # OptiMindHealth Remote Nursing Jobs
 
-**109 remote jobs for nurses open at OptiMindHealth. Updated Dec 31, 2026.** Each opens its posting, from OptiMindHealth's own job board.
+**109 remote jobs for nurses open at OptiMindHealth. Updated Jan 1, 2027.** Each opens its posting, from OptiMindHealth's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
