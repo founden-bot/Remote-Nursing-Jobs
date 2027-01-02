@@ -1637,6 +1637,34 @@
    "kind": "nurses"
   },
   {
+   "title": "*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Lake Forest, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "towns": [
+    {
+     "name": "Lake Forest",
+     "state": "IL",
+     "slug": "lake-forest"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il",
+   "kind": "nurses"
+  },
+  {
    "title": "Physician Office - LPN - PT- Remote (1-3 months Onsite Training Required) - Dillon Family Medicine",
    "employer": "McLeod Health",
    "employer_slug": "mcleod-health",
@@ -1778,34 +1806,6 @@
    "start": null,
    "posted": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/vironix-ai/remote-rn-chronic-care-remote-patient-monitoring-1099-contract-nevada",
-   "kind": "nurses"
-  },
-  {
-   "title": "*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Lake Forest, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "towns": [
-    {
-     "name": "Lake Forest",
-     "state": "IL",
-     "slug": "lake-forest"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il",
    "kind": "nurses"
   },
   {
