@@ -5,9 +5,9 @@ description: "13 remote nursing jobs open at IntellaTriage, with the pay each on
 
 # IntellaTriage Remote Nursing Jobs
 
-**13 remote jobs for nurses open at IntellaTriage. Updated Jan 1, 2027.** Each opens its posting, from IntellaTriage's own job board.
+**13 remote jobs for nurses open at IntellaTriage. Updated Jan 2, 2027.** Each opens its posting, from IntellaTriage's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

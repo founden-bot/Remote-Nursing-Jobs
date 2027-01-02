@@ -1,13 +1,13 @@
 ---
 title: "Remote RN and LPN Jobs"
-description: "184 remote jobs for RNs and LPNs, with the pay each one states. Updated every day."
+description: "182 remote jobs for RNs and LPNs, with the pay each one states. Updated every day."
 ---
 
 # Remote RN and LPN Jobs
 
-**184 open, 73 with the pay in the posting. Updated Jan 1, 2027.**
+**182 open, 72 with the pay in the posting. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
@@ -28,15 +28,13 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Utilization Management RN FML](https://nursingjobs.now/jobs/fmol-health/utilization-management-rn-fml?utm_source=github&utm_medium=remote-nursing-list) | FMOL Health | Baton Rouge, LA |  | Dec 29 |
 | [Registered Nurse Research Coordinator](https://nursingjobs.now/jobs/ascension/registered-nurse-research-coordinator?utm_source=github&utm_medium=remote-nursing-list) | Ascension | Tulsa, OK | $36.37 to $68.46 an hour | Dec 29 |
 | [National Nursing Program Specialist](https://nursingjobs.now/jobs/soleo-health/national-nursing-program-specialist?utm_source=github&utm_medium=remote-nursing-list) | Soleo Health | Remote |  | Dec 29 |
-| [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, GA and 2 more | $26.01 to $74.78 an hour | Dec 29 |
 | [Denial & Appeals Administrator (RN) - 30 hours (3, 10's, Weekend, Days)](https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-30-hours-3-10-s-weekend-days?utm_source=github&utm_medium=remote-nursing-list) | Boston Medical Center | Remote | $43.03 to $62.50 an hour | Dec 29 |
+| [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, NY and 1 more | $26.01 to $74.78 an hour | Dec 29 |
 | [Utilization Review RN - PRN - Days & Weekends](https://nursingjobs.now/jobs/northeast-georgia-health-system/utilization-review-rn-prn-days-weekends?utm_source=github&utm_medium=remote-nursing-list) | Northeast Georgia Health System | Remote |  | Dec 29 |
 | [Remote Hospice Triage RN PT Every Saturday 8:30a-5p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-every-saturday-8-30a-5p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Florida, Georgia, South Carolina | $27 an hour | Dec 29 |
 | [Compliance UM Nurse 2](https://nursingjobs.now/jobs/humana/compliance-um-nurse-2?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, KY |  | Dec 29 |
 | [Denial & Appeals Administrator (RN) (40 Hours, Permanent Days, Monday-Friday)](https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-40-hours-permanent-days-monday-friday?utm_source=github&utm_medium=remote-nursing-list) | Boston Medical Center | Remote | $43.03 to $62.50 an hour | Dec 29 |
-| [Utilization Management Nurse Consultant - Concurrent Review (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-concurrent-review-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, MD | $26.01 to $74.78 an hour | Dec 29 |
 | [Care Manager, Telephonic Nurse](https://nursingjobs.now/jobs/humana/care-manager-telephonic-nurse?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, SC |  | Dec 28 |
-| [Case Manager Registered Nurse - Compact RN Licensure Required](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, TX |  | Dec 28 |
 | [RN Medical Management Services](https://nursingjobs.now/jobs/banner-health/rn-medical-management-services?utm_source=github&utm_medium=remote-nursing-list) | Banner Health | Remote Arizona and 2 more | $38.67 to $64.45 an hour | Dec 28 |
 | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Atlanta, GA | $20 to $36 an hour | Dec 28 |
 | [Remote Hospice Triage RN PT 3:30p-11p + rotating Sat & Sun 3:30p-11p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-3-30p-11p-rotating-sat-sun-3-30p-11p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Florida, Georgia, Mississippi, Alabama, Tennessee | $25 an hour | Dec 28 |
@@ -80,13 +78,13 @@ Remote is the employer's own word, and a few of these jobs still include visits 
 | [Utilization Management Nurse (Sunday - Thursday)](https://nursingjobs.now/jobs/humana/utilization-management-nurse-sunday-thursday?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, LA |  | Dec 16 |
 | [Sr Clinical Appeals RN - Remote](https://nursingjobs.now/jobs/unitedhealth-group/sr-clinical-appeals-rn-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Eden Prairie, MN | $35 to $63 an hour | Dec 16 |
 | [Utilization Management Nurse (Tuesday - Saturday)](https://nursingjobs.now/jobs/humana/utilization-management-nurse-tuesday-saturday?utm_source=github&utm_medium=remote-nursing-list) | Humana | Remote, LA |  | Dec 16 |
-| [*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Lake Forest, IL |  | Dec 15 |
 | [Physician Office - LPN - PT- Remote (1-3 months Onsite Training Required) - Dillon Family Medicine](https://nursingjobs.now/jobs/mcleod-health/physician-office-lpn-pt-remote-1-3-months-onsite-training-required-dillon-family-medicine?utm_source=github&utm_medium=remote-nursing-list) | McLeod Health | Dillon, SC |  | Dec 15 |
 | [Alert RN Supervisor - Evenings](https://nursingjobs.now/jobs/cadence/alert-rn-supervisor-evenings?utm_source=github&utm_medium=remote-nursing-list) | Cadence | Remote |  | Dec 15 |
 | [Clinical Nurse Educator (Remote)](https://nursingjobs.now/jobs/ennoble-care/clinical-nurse-educator-remote?utm_source=github&utm_medium=remote-nursing-list) | Ennoble Care | Remote |  | Dec 15 |
 | [Registered Nurse Care Manager - VBC (Must Reside in Florida)](https://nursingjobs.now/jobs/cardiovascular-associates-of-america/registered-nurse-care-manager-vbc-must-reside-in-florida?utm_source=github&utm_medium=remote-nursing-list) | Cardiovascular Associates of America | Remote |  | Dec 15 |
 | [RN Charge Nurse, Advice Line - Must Live in Denver Metro Area](https://nursingjobs.now/jobs/denver-health/rn-charge-nurse-advice-line-must-live-in-denver-metro-area?utm_source=github&utm_medium=remote-nursing-list) | Denver Health | Rocky Mountain Poison & Drug Safety - 1391 Speer Blvd, Denver, CO 80204 and 1 more | $38.91 to $60.31 an hour | Dec 15 |
 | [Remote RN, Chronic Care & Remote Patient Monitoring (1099 Contract, Nevada)](https://nursingjobs.now/jobs/vironix-ai/remote-rn-chronic-care-remote-patient-monitoring-1099-contract-nevada?utm_source=github&utm_medium=remote-nursing-list) | Vironix AI | Las Vegas, Nevada |  | Dec 15 |
+| [*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Lake Forest, IL |  | Dec 15 |
 | [Tele Forensic Nurse Consultant, Harborview Medical Center](https://nursingjobs.now/jobs/uw-medicine/tele-forensic-nurse-consultant-harborview-medical-center?utm_source=github&utm_medium=remote-nursing-list) | UW Medicine | Seattle, WA | $87.02 an hour | Dec 15 |
 | [Hospice Intake Nurse Coordinator (Remote)](https://nursingjobs.now/jobs/ennoble-care/hospice-intake-nurse-coordinator-remote?utm_source=github&utm_medium=remote-nursing-list) | Ennoble Care | Remote |  | Dec 15 |
 | [Oncology Nurse Team Lead](https://nursingjobs.now/jobs/thyme-care/oncology-nurse-team-lead?utm_source=github&utm_medium=remote-nursing-list) | Thyme Care | Remote |  | Dec 14 |

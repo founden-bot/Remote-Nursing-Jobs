@@ -5,9 +5,9 @@ description: "12 remote nursing jobs open at Ascend Healthcare, with the pay eac
 
 # Ascend Healthcare Remote Nursing Jobs
 
-**12 remote jobs for nurses open at Ascend Healthcare. Updated Jan 1, 2027.** Each opens its posting, from Ascend Healthcare's own job board.
+**12 remote jobs for nurses open at Ascend Healthcare. Updated Jan 2, 2027.** Each opens its posting, from Ascend Healthcare's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

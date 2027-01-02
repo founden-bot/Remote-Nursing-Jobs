@@ -5,9 +5,9 @@ description: "16 remote nursing jobs open at UnitedHealth Group, with the pay ea
 
 # UnitedHealth Group Remote Nursing Jobs
 
-**16 remote jobs for nurses open at UnitedHealth Group. Updated Jan 1, 2027.** Each opens its posting, from UnitedHealth Group's own job board.
+**16 remote jobs for nurses open at UnitedHealth Group. Updated Jan 2, 2027.** Each opens its posting, from UnitedHealth Group's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

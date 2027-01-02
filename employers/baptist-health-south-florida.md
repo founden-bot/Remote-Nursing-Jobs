@@ -5,9 +5,9 @@ description: "4 remote nursing jobs open at Baptist Health South Florida, with t
 
 # Baptist Health South Florida Remote Nursing Jobs
 
-**4 remote jobs for nurses open at Baptist Health South Florida. Updated Jan 1, 2027.** Each opens its posting, from Baptist Health South Florida's own job board.
+**4 remote jobs for nurses open at Baptist Health South Florida. Updated Jan 2, 2027.** Each opens its posting, from Baptist Health South Florida's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|

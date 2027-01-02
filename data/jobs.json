@@ -5,7 +5,7 @@
   "credit": "Jobs from NursingJobs.Now (https://nursingjobs.now)",
   "license": "CC BY 4.0"
  },
- "read": "2027-01-01",
+ "read": "2027-01-02",
  "jobs": [
   {
    "title": "Part Time + Weekends Licensed Practical Nurse (CA license required)",
@@ -377,40 +377,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Utilization Management Nurse Consultant (Remote)",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, GA",
-    "Work at Home, NY",
-    "Atlanta, GA"
-   ],
-   "states": [
-    "GA",
-    "NY"
-   ],
-   "towns": [
-    {
-     "name": "Atlanta",
-     "state": "GA",
-     "slug": "atlanta"
-    }
-   ],
-   "pay": {
-    "low": 26.01,
-    "high": 74.78
-   },
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote",
-   "kind": "nurses"
-  },
-  {
    "title": "Denial & Appeals Administrator (RN) - 30 hours (3, 10's, Weekend, Days)",
    "employer": "Boston Medical Center",
    "employer_slug": "boston-medical-center",
@@ -431,6 +397,39 @@
    "start": null,
    "posted": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/boston-medical-center/denial-appeals-administrator-rn-30-hours-3-10-s-weekend-days",
+   "kind": "nurses"
+  },
+  {
+   "title": "Utilization Management Nurse Consultant (Remote)",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Work at Home, NY",
+    "Atlanta, GA"
+   ],
+   "states": [
+    "NY",
+    "GA"
+   ],
+   "towns": [
+    {
+     "name": "Atlanta",
+     "state": "GA",
+     "slug": "atlanta"
+    }
+   ],
+   "pay": {
+    "low": 26.01,
+    "high": 74.78
+   },
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote",
    "kind": "nurses"
   },
   {
@@ -521,31 +520,6 @@
    "kind": "nurses"
   },
   {
-   "title": "Utilization Management Nurse Consultant - Concurrent Review (Remote)",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "towns": [],
-   "pay": {
-    "low": 26.01,
-    "high": 74.78
-   },
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-concurrent-review-remote",
-   "kind": "nurses"
-  },
-  {
    "title": "Care Manager, Telephonic Nurse",
    "employer": "Humana",
    "employer_slug": "humana",
@@ -563,28 +537,6 @@
    "start": null,
    "posted": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/humana/care-manager-telephonic-nurse",
-   "kind": "nurses"
-  },
-  {
-   "title": "Case Manager Registered Nurse - Compact RN Licensure Required",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Work at Home, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "towns": [],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-compact-rn-licensure-required",
    "kind": "nurses"
   },
   {
@@ -1637,34 +1589,6 @@
    "kind": "nurses"
   },
   {
-   "title": "*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)",
-   "employer": "CVS Health",
-   "employer_slug": "cvs-health",
-   "places": [
-    "Lake Forest, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "towns": [
-    {
-     "name": "Lake Forest",
-     "state": "IL",
-     "slug": "lake-forest"
-    }
-   ],
-   "pay": null,
-   "specialty": {
-    "slug": "rn-case-manager",
-    "name": "RN case manager"
-   },
-   "units": [],
-   "start": null,
-   "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il",
-   "kind": "nurses"
-  },
-  {
    "title": "Physician Office - LPN - PT- Remote (1-3 months Onsite Training Required) - Dillon Family Medicine",
    "employer": "McLeod Health",
    "employer_slug": "mcleod-health",
@@ -1806,6 +1730,34 @@
    "start": null,
    "posted": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/vironix-ai/remote-rn-chronic-care-remote-patient-monitoring-1099-contract-nevada",
+   "kind": "nurses"
+  },
+  {
+   "title": "*5K New Hire Bonus!*Case Manager, Registered Nurse - Field (Lake County, IL)",
+   "employer": "CVS Health",
+   "employer_slug": "cvs-health",
+   "places": [
+    "Lake Forest, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "towns": [
+    {
+     "name": "Lake Forest",
+     "state": "IL",
+     "slug": "lake-forest"
+    }
+   ],
+   "pay": null,
+   "specialty": {
+    "slug": "rn-case-manager",
+    "name": "RN case manager"
+   },
+   "units": [],
+   "start": null,
+   "posted": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il",
    "kind": "nurses"
   },
   {

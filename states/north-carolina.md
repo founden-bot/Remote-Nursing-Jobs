@@ -5,9 +5,9 @@ description: "14 remote nursing jobs whose posting names North Carolina, with th
 
 # Remote Nursing Jobs in North Carolina
 
-**14 remote jobs for nurses whose posting names North Carolina. Updated Jan 1, 2027.**
+**14 remote jobs for nurses whose posting names North Carolina. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 

@@ -5,15 +5,15 @@ description: "13 remote nursing jobs whose posting names Georgia, with the pay e
 
 # Remote Nursing Jobs in Georgia
 
-**13 remote jobs for nurses whose posting names Georgia. Updated Jan 1, 2027.**
+**13 remote jobs for nurses whose posting names Georgia. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 Remote is the employer's own word, and a few of these jobs still include visits to patients near your home, so read the posting. Most of these jobs still ask for an active license in the state your patients are in, or a compact (multistate) license, and many hire only people who live in the states the posting names.
 
 | Job | Employer | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, GA and 2 more | $26.01 to $74.78 an hour | Dec 29 |
+| [Utilization Management Nurse Consultant (Remote)](https://nursingjobs.now/jobs/cvs-health/utilization-management-nurse-consultant-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Work at Home, NY and 1 more | $26.01 to $74.78 an hour | Dec 29 |
 | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=remote-nursing-list) | UnitedHealth Group | Atlanta, GA | $20 to $36 an hour | Dec 28 |
 | [Remote Hospice Triage RN PT 3:30p-11p + rotating Sat & Sun 3:30p-11p CST](https://nursingjobs.now/jobs/intellatriage/remote-hospice-triage-rn-pt-3-30p-11p-rotating-sat-sun-3-30p-11p-cst?utm_source=github&utm_medium=remote-nursing-list) | IntellaTriage | Florida, Georgia, Mississippi, Alabama, Tennessee | $25 an hour | Dec 28 |
 | [Appeals Nurse Consultant - Utilization Management (Remote)](https://nursingjobs.now/jobs/cvs-health/appeals-nurse-consultant-utilization-management-remote?utm_source=github&utm_medium=remote-nursing-list) | CVS Health | Atlanta, GA |  | Dec 18 |

@@ -5,9 +5,9 @@ description: "3 remote nursing jobs open at DaVita, with the pay each one states
 
 # DaVita Remote Nursing Jobs
 
-**3 remote jobs for nurses open at DaVita. Updated Jan 1, 2027.** Each opens its posting, from DaVita's own job board.
+**3 remote jobs for nurses open at DaVita. Updated Jan 2, 2027.** Each opens its posting, from DaVita's own job board.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Job | Where, in the posting | Pay in the posting | Posted on |
 |---|---|---|---|
